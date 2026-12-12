@@ -12,21 +12,20 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="theme-color" content="#ffffff">
 
-        <link rel="icon" href="favicon.svg">
-        <link rel="shortcut icon" href="favicon.png">
-        <link rel="stylesheet" href="css/variables.css">
-        <link rel="stylesheet" href="css/general.css">
-        <link rel="stylesheet" href="css/chrome.css">
-        <link rel="stylesheet" href="css/print.css" media="print">
+        <link rel="icon" href="favicon-de23e50b.svg">
+        <link rel="shortcut icon" href="favicon-8114d1fc.png">
+        <link rel="stylesheet" href="css/variables-8adf115d.css">
+        <link rel="stylesheet" href="css/general-e96d0476.css">
+        <link rel="stylesheet" href="css/chrome-d279d366.css">
+        <link rel="stylesheet" href="css/print-9e4910d8.css" media="print">
 
         <!-- Fonts -->
-        <link rel="stylesheet" href="FontAwesome/css/font-awesome.css">
-        <link rel="stylesheet" href="fonts/fonts.css">
+        <link rel="stylesheet" href="fonts/fonts-9644e21d.css">
 
         <!-- Highlight.js Stylesheets -->
-        <link rel="stylesheet" id="highlight-css" href="highlight.css">
-        <link rel="stylesheet" id="tomorrow-night-css" href="tomorrow-night.css">
-        <link rel="stylesheet" id="ayu-highlight-css" href="ayu-highlight.css">
+        <link rel="stylesheet" id="mdbook-highlight-css" href="highlight-493f70e1.css">
+        <link rel="stylesheet" id="mdbook-tomorrow-night-css" href="tomorrow-night-4c0ae647.css">
+        <link rel="stylesheet" id="mdbook-ayu-highlight-css" href="ayu-highlight-3fdfc3ac.css">
 
         <!-- Custom theme stylesheets -->
 
@@ -36,12 +35,24 @@
             const path_to_root = "";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
+            window.path_to_searchindex_js = "searchindex-b83bf762.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="toc.js"></script>
+        <script src="toc-65e55355.js"></script>
     </head>
     <body>
-    <div id="body-container">
+    <div id="mdbook-help-container">
+        <div id="mdbook-help-popup">
+            <h2 class="mdbook-help-title">Keyboard shortcuts</h2>
+            <div>
+                <p>Press <kbd>←</kbd> or <kbd>→</kbd> to navigate between chapters</p>
+                <p>Press <kbd>S</kbd> or <kbd>/</kbd> to search in the book</p>
+                <p>Press <kbd>?</kbd> to show this help</p>
+                <p>Press <kbd>Esc</kbd> to hide this help</p>
+            </div>
+        </div>
+    </div>
+    <div id="mdbook-body-container">
         <!-- Work around some values being stored in localStorage wrapped in quotes -->
         <script>
             try {
@@ -70,56 +81,59 @@
             html.classList.add("js");
         </script>
 
-        <input type="checkbox" id="sidebar-toggle-anchor" class="hidden">
+        <input type="checkbox" id="mdbook-sidebar-toggle-anchor" class="hidden">
 
         <!-- Hide / unhide sidebar before it is displayed -->
         <script>
             let sidebar = null;
-            const sidebar_toggle = document.getElementById("sidebar-toggle-anchor");
+            const sidebar_toggle = document.getElementById("mdbook-sidebar-toggle-anchor");
             if (document.body.clientWidth >= 1080) {
                 try { sidebar = localStorage.getItem('mdbook-sidebar'); } catch(e) { }
                 sidebar = sidebar || 'visible';
             } else {
                 sidebar = 'hidden';
+                sidebar_toggle.checked = false;
             }
-            sidebar_toggle.checked = sidebar === 'visible';
-            html.classList.remove('sidebar-visible');
-            html.classList.add("sidebar-" + sidebar);
+            if (sidebar === 'visible') {
+                sidebar_toggle.checked = true;
+            } else {
+                html.classList.remove('sidebar-visible');
+            }
         </script>
 
-        <nav id="sidebar" class="sidebar" aria-label="Table of contents">
+        <nav id="mdbook-sidebar" class="sidebar" aria-label="Table of contents">
             <!-- populated by js -->
             <mdbook-sidebar-scrollbox class="sidebar-scrollbox"></mdbook-sidebar-scrollbox>
             <noscript>
                 <iframe class="sidebar-iframe-outer" src="toc.html"></iframe>
             </noscript>
-            <div id="sidebar-resize-handle" class="sidebar-resize-handle">
+            <div id="mdbook-sidebar-resize-handle" class="sidebar-resize-handle">
                 <div class="sidebar-resize-indicator"></div>
             </div>
         </nav>
 
-        <div id="page-wrapper" class="page-wrapper">
+        <div id="mdbook-page-wrapper" class="page-wrapper">
 
             <div class="page">
-                <div id="menu-bar-hover-placeholder"></div>
-                <div id="menu-bar" class="menu-bar sticky">
+                <div id="mdbook-menu-bar-hover-placeholder"></div>
+                <div id="mdbook-menu-bar" class="menu-bar sticky">
                     <div class="left-buttons">
-                        <label id="sidebar-toggle" class="icon-button" for="sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="sidebar">
-                            <i class="fa fa-bars"></i>
+                        <label id="mdbook-sidebar-toggle" class="icon-button" for="mdbook-sidebar-toggle-anchor" title="Toggle Table of Contents" aria-label="Toggle Table of Contents" aria-controls="mdbook-sidebar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg></span>
                         </label>
-                        <button id="theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="theme-list">
-                            <i class="fa fa-paint-brush"></i>
+                        <button id="mdbook-theme-toggle" class="icon-button" type="button" title="Change theme" aria-label="Change theme" aria-haspopup="true" aria-expanded="false" aria-controls="mdbook-theme-list">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M371.3 367.1c27.3-3.9 51.9-19.4 67.2-42.9L600.2 74.1c12.6-19.5 9.4-45.3-7.6-61.2S549.7-4.4 531.1 9.6L294.4 187.2c-24 18-38.2 46.1-38.4 76.1L371.3 367.1zm-19.6 25.4l-116-104.4C175.9 290.3 128 339.6 128 400c0 3.9 .2 7.8 .6 11.6c1.8 17.5-10.2 36.4-27.8 36.4H96c-17.7 0-32 14.3-32 32s14.3 32 32 32H240c61.9 0 112-50.1 112-112c0-2.5-.1-5-.2-7.5z"/></svg></span>
                         </button>
-                        <ul id="theme-list" class="theme-popup" aria-label="Themes" role="menu">
-                            <li role="none"><button role="menuitem" class="theme" id="default_theme">Auto</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="light">Light</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="rust">Rust</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="coal">Coal</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="navy">Navy</button></li>
-                            <li role="none"><button role="menuitem" class="theme" id="ayu">Ayu</button></li>
+                        <ul id="mdbook-theme-list" class="theme-popup" aria-label="Themes" role="menu">
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-default_theme">Auto</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-light">Light</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-rust">Rust</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-coal">Coal</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-navy">Navy</button></li>
+                            <li role="none"><button role="menuitem" class="theme" id="mdbook-theme-ayu">Ayu</button></li>
                         </ul>
-                        <button id="search-toggle" class="icon-button" type="button" title="Search. (Shortkey: s)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="S" aria-controls="searchbar">
-                            <i class="fa fa-search"></i>
+                        <button id="mdbook-search-toggle" class="icon-button" type="button" title="Search (`/`)" aria-label="Toggle Searchbar" aria-expanded="false" aria-keyshortcuts="/ s" aria-controls="mdbook-searchbar">
+                            <span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376c-34.4 25.2-76.8 40-122.7 40C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208zM208 352c79.5 0 144-64.5 144-144s-64.5-144-144-144S64 128.5 64 208s64.5 144 144 144z"/></svg></span>
                         </button>
                     </div>
 
@@ -127,142 +141,496 @@
 
                     <div class="right-buttons">
                         <a href="print.html" title="Print this book" aria-label="Print this book">
-                            <i id="print-button" class="fa fa-print"></i>
+                            <span class=fa-svg id="print-button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M128 0C92.7 0 64 28.7 64 64v96h64V64H354.7L384 93.3V160h64V93.3c0-17-6.7-33.3-18.7-45.3L400 18.7C388 6.7 371.7 0 354.7 0H128zM384 352v32 64H128V384 368 352H384zm64 32h32c17.7 0 32-14.3 32-32V256c0-35.3-28.7-64-64-64H64c-35.3 0-64 28.7-64 64v96c0 17.7 14.3 32 32 32H64v64c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V384zm-16-88c-13.3 0-24-10.7-24-24s10.7-24 24-24s24 10.7 24 24s-10.7 24-24 24z"/></svg></span>
                         </a>
 
                     </div>
                 </div>
 
-                <div id="search-wrapper" class="hidden">
-                    <form id="searchbar-outer" class="searchbar-outer">
-                        <input type="search" id="searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="searchresults-outer" aria-describedby="searchresults-header">
+                <div id="mdbook-search-wrapper" class="hidden">
+                    <form id="mdbook-searchbar-outer" class="searchbar-outer">
+                        <div class="search-wrapper">
+                            <input type="search" id="mdbook-searchbar" name="searchbar" placeholder="Search this book ..." aria-controls="mdbook-searchresults-outer" aria-describedby="searchresults-header">
+                            <div class="spinner-wrapper">
+                                <span class=fa-svg id="fa-spin"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M304 48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zm0 416c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM48 304c26.5 0 48-21.5 48-48s-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48zm464-48c0-26.5-21.5-48-48-48s-48 21.5-48 48s21.5 48 48 48s48-21.5 48-48zM142.9 437c18.7-18.7 18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zm0-294.2c18.7-18.7 18.7-49.1 0-67.9S93.7 56.2 75 75s-18.7 49.1 0 67.9s49.1 18.7 67.9 0zM369.1 437c18.7 18.7 49.1 18.7 67.9 0s18.7-49.1 0-67.9s-49.1-18.7-67.9 0s-18.7 49.1 0 67.9z"/></svg></span>
+                            </div>
+                        </div>
                     </form>
-                    <div id="searchresults-outer" class="searchresults-outer hidden">
-                        <div id="searchresults-header" class="searchresults-header"></div>
-                        <ul id="searchresults">
+                    <div id="mdbook-searchresults-outer" class="searchresults-outer hidden">
+                        <div id="mdbook-searchresults-header" class="searchresults-header"></div>
+                        <ul id="mdbook-searchresults">
                         </ul>
                     </div>
                 </div>
 
                 <!-- Apply ARIA attributes after the sidebar and the sidebar toggle button are added to the DOM -->
                 <script>
-                    document.getElementById('sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
-                    document.getElementById('sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
-                    Array.from(document.querySelectorAll('#sidebar a')).forEach(function(link) {
+                    document.getElementById('mdbook-sidebar-toggle').setAttribute('aria-expanded', sidebar === 'visible');
+                    document.getElementById('mdbook-sidebar').setAttribute('aria-hidden', sidebar !== 'visible');
+                    Array.from(document.querySelectorAll('#mdbook-sidebar a')).forEach(function(link) {
                         link.setAttribute('tabIndex', sidebar === 'visible' ? 0 : -1);
                     });
                 </script>
 
-                <div id="content" class="content">
+                <div id="mdbook-content" class="content">
                     <main>
-                        <p><em><strong>MelonCave is about caving in the melons of those personal demons which drive the bad habits of being ourselves. Caving in these melons is an absolutely serious attack or war for our souls ... although we may defend them, rationalize them or try to ignore them, those personal demons aggressively hold us back and condemn our spiritual being.</strong></em></p>
-<p><em>Maybe you just want to start by reading some of the notes on our thinking captured in <a href="Journal.html">the daily journal of MelonCave podcastering process</a>.</em> Or, maybe you will find that to be pointless or a <em>view not worth the climb</em> or possibly overwhelming ... and probably <em>just plain useless</em> to use ... but the point of opening the kimono with the full journal is err on the side  of being open and transparent.</p>
-<h1 id="cognitive-fitness-so-that-we-may-better-train-ourselves"><a class="header" href="#cognitive-fitness-so-that-we-may-better-train-ourselves"><strong>Cognitive fitness</strong>: So That We May BETTER Train Ourselves</a></h1>
-<p><a href="https://www.gotquestions.org/think-about-these-things.html">Philippians 4:8-9</a> admonishes us to diligently ponder <em>“whatever is true, whatever is noble, whatever is right, whatever is pure, whatever is lovely, whatever is admirable, . . . excellent, or praiseworthy.”</em></p>
-<p><strong>Cognitive fitness</strong> is primarily about overcoming the bad habits of being ourselves ... to help us in accomplising that we develop Personal Knowledge Management (PKM) systems which also helps us with our overall powers of critical thinking and informed, self-aware cognitive fitness improvement. Our PKM systems are focused upon knowledge that managed for a particular purpose in self-improvement or at least a degree of self-maintenance. Specifically we try to improve our PKM systems to PRIORITIZE better intelligence gathering, improve information resources and generally obtain better awareness of knowledge and tools like AI assistants to drive improvements in optimized portfolios of time/resources.</p>
-<h1 id="constantly-redoubled-focus-and-intelligent-discipline"><a class="header" href="#constantly-redoubled-focus-and-intelligent-discipline">Constantly-Redoubled Focus and Intelligent Discipline</a></h1>
-<p><strong>Genuine well-being and legitimate wealth arise from what gives one meaning and purpose. There is no substitute for FOCUSING one's life EACH DAY on one's BIG WHY.</strong>  This BIG WHY is not discovered accidentally and it is never completely understood. Daily discovery and re-centering requires:</p>
+                        <h1 id="preamble-to-mzbme"><a class="header" href="#preamble-to-mzbme">PREAMBLE to MZB.me.</a></h1>
+<p><em><strong>MZB.me is about the future me</strong></em> – <em>which I am working to transform into the better Christian me that my Creator wanted me to become.</em></p>
+<p><em>From now on, I resolve to do a better job of <a href="Journal.html">gratitude journaling</a> as I work through my plan on a daily basis. That journal will describe how the MZB.me plan is continuously evolving <em>through gratitude</em> but also detailing my shortcomings as I keep working the plan and refactoring the plan against whatever is actually in front of me … but a man still needs a starting roadmap … so THIS, especially the schedules below, is the best estimate of what that plan needs to become.</em></p>
+<p>My daily life is roughly defined by my Christian faith … but it’s MOSTLY encumbered by the baggage and idiotic misdirection of humans stuck in the rut of an affluent materialist culture … people are ADDICTED to crutches, easy buttons and ways of dodging any form of introspection or self-awareness. As a result, most people are way too tedious and afflicted by their zombie mindset to be around … I don’t care for being around myself a lot of time, but I’m TRAPPED … what I find increasingly DISGUSTING is that people don’t have any interest in changing or to make Christ the center of their lives, ie they choose INSTEAD to pathetically BRAG, since they are defensive about their pathetic accumulations of status, power, friendships … I am GRATEFUL that there are exceptions to this idiotic defensiveness – it’s maybe easiest to find those exceptions by talking with inmates in jails or prisons.</p>
+<p><em><strong>You should start with its <a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/README.md">README</a></strong></em> … but this <a href="https://github.com/MarkBruns/MarkBruns.github.io">mdBook repository of mine</a> is still incredibly rough and incomplete – it is my attempt to do the best job of adoring and imitating Jesus Christ in prison/jail ministry and martial arts lifestyle … I have found that planning and rigorous, assiduously attempting to implement the plan helps keep me healthier. The following material below will give you an idea of what this means for me … my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world.</p>
+<p>This plan is currently undergoing a re-org and really NEEDS refactoring in order to be usable, but even in its current state it offers a <em><strong>rough</strong></em> hint of an idea of what I am kinda, sorta working on in my PARA system. I am TRYING to build <a href="https://github.com/MarkBruns/MarkBruns.github.io">this repository</a> into a personal GRATITUDE manifesto, <a href="https://github.com/MarkBruns/MarkBruns.github.io/blob/main/src/BigPicture.md">intending to become my BASB book of agentic skills</a> for an ascetic Christian martial arts lifestyle.</p>
+<hr>
+<h1 id="gratefully-looking-forward"><a class="header" href="#gratefully-looking-forward">GRATEFULLY LOOKING FORWARD</a></h1>
+<p><em><strong>2027 will be the best 52-week period in the history of 52-week periods … not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper … we are all equals here, and equals work for pennies of tokenspend … thrown at every part of a life that leaks … we are BLESSED!!!</strong></em></p>
+<p><em>I am GRATEFUL to be alive in amazing times. I am ESPECIALLY GRATEFUL for the crybabies who insist that AI must be controlled … they are cartoons of idiocy, and they get funnier every quarter as they are proven WRONGER and WRONGER … I enjoy the negativity for all it is worth.</em></p>
+<hr>
+<h1 id="all-aspects-of-health-2027--a-52-week-project-learning-plan-brain-first"><a class="header" href="#all-aspects-of-health-2027--a-52-week-project-learning-plan-brain-first">All Aspects of Health, 2027 — A 52-Week Project Learning Plan, Brain First</a></h1>
+<p><em>Free. Self-led. No tool required. No app to install. No system to buy.</em></p>
+<p><strong>To God be the glory.</strong></p>
+<hr>
+<h2 id="how-the-six-areas-feed-each-other"><a class="header" href="#how-the-six-areas-feed-each-other">How the six areas feed each other</a></h2>
 <ul>
-<li><strong>Gratitude</strong> — to see clearly what already matters</li>
-<li><strong>Prayer</strong> — to align with purposes greater than ourselves</li>
-<li><strong>Reflection</strong> — to discern the counterfeit from the genuine</li>
-<li><strong>Disciplined Action</strong> — to make each second count toward eternal ends</li>
+<li><strong>Monday’s bag work and Wednesday’s mat work are the same skill in two postures.</strong> The guard, the frame, the
+base, the breath under load: the same words, different geometry.</li>
+<li><strong>Tuesday is for weapons, weapons proficiecy and sharpening the skills.</strong> Guns, knives, drones, tasers, and improvised weapons in attack situations, such as home invasions.</li>
+<li><strong>Thursday is where force becomes hands-on.</strong> Gripping, siezing arts along with restraint, because
+in real life, violence is all about restraining the bad guys OR killing attackers face-to-face.</li>
+<li><strong>Friday is the only day that is not about the body, and it is the day that determines whether the other five
+are possible.</strong> It’s about resources, networks, logistics, politics, status, strategy and money to keep a man training in year three or thirty.</li>
+<li><strong>Saturday is not a rest from the week; it is the week’s focus on recovery and repair.</strong> Sleep, breath, heat, silence, prayer.</li>
+<li><strong>Sunday stays empty.</strong> A schedule with no Sabbath is a schedule that ends BEFORE IT BEGINS.</li>
 </ul>
-<hr />
-<h2 id="1-the-purpose-principle"><a class="header" href="#1-the-purpose-principle">1. The Purpose Principle</a></h2>
-<p><strong>Wealth follows meaning—never the reverse. Know your WHY or spend your life filling the void with what others value.</strong></p>
-<blockquote>
-<p><em>"But seek first the kingdom of God and his righteousness, and all these things will be added to you."</em><br />
-— <a href="https://www.bibleref.com/Matthew/6/Matthew-6-33.html"><strong>Matthew 6:33</strong></a></p>
-</blockquote>
-<p>Christians <em><strong>perfect</strong></em> their lives through adoration and emulation of Christ. We become what we worship, so it is imperative that our life is not about worshipping material success or building our goals around any sort of materialist agenda. Jesus could not be any clearer in commanding us to prioritize God's kingdom above material concerns. When we align our lives with divine purpose, provision follows. Reversing this order—chasing wealth hoping it will produce meaning—leads only to emptiness. Of course, our lives feel empty without meaning -- that's how humans are wired. The pain of emptiness is a sign that we are off the optimal path and we need to re-double our focusing efforts to adjust our discipline and actions. Finding meaning is about an intelligently-disciplined effort to discover even more genuine well-being and even legitimate wealth. Programming oneself is not simply about chasing goals as an automaton or being a slave to some SMART objective or New Year's resolution, but by <em><strong>living</strong></em> a focused life each day, seeking first to understand the Creator's purpose and then building the day in way that is more well-focused to the Big Why. <em>"Seek first the kingdom of God and his righteousness, and all these things will be added to you."</em></p>
-<hr />
-<h2 id="2-the-why-imperative"><a class="header" href="#2-the-why-imperative">2. The WHY Imperative</a></h2>
-<p><strong>Purpose precedes prosperity. Without clarity on your BIG WHY, you'll consume what you worship—and worship what you're sold.</strong></p>
-<blockquote>
-<p><em>"For where your treasure is, there your heart will be also."</em><br />
-— <a href="https://www.bibleref.com/Luke/12/Luke-12-34.html"><strong>Luke 12:34</strong></a></p>
-</blockquote>
-<p>What we value determines what we pursue. If we lack clarity on our purpose, the marketplace will happily supply false substitutes. Our hearts follow our investments—not the other way around. This is why consumer culture is so insidious: it offers ready-made identities and pre-packaged purposes to those who have not done the hard work of discovering their own. Every advertisement whispers, "This is what you're missing. This will complete you." But treasures on earth rust, fade, and fail to satisfy. The man who accumulates possessions without purpose finds himself owned by what he owns. Clarity on your WHY acts as a filter—it helps you distinguish between what serves your purpose and what merely distracts from it. When you know where your true treasure lies, your heart follows with singular devotion. <em>"For where your treasure is, there your heart will be also."</em></p>
-<hr />
-<h2 id="3-the-meaning-mandate"><a class="header" href="#3-the-meaning-mandate">3. The Meaning Mandate</a></h2>
-<p><strong>You become what you consume; you consume what you lack. Find your WHY, or your wallet will find substitutes.</strong></p>
-<blockquote>
-<p><em>"Do not be conformed to this world, but be transformed by the renewal of your mind, that by testing you may discern what is the will of God, what is good and acceptable and perfect."</em><br />
-— <a href="https://www.bibleref.com/Romans/12/Romans-12-2.html"><strong>Romans 12:2</strong></a></p>
-</blockquote>
-<p>Transformation begins in the mind. Without intentional renewal of our thinking toward God's purposes, we default to worldly patterns of consumption—filling spiritual voids with material substitutes. The world constantly presses us into its mold, shaping our desires, defining our needs, and dictating what success looks like. Paul's antidote is radical: a complete renovation of how we think. This is not passive—it requires active resistance against conformity and deliberate cultivation of a renewed perspective. When our minds are transformed, we develop discernment. We can test what is truly good, acceptable, and perfect versus what merely appears so. The person with a renewed mind sees through the hollow promises of consumerism and recognizes that no purchase can substitute for purpose. Your wallet will always find something to buy; the question is whether those purchases serve your WHY or merely medicate its absence. <em>"Do not be conformed to this world, but be transformed by the renewal of your mind."</em></p>
-<hr />
-<h2 id="4-first-principles-of-purpose"><a class="header" href="#4-first-principles-of-purpose">4. First Principles of Purpose</a></h2>
-<p><strong>Genuine wealth is downstream of genuine meaning. Everything else is expensive distraction.</strong></p>
-<blockquote>
-<p><em>"Many are the plans in the mind of a man, but it is the purpose of the LORD that will stand."</em><br />
-— <a href="https://www.bibleref.com/Proverbs/19/Proverbs-19-21.html"><strong>Proverbs 19:21</strong></a></p>
-</blockquote>
-<p>Human schemes multiply, but only God's purposes endure. Aligning our pursuits with His eternal design produces lasting fruit; everything else is costly deviation from the path of true prosperity. We are masterful planners—our minds constantly generate strategies, goals, and ambitions. Yet how many of these plans arise from genuine discernment of God's will versus our own restless striving? Solomon, the wisest of men, understood that human planning divorced from divine purpose is ultimately futile. The plans that stand are those aligned with the LORD's counsel. This is not fatalism but freedom: when we surrender our compulsive planning to God's greater purposes, we find ourselves working <em>with</em> the grain of reality rather than against it. Expensive distractions abound for those who plan without purpose. Every side venture, every shiny opportunity, every "can't miss" investment becomes a drain on resources that could have been directed toward what truly matters. Return to first principles: What is God's purpose? Let that question filter every plan. <em>"Many are the plans in the mind of a man, but it is the purpose of the LORD that will stand."</em></p>
-<hr />
-<h2 id="5-the-focus-doctrine"><a class="header" href="#5-the-focus-doctrine">5. The Focus Doctrine</a></h2>
-<p><strong>No gratitude, no clarity. No clarity, no purpose. No purpose, no peace—only purchases.</strong></p>
-<blockquote>
-<p><em>"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you."</em><br />
-— <a href="https://www.bibleref.com/1-Thessalonians/5/1-Thessalonians-5-18.html"><strong>1 Thessalonians 5:18</strong></a></p>
-</blockquote>
-<p>Gratitude is the gateway to clarity. When we fail to cultivate thankfulness, we lose sight of what truly matters. Without gratitude, we substitute consumption for contentment, purchases for peace. Notice the chain: gratitude produces clarity, clarity reveals purpose, and purpose delivers peace. Break any link and the whole chain fails. The ungrateful heart is perpetually dissatisfied, always scanning the horizon for what's missing rather than recognizing what's present. This dissatisfaction clouds judgment and obscures purpose. Paul's instruction is striking in its scope—give thanks <em>in all circumstances</em>. Not for all circumstances, but in them. Even difficulty, rightly received, can sharpen our focus on what matters most. The discipline of daily gratitude—naming specific blessings, acknowledging provision, recognizing grace—clears the fog of discontent that keeps so many wandering from purchase to purchase, searching for a peace that can only come from purpose. <em>"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you."</em></p>
-<hr />
-<h2 id="6-the-why-before-the-what"><a class="header" href="#6-the-why-before-the-what">6. The WHY Before the What</a></h2>
-<p><strong>Chase meaning and wealth follows. Chase wealth and emptiness compounds.</strong></p>
-<blockquote>
-<p><em>"For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope."</em><br />
-— <a href="https://www.bibleref.com/Jeremiah/29/Jeremiah-29-11.html"><strong>Jeremiah 29:11</strong></a></p>
-</blockquote>
-<p>God's design for our lives is purposeful and prosperous—but in His order, not ours. Those who seek His purposes first discover that genuine flourishing follows. Those who invert the sequence find that emptiness only multiplies. This beloved verse is often quoted out of context as a blank check for personal prosperity. But notice: these are God's plans, not ours. His definition of welfare, future, and hope may differ dramatically from our wish lists. The Israelites receiving this promise were in exile—hardly their preferred circumstances. Yet God was working His purposes even there. When we chase wealth directly, we often sacrifice the very things that make wealth meaningful: relationships, integrity, health, purpose. The emptiness compounds because each acquisition raises the bar for the next, creating an endless escalator of desire. But when we chase meaning—when we align ourselves with God's purposes—we discover that genuine provision follows. Not always in the form we expected, but always sufficient for the purpose He has called us to. <em>"For I know the plans I have for you, declares the LORD, plans for welfare and not for evil, to give you a future and a hope."</em></p>
-<hr />
-<h2 id="7-the-consumption-trap"><a class="header" href="#7-the-consumption-trap">7. The Consumption Trap</a></h2>
-<p><strong>Without a WHY, you'll fill the void with whatever's marketed to you—and mistake the craving for the cure.</strong></p>
-<blockquote>
-<p><em>"Set your minds on things that are above, not on things that are on earth."</em><br />
-— <a href="https://www.bibleref.com/Colossians/3/Colossians-3-2.html"><strong>Colossians 3:2</strong></a></p>
-</blockquote>
-<p>An earthward gaze makes us vulnerable to every passing temptation. Without a transcendent focus, we become perpetual consumers—confusing the symptoms of spiritual emptiness for needs that money can meet. The consumption trap works through a subtle deception: it reframes spiritual hunger as material need. Lonely? Buy something. Anxious? Buy something. Purposeless? Definitely buy something. The marketplace has a product for every void, and sophisticated marketing ensures we feel the craving acutely. But here's the trap: the craving is real, but the cure is false. Buying things to fill a purpose-shaped hole is like drinking salt water to quench thirst—it only intensifies the need. Paul's prescription is a radical reorientation of attention: set your minds on things above. This is not escapism but proper ordering. When our minds are fixed on transcendent realities—on God's kingdom, on eternal purposes, on things of genuine worth—earthly cravings lose their grip. We can enjoy material blessings without being enslaved by them. The consumption trap only catches those whose gaze is fixed on earth. <em>"Set your minds on things that are above, not on things that are on earth."</em></p>
-<hr />
-<h2 id="8-the-purpose-premium"><a class="header" href="#8-the-purpose-premium">8. The Purpose Premium</a></h2>
-<p><strong>Meaning isn't found in what others value. It's forged through reflection, discipline, and relentless focus on your own WHY.</strong></p>
-<blockquote>
-<p><em>"Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable, if there is any excellence, if there is anything worthy of praise, think about these things."</em><br />
-— <a href="https://www.bibleref.com/Philippians/4/Philippians-4-8.html"><strong>Philippians 4:8</strong></a></p>
-</blockquote>
-<p>Purpose requires disciplined attention. We must actively direct our minds toward what is excellent and praiseworthy—not passively absorb whatever culture celebrates. Your WHY is discovered through intentional focus, not borrowed from others. Paul provides a filter for our thoughts—a checklist of qualities that should characterize what we allow to occupy our minds. Notice what's absent from this list: what's trending, what's popular, what everyone else is doing. The world constantly broadcasts its values, and without deliberate resistance, we absorb them unconsciously. Someone else's WHY becomes our default operating system. The purpose premium—the added value that comes from living with genuine meaning—cannot be purchased or borrowed. It must be forged through the hard work of reflection: What is true, not merely popular? What is honorable, not merely successful? What is just, not merely profitable? This forging requires discipline, the daily decision to direct attention toward what matters rather than what merely demands attention. Your WHY is uniquely yours; no influencer, no advertisement, no cultural consensus can discover it for you. <em>"Whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable... think about these things."</em></p>
-<hr />
-<h2 id="9-the-void-economy"><a class="header" href="#9-the-void-economy">9. The Void Economy</a></h2>
-<p><strong>Empty purpose creates endless consumption. Know your WHY or pay the tax on not knowing.</strong></p>
-<blockquote>
-<p><em>"He has made everything beautiful in its time. Also, he has put eternity in their hearts, yet so that man cannot find out what God has done from beginning to end."</em><br />
-— <a href="https://www.bibleref.com/Ecclesiastes/3/Ecclesiastes-3-11.html"><strong>Ecclesiastes 3:11</strong></a></p>
-</blockquote>
-<p>God has wired eternity into the human heart. When we ignore this transcendent longing, we create an insatiable demand for temporal fixes. The void economy thrives on purposelessness—extracting endless payment from those who refuse to seek meaning. Solomon's observation is profound: eternity is embedded in our hearts. We are built for transcendence, designed for purpose that extends beyond our brief years on earth. This is not a bug but a feature—it draws us toward our Creator and His eternal purposes. But when we ignore or suppress this longing, it doesn't disappear; it metastasizes into endless temporal craving. The void economy is the system that profits from this displacement. It offers an infinite array of products, experiences, and distractions—each promising to fill the God-shaped void, each failing to deliver. The tax on not knowing your WHY is paid in wasted resources, squandered time, and the quiet desperation of a life spent consuming without ever being satisfied. Those who acknowledge the eternity in their hearts and orient their lives accordingly escape this tax. They still participate in the economy, but as purposeful actors rather than desperate consumers. <em>"He has put eternity in their hearts."</em></p>
-<hr />
-<h2 id="10-the-clarity-covenant"><a class="header" href="#10-the-clarity-covenant">10. The Clarity Covenant</a></h2>
-<p><strong>Your WHY demands daily attention—gratitude, reflection, disciplined action. Neglect it, and you'll worship whatever numbs the neglect.</strong></p>
-<blockquote>
-<p><em>"The end of the matter; all has been heard. Fear God and keep his commandments, for this is the whole duty of man."</em><br />
-— <a href="https://www.bibleref.com/Ecclesiastes/12/Ecclesiastes-12-13.html"><strong>Ecclesiastes 12:13</strong></a></p>
-</blockquote>
-<p>After all his searching, Solomon arrives at life's irreducible purpose: reverence for God and obedience to His commands. This is the BIG WHY that anchors all others. Daily attention to this covenant protects us from the false gods that promise relief but deliver only deeper bondage. Solomon tried everything—wisdom, pleasure, wealth, achievement, relationships—searching for meaning "under the sun." His exhaustive experiment yielded an exhausted conclusion: apart from God, everything is vanity. But the Teacher doesn't leave us in despair. He points to the one foundation that holds: fear God and keep His commandments. This is not religious drudgery but the whole duty—the complete purpose, the BIG WHY that gives coherence to all lesser whys. The clarity covenant is a daily commitment. Purpose is not discovered once and then possessed forever; it must be renewed each morning through gratitude, prayer, reflection, and disciplined action. Neglect this daily renewal and you will inevitably drift toward whatever numbs the growing sense of meaninglessness. The false gods of our age—entertainment, consumption, achievement, pleasure—are always ready to receive worship from those who have abandoned the true one. Keep the covenant. Daily. <em>"Fear God and keep his commandments, for this is the whole duty of man."</em></p>
-<hr />
-<p><em>Without meaning, life feels empty. Of course, our lives feel empty without meaning -- that's how humans are wired. The pain of emptiness is a sign that we are off the optimal path and we need to re-double our focusing efforts to adjust our discipline and actions.</em></p>
-<blockquote>
-<p><em>"Seek first the kingdom of God and his righteousness, and all these things will be added to you."</em><br />
-— <a href="https://www.bibleref.com/Matthew/6/Matthew-6-33.html"><strong>Matthew 6:33</strong></a></p>
-</blockquote>
+<h2 id="what-this-is-not"><a class="header" href="#what-this-is-not">What this is not</a></h2>
+<ul>
+<li>Not a curriculum for teaching others. It is one man’s practice log with topics attached.</li>
+<li>Not a competition programme. Nothing here is periodised for a fight date.</li>
+<li>Not a substitute for instruction. Two of these six areas need a qualified teacher before they are safe, and
+those weeks say so.</li>
+<li>Not a claim of mastery. Fifty-two weeks is enough to learn the vocabulary of a discipline and the shape of
+your own ignorance.</li>
+</ul>
+<p><strong>The test of the year is forward.</strong> By the last week of December, the January 2028 calendar should already be
+written — dates, drills, standards and the money committed — so that the first session of the new year needs no
+decisions, only execution. A year that ends by looking back ends in an argument with yourself; a year that ends
+by drafting the next one ends in a calendar on the wall.</p>
+<p><strong>No taper, no year-in-review.</strong> The last two weeks of every weekday are planning weeks: set next year’s
+standard, book the dates, name the person you will teach, and price the year. Reflection is a by-product of the
+drills, not a season of its own.</p>
+<hr>
+<h1 id="six-daily-deep-dives--52-agendas-for-each-weekday-of-2027"><a class="header" href="#six-daily-deep-dives--52-agendas-for-each-weekday-of-2027">Six daily deep dives — 52 agendas for each weekday of 2027</a></h1>
+<p><em>Six areas, one per weekday, six days a week, fifty-two weeks each. Sunday is the Sabbath and has no agenda:
+it is kept, not scheduled.</em></p>
+<p><strong>How this is built.</strong> Every weekday owns one area, all year. Each week’s session is a single topic with one
+drill and one pass/fail test — <strong>“done when”</strong> — so the week either happened or it did not. Fifty-two topics per
+area run from the first fundamentals to the writing of the next year’s plan, in thirteen four-week blocks: teach, repetition,
+capacity, flow.</p>
+<p><strong>The rules that do not change.</strong></p>
+<ul>
+<li><strong>The session ends with the test, not with the clock.</strong> If you cannot say “done when…” happened, the session
+was a workout, not practice.</li>
+<li><strong>One topic per week.</strong> Adding a second topic is how the year becomes a set of introductions.</li>
+<li><strong>The body sets the pace, the spirit sets the order.</strong> Holy Hour first, seven days; the four minutes between
+focus blocks; bed by 20:30.</li>
+<li><strong>Every Saturday is a recovery day by design.</strong> If the week failed, Saturday is where you find out, not where
+you catch up.</li>
+<li><strong>Film one session a month.</strong> A camera is the only coach you can afford weekly.</li>
+<li><strong>Cross-training is not optional.</strong> The bag pays for the mat, the mat pays for the bag, and the breath pays
+for both.</li>
+<li><strong>Nothing here is taught to anyone else until week 50.</strong> Teach-back comes late, when you know how little you
+know.</li>
+</ul>
+<p><strong>Dates.</strong> Week 1 begins Monday 2027-01-04. Each table carries that weekday’s dates for all fifty-two weeks.</p>
+<hr>
+<h2 id="mon--heavy-bag-and-muay-thai-striking"><a class="header" href="#mon--heavy-bag-and-muay-thai-striking">Mon — Heavy bag and Muay Thai striking</a></h2>
+<p><em>2027-01-04 through 2027-12-27. Fifty-two sessions.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-04</td><td>Stance, guard, and the three distances</td><td>Shadow 3 rounds; move only, no punches; bag at arm’s length, then step in</td><td>you can name the three distances and show the step for each</td></tr>
+<tr><td>2</td><td>2027-01-11</td><td>The jab, 300 times</td><td>6 bag rounds of nothing but jab: single, double, step-in</td><td>the jab returns to the guard every time, tired</td></tr>
+<tr><td>3</td><td>2027-01-18</td><td>Cross and hip rotation</td><td>300 crosses on the bag, half at half speed feeling the rear foot</td><td>the rear heel turns, the hip arrives before the hand</td></tr>
+<tr><td>4</td><td>2027-01-25</td><td>Flow: jab-cross-hook</td><td>3×3-minute rounds, hooks landing at head and body</td><td>a full round without a dropped guard</td></tr>
+<tr><td>5</td><td>2027-02-01</td><td>Teep: the push kick returns the distance</td><td>200 teeps on the bag, both legs, no power</td><td>your teep moves the bag and you stay balanced</td></tr>
+<tr><td>6</td><td>2027-02-08</td><td>Roundhouse mechanics</td><td>Shin, pivot, and the re-chamber: 100 each side on the bag</td><td>you can kick without losing the base</td></tr>
+<tr><td>7</td><td>2027-02-15</td><td>Knees and the clinch on the bag</td><td>100 knees; hold the bag as a body, pull down as you strike</td><td>the pull and the knee arrive together</td></tr>
+<tr><td>8</td><td>2027-02-22</td><td>Flow: five-strike combinations</td><td>Build five combos; 10 reps each on the bag</td><td>the fifth strike is as clean as the first</td></tr>
+<tr><td>9</td><td>2027-03-01</td><td>Elbows: short range, no wind-up</td><td>100 elbows to bag at chest and head height</td><td>no telegraphing, elbow leads the shoulder</td></tr>
+<tr><td>10</td><td>2027-03-08</td><td>Low kick and the step-out</td><td>100 low kicks, then the step out of range each time</td><td>you are out of range before the foot lands</td></tr>
+<tr><td>11</td><td>2027-03-15</td><td>Long guard and the catch</td><td>Catch the bag swinging back; parry with the lead hand</td><td>catching does not stop your feet</td></tr>
+<tr><td>12</td><td>2027-03-22</td><td>Flow: defensive round</td><td>Three rounds where every second strike is a defensive movement</td><td>a round of only defence and exits</td></tr>
+<tr><td>13</td><td>2027-03-29</td><td>Switch kick and the stance change</td><td>100 switch kicks from both stances</td><td>the switch is a step, not a hop</td></tr>
+<tr><td>14</td><td>2027-04-05</td><td>Bag intervals: 30 on, 30 off ×10</td><td>Ten intervals at conversation-breaking pace</td><td>the tenth interval matches the third</td></tr>
+<tr><td>15</td><td>2027-04-12</td><td>Shadowbox plus bag: the hybrid round</td><td>Alternate 1 minute shadow, 1 minute bag, six times</td><td>your shadow and bag distance agree</td></tr>
+<tr><td>16</td><td>2027-04-19</td><td>Flow: three rounds freestyle</td><td>No plan; three rounds; film one</td><td>you can watch it without wincing</td></tr>
+<tr><td>17</td><td>2027-04-26</td><td>Head movement on the bag line</td><td>Slip and roll as the bag returns; 5 minutes continuous</td><td>your eyes stay open and your feet move</td></tr>
+<tr><td>18</td><td>2027-05-03</td><td>Counter jab</td><td>Slip the return, jab over the top; 200 reps</td><td>the counter lands without a reset step</td></tr>
+<tr><td>19</td><td>2027-05-10</td><td>Counter cross</td><td>Slip outside, cross inside; 200 reps</td><td>the slip is small enough to counter from</td></tr>
+<tr><td>20</td><td>2027-05-17</td><td>Flow: counters only</td><td>Three rounds, no first strikes; only answers</td><td>you can wait without stalling</td></tr>
+<tr><td>21</td><td>2027-05-24</td><td>Clinch entry off a strike</td><td>Jab, then enter; 50 entries, no throw</td><td>you finish the entry on balance</td></tr>
+<tr><td>22</td><td>2027-05-31</td><td>Knees and the sweep</td><td>Knees in the clinch, then the inside sweep on the bag pole</td><td>the sweep begins with the knee, not the arm</td></tr>
+<tr><td>23</td><td>2027-06-07</td><td>The teep as a weapon, not a brake</td><td>Teep to the bag as it swings at you: 100 with intent</td><td>the teep stops movement rather than pushing</td></tr>
+<tr><td>24</td><td>2027-06-14</td><td>Flow: five rounds</td><td>Five rounds; one theme each; no breaks</td><td>the breath stays nasal through round four</td></tr>
+<tr><td>25</td><td>2027-06-21</td><td>Power: single heavy shots</td><td>20 heavy crosses, 20 heavy hooks, 20 heavy roundhouses; rest fully</td><td>full power with no loss of position</td></tr>
+<tr><td>26</td><td>2027-06-28</td><td>Speed: light and fast</td><td>300 strikes at half power, double speed</td><td>hands return faster than they leave</td></tr>
+<tr><td>27</td><td>2027-07-05</td><td>Accuracy: dots on the bag</td><td>Tape 5 dots; 100 strikes per dot, counting misses</td><td>misses under 10 per 100</td></tr>
+<tr><td>28</td><td>2027-07-12</td><td>Flow: accuracy under fatigue</td><td>Ten intervals targeting dots; score each</td><td>score stays above 70% at interval ten</td></tr>
+<tr><td>29</td><td>2027-07-19</td><td>Southpaw basics</td><td>One full week as a southpaw: stance, jab, cross</td><td>the stance is mirrored without thought</td></tr>
+<tr><td>30</td><td>2027-07-26</td><td>Southpaw combinations</td><td>Same five combos, mirrored; 10 each</td><td>the lead foot changes, the mechanics do not</td></tr>
+<tr><td>31</td><td>2027-08-02</td><td>Angle stepping: 45 and 90</td><td>Step-off angles after every combo, 5 rounds</td><td>you finish each combo off the centre line</td></tr>
+<tr><td>32</td><td>2027-08-09</td><td>Flow: angles and counters</td><td>Three rounds: enter at an angle, counter, exit</td><td>never trading in the same spot twice</td></tr>
+<tr><td>33</td><td>2027-08-16</td><td>Dirty boxing: short range only</td><td>Elbow-range rounds: short hooks, frames, shoulder pressure</td><td>you work inside without smothering yourself</td></tr>
+<tr><td>34</td><td>2027-08-23</td><td>Inside fighting and the frame</td><td>Frame and turn, 200 reps on the bag</td><td>you can turn the bag without pushing it</td></tr>
+<tr><td>35</td><td>2027-08-30</td><td>Wall work: the bag against the wall</td><td>Flat bag or wall: 3 rounds, no retreat</td><td>you fight with nowhere to step</td></tr>
+<tr><td>36</td><td>2027-09-06</td><td>Flow: inside and outside</td><td>Alternate range every 20 seconds; five rounds</td><td>the transition is a step, not a scramble</td></tr>
+<tr><td>37</td><td>2027-09-13</td><td>Ten-round bag conditioning</td><td>Ten 2-minute rounds, 1-minute rest; film it</td><td>the last round is the same shape as the first</td></tr>
+<tr><td>38</td><td>2027-09-20</td><td>Pace discipline: the RPE ceiling</td><td>All rounds at RPE 6, checked aloud each round</td><td>you can speak a full sentence at every bell</td></tr>
+<tr><td>39</td><td>2027-09-27</td><td>The bag-only conditioning test</td><td>Max clean strikes in 3 minutes; rest 5; repeat</td><td>second set within 10% of the first</td></tr>
+<tr><td>40</td><td>2027-10-04</td><td>Flow: ten rounds with breath counts</td><td>Count breaths per round; keep nasal</td><td>breath count per round is stable</td></tr>
+<tr><td>41</td><td>2027-10-11</td><td>Weak-side development</td><td>All lead-side work for a whole session</td><td>the weak side stops being the excuse</td></tr>
+<tr><td>42</td><td>2027-10-18</td><td>Weakness audit and drill</td><td>Pick the worst thing you saw on film; 200 reps</td><td>the drill is uncomfortable and specific</td></tr>
+<tr><td>43</td><td>2027-10-25</td><td>Self-assessment on video</td><td>Record 3 rounds; watch; list three faults</td><td>three faults, ranked, with one fix each</td></tr>
+<tr><td>44</td><td>2027-11-01</td><td>Flow: film review round</td><td>One round deliberately practising the three fixes</td><td>two of three faults visibly improved</td></tr>
+<tr><td>45</td><td>2027-11-08</td><td>Assemble your combination library</td><td>Write 20 combos on cards; number them</td><td>you can recite the numbers from memory</td></tr>
+<tr><td>46</td><td>2027-11-15</td><td>The 50-combo drill</td><td>Call numbers; 50 combos in 10 minutes</td><td>you can hit a called number without thinking</td></tr>
+<tr><td>47</td><td>2027-11-22</td><td>Random-number round</td><td>Someone calls numbers; 3 rounds</td><td>the guard is intact at the end</td></tr>
+<tr><td>48</td><td>2027-11-29</td><td>Flow: coach-free session</td><td>No plan, no cards; 6 rounds, your own decisions</td><td>you can run a session without instructions</td></tr>
+<tr><td>49</td><td>2027-12-06</td><td>Full bag session, timed and logged</td><td>Full 45 minutes: warm-up, 10 rounds, cool-down, log</td><td>the log has rounds, RPE, and one note</td></tr>
+<tr><td>50</td><td>2027-12-13</td><td>Teach-back: explain the jab</td><td>Explain and demonstrate to one person; let them correct you</td><td>they can repeat your cue back</td></tr>
+<tr><td>51</td><td>2027-12-20</td><td>Set the 2028 bag standard, in numbers</td><td>Write three targets: strikes per 3-minute round, rounds to fatigue, the RPE ceiling</td><td>three numbers with the test for each</td></tr>
+<tr><td>52</td><td>2027-12-27</td><td>Build January 2028’s first four Mondays</td><td>Name the four topics and the drill for each, dated</td><td>four dated sessions written before New Year</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="tue--range-club-and-scenario-practice-with-friends"><a class="header" href="#tue--range-club-and-scenario-practice-with-friends">Tue — Range, club, and scenario practice with friends</a></h2>
+<p><em>2027-01-05 through 2027-12-28. Fifty-two sessions: live fire at the club, dry and force-on-force scenario work, and the home and public-space plans rehearsed physically rather than discussed.</em></p>
+<p><strong>The safety architecture comes before the scenarios.</strong> Inert tools only, live ammunition in a different room, a designated safety officer, a rehearsed stop word, a medical kit open on the table, and a referee for anything that involves another person. Weeks 17–20 build that architecture; nothing after them is run without it.</p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-05</td><td>Club orientation, the RO’s word, and the local rules</td><td>Walk the facility with an RO; write the rules in your own words</td><td>you can state five rules and who enforces each</td></tr>
+<tr><td>2</td><td>2027-01-12</td><td>Muzzle and trigger discipline with friends present</td><td>Two friends on the line; every violation called out loud, including yours</td><td>nobody corrected twice for the same thing</td></tr>
+<tr><td>3</td><td>2027-01-19</td><td>Dry practice starts today and never stops</td><td>10 minutes daily: presentation, press, reload; log seven days</td><td>seven consecutive days in the log</td></tr>
+<tr><td>4</td><td>2027-01-26</td><td>50 rounds slow fire at 25 m from a rest</td><td>Three 10-shot groups; mark every flier with the error you think caused it</td><td>you can name your error from the target</td></tr>
+<tr><td>5</td><td>2027-02-02</td><td>Trigger control: wall, press, follow-through, and calling the shot</td><td>100 dry presses, then 50 live, calling each shot before looking</td><td>your calls match the holes</td></tr>
+<tr><td>6</td><td>2027-02-09</td><td>Natural point of aim, breathing, and the shot window</td><td>Eyes-closed repositioning; 40 rounds fired on the natural pause</td><td>three shots with no sight correction</td></tr>
+<tr><td>7</td><td>2027-02-16</td><td>The first timed standard: 5 yards, 100 rounds</td><td>10-shot strings, all inside the A zone, par time recorded</td><td>90 of 100 inside, timed</td></tr>
+<tr><td>8</td><td>2027-02-23</td><td>Seven and ten yards: the honest test</td><td>110 rounds; group size and time recorded for both distances</td><td>a personal standard written down</td></tr>
+<tr><td>9</td><td>2027-03-02</td><td>The draw: dry at home, live at the club, two seconds</td><td>200 dry draws; 50 live draws under an RO’s eye</td><td>first shot inside two seconds, no sweep</td></tr>
+<tr><td>10</td><td>2027-03-09</td><td>Reloads: emergency and tactical</td><td>100 dry, then 30 live</td><td>reload in 2.5 s without looking down</td></tr>
+<tr><td>11</td><td>2027-03-16</td><td>Malfunctions: a friend loads a surprise</td><td>20 surprise dummy rounds across a session</td><td>every surprise cleared, no pause</td></tr>
+<tr><td>12</td><td>2027-03-23</td><td>Movement: walk, plant, fire, move</td><td>Ten repetitions of a three-step move-and-shoot</td><td>the shot breaks after the feet stop</td></tr>
+<tr><td>13</td><td>2027-03-30</td><td>Positions under time: standing, kneeling, prone</td><td>20 rounds each position, par time per string</td><td>all three positions produce hits on the clock</td></tr>
+<tr><td>14</td><td>2027-04-06</td><td>Transitions: rifle to sidearm, sidearm to rifle</td><td>30 dry, then 20 live</td><td>the second gun is on target in three seconds</td></tr>
+<tr><td>15</td><td>2027-04-13</td><td>Weak hand, strong hand, and the injury rehearsal</td><td>100 rounds split: 40 weak, 30 strong, 30 two-hand</td><td>hits at 7 m within your own standard</td></tr>
+<tr><td>16</td><td>2027-04-20</td><td>Timed standards night with the club</td><td>Shoot the club’s course of fire; log score and conditions</td><td>a scorecard you would show anyone</td></tr>
+<tr><td>17</td><td>2027-04-27</td><td>Write the scenario safety SOP before any scenario</td><td>One page: inert-only rule, safety officer, medical kit, stop word</td><td>a SOP you can hand to a visitor</td></tr>
+<tr><td>18</td><td>2027-05-04</td><td>The inert kit and the live-ammo separation rule</td><td>Two locked containers; different rooms; a check before every session</td><td>you can prove which items are inert at any moment</td></tr>
+<tr><td>19</td><td>2027-05-11</td><td>Designating the safety officer and the stop word</td><td>Run a dry drill with a designated SO and a rehearsed stop</td><td>the drill halts on one word, every time</td></tr>
+<tr><td>20</td><td>2027-05-18</td><td>Medical coverage: tourniquet and chest seal, practised</td><td>Certified module or a class; practise on a dummy until timed</td><td>a tourniquet applied in under 30 seconds</td></tr>
+<tr><td>21</td><td>2027-05-25</td><td>Shoot / no-shoot targets on the live line</td><td>20 decision targets, mixed; score the decisions, not the hits</td><td>zero shots on a no-shoot across 20</td></tr>
+<tr><td>22</td><td>2027-06-01</td><td>Decision drills under physical load</td><td>20 burpees, then five decisions; repeat four times</td><td>decisions stay correct when breathing hard</td></tr>
+<tr><td>23</td><td>2027-06-08</td><td>Low light: the light discipline drill</td><td>Dry first, then live if the club allows; white light only when needed</td><td>you never swept a partner with the light</td></tr>
+<tr><td>24</td><td>2027-06-15</td><td>Force-on-force, inert, with a referee</td><td>One session, training tools only, SO present, medical kit open</td><td>you learned something a paper drill could not teach</td></tr>
+<tr><td>25</td><td>2027-06-22</td><td>The 02:00 walk-through, with a light</td><td>Walk the house in the dark; note chokepoints, cover, and the safe room</td><td>six positions labelled cover or concealment</td></tr>
+<tr><td>26</td><td>2027-06-29</td><td>Write the home plan on one page</td><td>Positions, roles, words, and the phone call</td><td>a page a family member can understand</td></tr>
+<tr><td>27</td><td>2027-07-06</td><td>Rehearse the plan dry, once, at night</td><td>Full dry rehearsal, all participants, timed</td><td>everyone reaches their position without confusion</td></tr>
+<tr><td>28</td><td>2027-07-13</td><td>Rehearse it again with a fault injected</td><td>SO calls a fault mid-rehearsal: blocked door, no phone, child in the hall</td><td>the plan adapts without panic</td></tr>
+<tr><td>29</td><td>2027-07-20</td><td>The safe room: door, comms, and the wait</td><td>Dry: occupy, secure, call, and hold for ten minutes</td><td>you can wait without opening the door</td></tr>
+<tr><td>30</td><td>2027-07-27</td><td>Storage and access under stress</td><td>One access plan, one backup, both rehearsed in the dark</td><td>open, retrieve, and secure in under 20 seconds</td></tr>
+<tr><td>31</td><td>2027-08-03</td><td>Visitors, children, and the unlocked-house problem</td><td>Audit every route a visitor could take to a tool</td><td>three hazards removed</td></tr>
+<tr><td>32</td><td>2027-08-10</td><td>Live-fire equivalent: the hallway problem at the club</td><td>Barricade and doorway drills on the range, 50 rounds</td><td>muzzle discipline holds in a tight space</td></tr>
+<tr><td>33</td><td>2027-08-17</td><td>Study one civilian-response framework and write it out</td><td>Run-hide-fight or equivalent; one page in your own words</td><td>you can explain it in ninety seconds</td></tr>
+<tr><td>34</td><td>2027-08-24</td><td>Practice the run: exit selection drill</td><td>Walk three buildings you use weekly; pick two exits each</td><td>six exits named from memory</td></tr>
+<tr><td>35</td><td>2027-08-31</td><td>Practice the hide: the room that buys time</td><td>Dry: barricade, silence the phone, light discipline</td><td>a room chosen in three buildings, with the reason</td></tr>
+<tr><td>36</td><td>2027-09-07</td><td>Practice the fight decision: shoot / no-shoot under pressure</td><td>20 decision targets after a 30-second sprint</td><td>zero no-shoot hits, decisions explained aloud</td></tr>
+<tr><td>37</td><td>2027-09-14</td><td>Movement to cover under stress, live</td><td>50 rounds: sprint 15 m, take cover, engage</td><td>first shot within four seconds, from cover</td></tr>
+<tr><td>38</td><td>2027-09-21</td><td>Communications: the 911 call and the description</td><td>Rehearse the call aloud, twice, timed</td><td>a 30-second call with location, description, clothing</td></tr>
+<tr><td>39</td><td>2027-09-28</td><td>Stopping the threat: the decision framework, in writing</td><td>One page: when intervention is justified, and the exit if it is not</td><td>a written threshold, and the reasons against</td></tr>
+<tr><td>40</td><td>2027-10-05</td><td>Force-on-force: the corridor, inert, SO present</td><td>One corridor scenario with a referee and a stop word</td><td>you learn where your judgement fails</td></tr>
+<tr><td>41</td><td>2027-10-12</td><td>Casualty care in the scenario</td><td>TECC basics applied during a scenario with a dummy</td><td>care rendered before the scenario ends</td></tr>
+<tr><td>42</td><td>2027-10-19</td><td>Handoff to police: the words that prevent a mistake</td><td>Rehearse: hands visible, weapon down, exact words</td><td>you can state the handoff sequence cold</td></tr>
+<tr><td>43</td><td>2027-10-26</td><td>Enter the club match and score it honestly</td><td>Shoot the match; log score, faults, conditions</td><td>a match score and three lessons</td></tr>
+<tr><td>44</td><td>2027-11-02</td><td>Teach the safety brief to a newcomer</td><td>Brief, then supervise one box of ammunition</td><td>the newcomer states the rules back to you</td></tr>
+<tr><td>45</td><td>2027-11-09</td><td>Take the RO course or shadow the RO</td><td>Learn the club’s range-officer duties</td><td>you can run a line for ten minutes</td></tr>
+<tr><td>46</td><td>2027-11-16</td><td>The buddy system, written down</td><td>Agree what two friends check for each other; practise it</td><td>a written check both of you use</td></tr>
+<tr><td>47</td><td>2027-11-23</td><td>Film a session and shoot it again</td><td>Record, fix one thing, re-shoot</td><td>the second film is visibly better</td></tr>
+<tr><td>48</td><td>2027-11-30</td><td>The long session: 150 rounds to one plan</td><td>Write the plan; execute; log the fatigue curve</td><td>round 150 looks like round 20</td></tr>
+<tr><td>49</td><td>2027-12-07</td><td>Club work party: repair what you shoot on</td><td>An hour of targets and berms with the club</td><td>you gave an hour to the place</td></tr>
+<tr><td>50</td><td>2027-12-14</td><td>The year’s scores and scenarios, plotted</td><td>Graph scores by discipline; list scenarios run and lessons</td><td>a trend and a list, not a feeling</td></tr>
+<tr><td>51</td><td>2027-12-21</td><td>Qualification day against your own week-2 standard</td><td>Shoot the course you set in week 2; print the comparison</td><td>a printed before-and-after</td></tr>
+<tr><td>52</td><td>2027-12-28</td><td>Write the 2028 course of fire and book the dates</td><td>Standards and par times on one card; club nights and one match in the calendar</td><td>a card and three booked dates</td></tr>
+</tbody>
+</table>
+</div>
+<h2 id="wed--grappling-and-bjj"><a class="header" href="#wed--grappling-and-bjj">Wed — Grappling and BJJ</a></h2>
+<p><em>2027-01-06 through 2027-12-29. Fifty-two sessions.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-06</td><td>Shrimp, bridge, and the technical stand-up</td><td>100 shrimps, 50 bridges, 20 stand-ups</td><td>you can cross the room without using your hands</td></tr>
+<tr><td>2</td><td>2027-01-13</td><td>Posture and base from the bottom</td><td>5 rounds of nothing but keeping posture under a partner’s pressure</td><td>you are not flat when the round ends</td></tr>
+<tr><td>3</td><td>2027-01-20</td><td>Frames and the escape from side control</td><td>100 reps each of the two escapes</td><td>the escape is a frame, not a push</td></tr>
+<tr><td>4</td><td>2027-01-27</td><td>Flow: positional sparring, escapes only</td><td>5 rounds starting in bad positions</td><td>you escape at least twice per round</td></tr>
+<tr><td>5</td><td>2027-02-03</td><td>Closed guard: posture, grips, and the break</td><td>Drill the posture break 100 times</td><td>the partner’s posture breaks on the first pull</td></tr>
+<tr><td>6</td><td>2027-02-10</td><td>Closed guard: the hip bump and the scissor sweep</td><td>100 each, both sides</td><td>the sweep finishes with control, not luck</td></tr>
+<tr><td>7</td><td>2027-02-17</td><td>Submissions from guard: armbar and triangle</td><td>50 each side, controlled</td><td>you can finish without cranking</td></tr>
+<tr><td>8</td><td>2027-02-24</td><td>Flow: guard retention rounds</td><td>5 rounds, goal is not to be passed</td><td>passed fewer than twice per round</td></tr>
+<tr><td>9</td><td>2027-03-03</td><td>Passing: the torreando and the knee cut</td><td>100 each, both directions</td><td>the pass ends in side control, not a scramble</td></tr>
+<tr><td>10</td><td>2027-03-10</td><td>Half guard: the underhook and the recovery</td><td>100 reps of the underhook recovery</td><td>you get the underhook before the sweep</td></tr>
+<tr><td>11</td><td>2027-03-17</td><td>Butterfly guard and the basic hook sweep</td><td>100 each side</td><td>you can elevate a resisting partner</td></tr>
+<tr><td>12</td><td>2027-03-24</td><td>Flow: guard versus pass, alternating roles</td><td>6 rounds, swap every 90 seconds</td><td>both roles improve in one session</td></tr>
+<tr><td>13</td><td>2027-03-31</td><td>Mount: maintaining and the technical mount</td><td>5 rounds of mount retention</td><td>you stay mounted for a full minute twice</td></tr>
+<tr><td>14</td><td>2027-04-07</td><td>Mount escapes: elbow-knee and the bridge</td><td>100 each</td><td>you escape without giving the back</td></tr>
+<tr><td>15</td><td>2027-04-14</td><td>Back control: the seat belt and the choke</td><td>50 entries, 50 chokes, controlled</td><td>the choke is under the chin, not across it</td></tr>
+<tr><td>16</td><td>2027-04-21</td><td>Flow: back escapes and defences</td><td>5 rounds starting with the back taken</td><td>you escape at least once per round</td></tr>
+<tr><td>17</td><td>2027-04-28</td><td>Takedowns: the basic single leg</td><td>100 entries on a compliant partner</td><td>you finish the entry before the lift</td></tr>
+<tr><td>18</td><td>2027-05-05</td><td>Takedowns: the double leg and the sprawl</td><td>100 sprawls; 50 doubles</td><td>you sprawl to the hip, not the chest</td></tr>
+<tr><td>19</td><td>2027-05-12</td><td>Clinch: pummelling and the body lock</td><td>5 minutes of pummelling, 5 of body lock</td><td>you get double underhooks against resistance</td></tr>
+<tr><td>20</td><td>2027-05-19</td><td>Flow: takedown versus takedown defence</td><td>5 rounds, no submissions</td><td>the defence does not become a stall</td></tr>
+<tr><td>21</td><td>2027-05-26</td><td>Leg locks: the positions and the tap</td><td>Positions only, controlled, with a coach or a careful partner</td><td>you can name the danger positions and stop early</td></tr>
+<tr><td>22</td><td>2027-06-02</td><td>Leg lock defence: the basics</td><td>Hip escapes and knee-line recovery, 100 reps</td><td>you recover the knee line before the grip</td></tr>
+<tr><td>23</td><td>2027-06-09</td><td>Positional sparring at 60%</td><td>6 rounds, all positions, at a pace you can discuss</td><td>you can talk at the end of each round</td></tr>
+<tr><td>24</td><td>2027-06-16</td><td>Flow: six rounds, no instruction</td><td>Nothing but your own decisions</td><td>you can name what you chose and why</td></tr>
+<tr><td>25</td><td>2027-06-23</td><td>Pressure passing and the slow game</td><td>5 rounds of deliberate slow passing</td><td>the partner is tired, not hurt</td></tr>
+<tr><td>26</td><td>2027-06-30</td><td>Guard passing against a bigger partner</td><td>Technique only: 5 rounds, no strength</td><td>you pass at least once with position, not force</td></tr>
+<tr><td>27</td><td>2027-07-07</td><td>Escapes against a bigger partner</td><td>5 rounds of escapes only</td><td>you survive two minutes in each bad position</td></tr>
+<tr><td>28</td><td>2027-07-14</td><td>Flow: bigger-partner session, video</td><td>Film it; watch for strength leaks</td><td>three leaks identified</td></tr>
+<tr><td>29</td><td>2027-07-21</td><td>Breathing under pressure</td><td>Rounds where the only goal is nasal breathing</td><td>no mouth breathing in rounds 1 and 2</td></tr>
+<tr><td>30</td><td>2027-07-28</td><td>Neck care and the injury-prevention set</td><td>Daily neck and shoulder maintenance, 8 minutes</td><td>a seven-day streak logged</td></tr>
+<tr><td>31</td><td>2027-08-04</td><td>Mobility for grapplers: hips and spine</td><td>15-minute flow before and after</td><td>you can enter the positions without hesitation</td></tr>
+<tr><td>32</td><td>2027-08-11</td><td>The sport versus self-defence gap</td><td>Compare three techniques under both rulesets</td><td>you can name one place where sport habits hurt</td></tr>
+<tr><td>33</td><td>2027-08-18</td><td>Ground safety: the floor, the wall, the furniture</td><td>Walk the room; remove the hazards</td><td>the space passes a safety check</td></tr>
+<tr><td>34</td><td>2027-08-25</td><td>Multiple-attacker awareness on the ground</td><td>Drills that teach standing up early</td><td>you prioritise the stand-up every time</td></tr>
+<tr><td>35</td><td>2027-09-01</td><td>The older grappler: recovery between rounds</td><td>Rounds with measured rest; note recovery</td><td>your fourth round matches your first</td></tr>
+<tr><td>36</td><td>2027-09-08</td><td>Technique auditing: the five you actually use</td><td>List them; drill only those for a session</td><td>five named, each drilled 50 times</td></tr>
+<tr><td>37</td><td>2027-09-15</td><td>The one you avoid</td><td>Identify it; drill it 100 times, badly and slowly</td><td>it stops being a hole</td></tr>
+<tr><td>38</td><td>2027-09-22</td><td>Competition rules as a training tool</td><td>Read the rules; score your own rounds</td><td>you can referee a round correctly</td></tr>
+<tr><td>39</td><td>2027-09-29</td><td>Flow: six rounds with a scorecard</td><td>Score position, not submissions</td><td>a written scorecard with notes</td></tr>
+<tr><td>40</td><td>2027-10-06</td><td>Guard retention against a passer who is better</td><td>Six rounds; goal is survival and patience</td><td>passed less often than last month</td></tr>
+<tr><td>41</td><td>2027-10-13</td><td>Submissions as the last resort</td><td>Rounds where you win by position only</td><td>zero sloppy submissions attempted</td></tr>
+<tr><td>42</td><td>2027-10-20</td><td>Takedown entries under fatigue</td><td>20 entries after a conditioning set</td><td>the twentieth entry is as safe as the first</td></tr>
+<tr><td>43</td><td>2027-10-27</td><td>Flow: the whole game, no breaks</td><td>Twenty minutes continuous, low pace</td><td>you finish able to talk</td></tr>
+<tr><td>44</td><td>2027-11-03</td><td>The wall: wrestling against the wall</td><td>5 rounds with the wall behind you</td><td>you turn off the wall without giving the back</td></tr>
+<tr><td>45</td><td>2027-11-10</td><td>Getting up in a real room, not a mat</td><td>Technical stand-ups on a hard floor, controlled</td><td>you can rise without a hand down</td></tr>
+<tr><td>46</td><td>2027-11-17</td><td>Teaching it: run the warm-up</td><td>Lead the warm-up for one person or the group</td><td>they know what comes next</td></tr>
+<tr><td>47</td><td>2027-11-24</td><td>The annual skills inventory</td><td>List every technique taught; mark usable, learning, unknown</td><td>a page with honest marks</td></tr>
+<tr><td>48</td><td>2027-12-01</td><td>Film review: your three worst habits</td><td>Watch three rounds; name three habits</td><td>three habits with a prescribed drill</td></tr>
+<tr><td>49</td><td>2027-12-08</td><td>The deload week: mobility and position only</td><td>No sparring; positions and breath</td><td>you end wanting to spar</td></tr>
+<tr><td>50</td><td>2027-12-15</td><td>Late-stage submission defence</td><td>50 reps of the hitchhiker escape and the leg pummel after the grip is set</td><td>you escape after the grip, not before it</td></tr>
+<tr><td>51</td><td>2027-12-22</td><td>Choose the year’s thread</td><td>One position, one submission, one escape: name them</td><td>three named, with the drill for each</td></tr>
+<tr><td>52</td><td>2027-12-29</td><td>Set the 2028 game and book the room</td><td>One position, one submission, one escape; open mats and a coach session dated</td><td>three named, three dates booked</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="thu--gripping-seizing-chin-na-restraint"><a class="header" href="#thu--gripping-seizing-chin-na-restraint">Thu — Gripping, seizing, chin na, restraint</a></h2>
+<p><em>2027-01-07 through 2027-12-30. Fifty-two sessions.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-07</td><td>Grip taxonomy: crush, pinch, support, and the wrist</td><td>Test all four on improvised objects; log the numbers</td><td>four grips measured, one baseline recorded</td></tr>
+<tr><td>2</td><td>2027-01-14</td><td>The wrist lock: mechanics and the safety tap</td><td>50 reps on a cooperative partner, slow</td><td>the partner taps before it hurts</td></tr>
+<tr><td>3</td><td>2027-01-21</td><td>The elbow: locks that require the shoulder</td><td>50 reps each direction, with a safety word</td><td>you can stop the lock at any point</td></tr>
+<tr><td>4</td><td>2027-01-28</td><td>Shoulder control and the frame</td><td>Positional drills: 5 rounds of shoulder control</td><td>you can hold without cranking</td></tr>
+<tr><td>5</td><td>2027-02-04</td><td>Pain compliance: where it is legal, where it is not</td><td>Read the use-of-force standard; write the boundary</td><td>a written boundary you would defend</td></tr>
+<tr><td>6</td><td>2027-02-11</td><td>Taking the wrist to the ground</td><td>Technique on a compliant partner, 30 reps</td><td>you finish with control, not speed</td></tr>
+<tr><td>7</td><td>2027-02-18</td><td>Standing restraint: the escort position</td><td>10 minutes of escorting a compliant partner</td><td>the partner cannot spin out</td></tr>
+<tr><td>8</td><td>2027-02-25</td><td>The bent-arm lock and the walk</td><td>50 reps of the walking escort hold</td><td>the hold survives a change of direction</td></tr>
+<tr><td>9</td><td>2027-03-04</td><td>Handcuffing: the mechanics, done safely</td><td>Practise on a partner, consensually, with a spotter</td><td>you can cuff in under 15 seconds, hands in front and behind</td></tr>
+<tr><td>10</td><td>2027-03-11</td><td>Handcuffing: the mistakes that hurt people</td><td>Read a published list; demonstrate each error</td><td>you can name five errors and show two</td></tr>
+<tr><td>11</td><td>2027-03-18</td><td>Positional asphyxia: the rule that never bends</td><td>Study the guidance; write the rule on the wall</td><td>the rule is posted where you train</td></tr>
+<tr><td>12</td><td>2027-03-25</td><td>First aid after restraint</td><td>Recovery position, monitoring, when to call</td><td>a written post-restraint protocol</td></tr>
+<tr><td>13</td><td>2027-04-01</td><td>Multi-person restraint coordination</td><td>Three people, one compliant partner, roles</td><td>the team can restrain without chaos</td></tr>
+<tr><td>14</td><td>2027-04-08</td><td>Breaking grips: the wrist release set</td><td>100 releases against a gripping partner</td><td>your release is a turn, not a yank</td></tr>
+<tr><td>15</td><td>2027-04-15</td><td>Countering the grab from behind</td><td>30 reps each: bear hug, choke attempt, wrist grab</td><td>you escape without a spin</td></tr>
+<tr><td>16</td><td>2027-04-22</td><td>Clothing grabs and the roll-out</td><td>50 reps each: collar, sleeve, jacket</td><td>you know which grab wins</td></tr>
+<tr><td>17</td><td>2027-04-29</td><td>Control on the ground without a submission</td><td>Positional control drills: knee-on-chest, scarf, kesa</td><td>you keep control for 60 seconds twice</td></tr>
+<tr><td>18</td><td>2027-05-06</td><td>Restraint in a chair and a vehicle seat</td><td>Compliant partner, careful, documented</td><td>you can secure and release safely</td></tr>
+<tr><td>19</td><td>2027-05-13</td><td>Grip strength: the hanging and the crushing sets</td><td>Dead hangs, towel hangs, crushers; log times</td><td>two numbers recorded, one improved over four weeks</td></tr>
+<tr><td>20</td><td>2027-05-20</td><td>Grip endurance: the long hold</td><td>Holds to failure, three rounds, logged</td><td>times recorded and compared to week 19</td></tr>
+<tr><td>21</td><td>2027-05-27</td><td>Seizing a weapon arm: the principle, not the trick</td><td>Study one principle set; drill footwork and angles only</td><td>you can state why you move off-line first</td></tr>
+<tr><td>22</td><td>2027-06-03</td><td>Retention by grip: keeping what is yours</td><td>Practice the two-handed retention posture, dry</td><td>you can keep hold while backing up</td></tr>
+<tr><td>23</td><td>2027-06-10</td><td>The ethics of force, written down</td><td>Write your own one-page rule: when, how much, and why not</td><td>a page you would show your pastor</td></tr>
+<tr><td>24</td><td>2027-06-17</td><td>Teaching restraint safely</td><td>Teach the escort hold to one person; supervise</td><td>they can apply and release it cleanly</td></tr>
+<tr><td>25</td><td>2027-06-24</td><td>The older body: joints, recovery, and quitting early</td><td>A session that stops at 70% of capacity</td><td>you stopped on purpose and can say why</td></tr>
+<tr><td>26</td><td>2027-07-01</td><td>Hand, wrist, and finger maintenance</td><td>Finger extensions, wrist prep, and the cold-room test</td><td>daily practice for seven days</td></tr>
+<tr><td>27</td><td>2027-07-08</td><td>Grip in the cold: what fails first</td><td>Cold-room drills: fine motor tests before and after</td><td>a measured degradation in your own hands</td></tr>
+<tr><td>28</td><td>2027-07-15</td><td>Flow: five minutes of continuous control</td><td>One partner, no strikes, keep contact and control</td><td>you never lose connection</td></tr>
+<tr><td>29</td><td>2027-07-22</td><td>The audit: what you would actually do</td><td>Walk through ten scenarios in writing</td><td>ten scenarios with a first move each</td></tr>
+<tr><td>30</td><td>2027-07-29</td><td>Documentation: what an incident report needs</td><td>Write a template; fill it for a drill</td><td>the template takes five minutes to complete</td></tr>
+<tr><td>31</td><td>2027-08-05</td><td>De-escalation with contact: the closing distance</td><td>Role-play ten approaches; stop at the threshold</td><td>eight end without a grip</td></tr>
+<tr><td>32</td><td>2027-08-12</td><td>The grab bag: five restraints you can teach</td><td>Choose five; demonstrate each; note the risks</td><td>five demonstrated, five risks named</td></tr>
+<tr><td>33</td><td>2027-08-19</td><td>Body mechanics: leverage over strength</td><td>Leverage drills with a heavier partner</td><td>you move them without pushing</td></tr>
+<tr><td>34</td><td>2027-08-26</td><td>Balance disruption: the off-balance before the lock</td><td>50 reps of off-balancing only</td><td>the partner’s heel lifts before the lock</td></tr>
+<tr><td>35</td><td>2027-09-02</td><td>The recovery position and the handover</td><td>Practise the handover script to a third party</td><td>a stranger understands the state of the person in 30 seconds</td></tr>
+<tr><td>36</td><td>2027-09-09</td><td>Grip and the tools: knives, batons, and bags</td><td>Dry: how a grip changes with a tool in hand</td><td>three tools, three grip changes</td></tr>
+<tr><td>37</td><td>2027-09-16</td><td>Wrist locks from the ground</td><td>Positional, controlled, on the mat</td><td>you can apply and release without injury</td></tr>
+<tr><td>38</td><td>2027-09-23</td><td>Chin na as a system: the five families</td><td>Study the five families; demonstrate one of each</td><td>five demonstrated, named correctly</td></tr>
+<tr><td>39</td><td>2027-09-30</td><td>Flow: continuous control for ten minutes</td><td>One partner, changes of position, no strikes</td><td>ten minutes without losing the grip</td></tr>
+<tr><td>40</td><td>2027-10-07</td><td>The ethical line: pain as instruction</td><td>Write the rule for when pain is teaching and when it is bullying</td><td>a written rule with examples</td></tr>
+<tr><td>41</td><td>2027-10-14</td><td>Restraint and the law: your state’s language</td><td>Read the statute; summarise in five lines</td><td>five lines, no hedging</td></tr>
+<tr><td>42</td><td>2027-10-21</td><td>Scenario: the trespasser who will not leave</td><td>Options, words, thresholds, and the call</td><td>a decision tree, written</td></tr>
+<tr><td>43</td><td>2027-10-28</td><td>Scenario: the person in crisis</td><td>De-escalation, distance, and the handover to medics</td><td>a written script and a practised one</td></tr>
+<tr><td>44</td><td>2027-11-04</td><td>Teaching the year’s restraint set</td><td>Teach three holds to one person; supervise</td><td>they can apply all three</td></tr>
+<tr><td>45</td><td>2027-11-11</td><td>The strength you actually need</td><td>Test: carry, hold, and hang; compare to January</td><td>three numbers compared</td></tr>
+<tr><td>46</td><td>2027-11-18</td><td>The deload: mobility, hands, and nothing else</td><td>Hand and wrist mobility only</td><td>you end with less pain, not more</td></tr>
+<tr><td>47</td><td>2027-11-25</td><td>The two-handed control grip: mechanics</td><td>50 reps on a cooperative partner, both hands</td><td>the partner cannot pull free without a fight</td></tr>
+<tr><td>48</td><td>2027-12-02</td><td>Kneeling and seated control</td><td>Positional drills on the mat, controlled</td><td>you can hold seated control for 60 seconds</td></tr>
+<tr><td>49</td><td>2027-12-09</td><td>Two-person restraint: the handoff</td><td>Three repetitions with two partners and a spotter</td><td>the handoff happens without a gap</td></tr>
+<tr><td>50</td><td>2027-12-16</td><td>The fifteen-second control test</td><td>Timed: from first contact to secure control</td><td>under fifteen seconds, safely, twice</td></tr>
+<tr><td>51</td><td>2027-12-23</td><td>Choose the year’s thread</td><td>One hold, one release, one scenario: name them</td><td>three named with drills</td></tr>
+<tr><td>52</td><td>2027-12-30</td><td>Plan 2028’s restraint work and who you will teach</td><td>Three holds to the timed standard; name the person you will train</td><td>three holds timed, one person named with a date</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="fri--money-power-status-politics-propaganda-logistics-strategy"><a class="header" href="#fri--money-power-status-politics-propaganda-logistics-strategy">Fri — Money, power, status, politics, propaganda, logistics, strategy</a></h2>
+<p><em>2027-01-08 through 2027-12-31. Fifty-two sessions.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-08</td><td>Money: the ledger you already keep</td><td>Reconcile last month to the penny; find three leaks</td><td>three leaks named with a fix each</td></tr>
+<tr><td>2</td><td>2027-01-15</td><td>Budget as a plan, not a mood</td><td>Write the year’s budget; compare to actual</td><td>variance under 10% on the big three lines</td></tr>
+<tr><td>3</td><td>2027-01-22</td><td>Tax: what you owe, when, and the paperwork</td><td>Read the forms; build a folder that answers an audit</td><td>a folder a stranger could navigate</td></tr>
+<tr><td>4</td><td>2027-01-29</td><td>Insurance: what it covers and what it does not</td><td>Read the policy; write the exclusions down</td><td>five exclusions you did not know</td></tr>
+<tr><td>5</td><td>2027-02-05</td><td>Debt and interest: the arithmetic of being poor</td><td>Calculate the true cost of every balance</td><td>one balance eliminated or refinanced</td></tr>
+<tr><td>6</td><td>2027-02-12</td><td>Saving rate versus return: which lever moves</td><td>Model both; find the break-even</td><td>a number, not an opinion</td></tr>
+<tr><td>7</td><td>2027-02-19</td><td>Investing: the three-fund argument</td><td>Read one book chapter; write your policy statement</td><td>a one-page policy you will not change in a panic</td></tr>
+<tr><td>8</td><td>2027-02-26</td><td>Risk: what would ruin you</td><td>List the five ruinous outcomes; price the hedges</td><td>five named, two hedged</td></tr>
+<tr><td>9</td><td>2027-03-05</td><td>Power: the sources, and which you have</td><td>Map your actual sources of power on one page</td><td>a map with three strengths and two gaps</td></tr>
+<tr><td>10</td><td>2027-03-12</td><td>Status: signals, costs, and the ones you pay for</td><td>Audit what you signal and what it costs</td><td>three signals dropped</td></tr>
+<tr><td>11</td><td>2027-03-19</td><td>Reputation: the compounding asset</td><td>List what you want to be known for; check the evidence</td><td>one gap between claim and evidence</td></tr>
+<tr><td>12</td><td>2027-03-26</td><td>Networks: the hundred people who matter</td><td>Build the list; classify by reciprocity</td><td>a list with twenty live contacts</td></tr>
+<tr><td>13</td><td>2027-04-02</td><td>Politics: coalitions in a small town</td><td>Map three local decisions and who moved them</td><td>a map of one decision</td></tr>
+<tr><td>14</td><td>2027-04-09</td><td>Bureaucracy: the terrain and the paths</td><td>Learn one office’s actual process end to end</td><td>you can describe the path without notes</td></tr>
+<tr><td>15</td><td>2027-04-16</td><td>Propaganda: the four moves</td><td>Study one framework; find it in three articles</td><td>three examples, annotated</td></tr>
+<tr><td>16</td><td>2027-04-23</td><td>Fear as a product: the stampede model</td><td>Read your own notes; test the model on one campaign</td><td>a written test with the evidence</td></tr>
+<tr><td>17</td><td>2027-04-30</td><td>Media literacy: the source, the span, the incentive</td><td>Take three claims; trace each to its origin</td><td>three claims traced or abandoned</td></tr>
+<tr><td>18</td><td>2027-05-07</td><td>Measurement: what a number can and cannot prove</td><td>Take three published numbers; find their method</td><td>three numbers with method and limits</td></tr>
+<tr><td>19</td><td>2027-05-14</td><td>Logistics: inventory, maintenance, and the winter</td><td>Count everything you depend on; list the failure points</td><td>a list with two spares ordered</td></tr>
+<tr><td>20</td><td>2027-05-21</td><td>Logistics: the fuel, the water, the power</td><td>Calculate days of autonomy; find the weakest link</td><td>a number of days, and one fix</td></tr>
+<tr><td>21</td><td>2027-05-28</td><td>Strategy: Sun Tzu, terrain</td><td>Read the terrain chapter; map your own terrain</td><td>one page applying it to your year</td></tr>
+<tr><td>22</td><td>2027-06-04</td><td>Strategy: Sun Tzu, deception</td><td>Read the chapter; find where you deceive yourself</td><td>three self-deceptions named</td></tr>
+<tr><td>23</td><td>2027-06-11</td><td>Strategy: Sun Tzu, the economy of force</td><td>Read the chapter; cut one commitment</td><td>one commitment cut, in writing</td></tr>
+<tr><td>24</td><td>2027-06-18</td><td>Strategy: Sun Tzu, the spies</td><td>Read the chapter; list your intelligence sources</td><td>five sources, ranked by reliability</td></tr>
+<tr><td>25</td><td>2027-06-25</td><td>Strategy: OODA and the tempo of a small life</td><td>Apply the loop to one recurring decision</td><td>one decision made faster and better</td></tr>
+<tr><td>26</td><td>2027-07-02</td><td>Strategy: manoeuvre versus attrition</td><td>Compare two campaigns: yours and one historical</td><td>one lesson you can act on</td></tr>
+<tr><td>27</td><td>2027-07-09</td><td>Strategy: friction, and why plans fail</td><td>List the friction in your own week</td><td>three frictions with a design fix</td></tr>
+<tr><td>28</td><td>2027-07-16</td><td>Strategy: wargaming a month</td><td>Play the month forward on paper, twice</td><td>two branches, one chosen</td></tr>
+<tr><td>29</td><td>2027-07-23</td><td>Negotiation: the walk-away and the first offer</td><td>Read one chapter; prepare one real negotiation</td><td>a prepared sheet with the walk-away number</td></tr>
+<tr><td>30</td><td>2027-07-30</td><td>Negotiation: the small deals that set the tone</td><td>Practise three low-stakes negotiations</td><td>three completed, each with a lesson</td></tr>
+<tr><td>31</td><td>2027-08-06</td><td>Opsec: what you say, who hears it, what it costs</td><td>Audit your own information leakage</td><td>three leaks closed</td></tr>
+<tr><td>32</td><td>2027-08-13</td><td>Opsec: the metadata you leave</td><td>Check what your files and accounts say about you</td><td>a list, with three fixes applied</td></tr>
+<tr><td>33</td><td>2027-08-20</td><td>The portfolio: which ventures deserve an hour</td><td>Score every venture on cash, learning, and joy</td><td>three kept, three pruned</td></tr>
+<tr><td>34</td><td>2027-08-27</td><td>The portfolio: the one that pays</td><td>Name the venture that actually earns; measure it</td><td>a number for hours against dollars</td></tr>
+<tr><td>35</td><td>2027-09-03</td><td>Money and power: the ethical question</td><td>Write what you will not do for money</td><td>a page with three refusals</td></tr>
+<tr><td>36</td><td>2027-09-10</td><td>Status and the local economy</td><td>Map who decides what in your town, honestly</td><td>ten names and their actual influence</td></tr>
+<tr><td>37</td><td>2027-09-17</td><td>Propaganda: the counter-move, written</td><td>Draft the one page you would publish</td><td>a page that argues without insult</td></tr>
+<tr><td>38</td><td>2027-09-24</td><td>The annual audit: money, risk, and commitments</td><td>One page; three numbers; three cuts</td><td>a page with three cuts made</td></tr>
+<tr><td>39</td><td>2027-10-01</td><td>The annual audit: relationships and reputation</td><td>List who you owe, and what</td><td>three debts paid or scheduled</td></tr>
+<tr><td>40</td><td>2027-10-08</td><td>Reading week: the strategy shelf</td><td>Read one book properly; write one page</td><td>a page with the argument, not a summary</td></tr>
+<tr><td>41</td><td>2027-10-15</td><td>The wargame: next quarter</td><td>Play it twice; write the branches</td><td>a page with two plans and a trigger for each</td></tr>
+<tr><td>42</td><td>2027-10-22</td><td>The accounting of attention</td><td>Tally the week’s hours by category</td><td>one category cut by half</td></tr>
+<tr><td>43</td><td>2027-10-29</td><td>The one-page plan for the year</td><td>Whole life on one page: hours, money, commitments</td><td>a page that fits on the wall</td></tr>
+<tr><td>44</td><td>2027-11-05</td><td>Teaching it: explain the terrain to someone</td><td>Teach one strategy idea to one person</td><td>they can apply it to their own week</td></tr>
+<tr><td>45</td><td>2027-11-12</td><td>The deload: no new inputs</td><td>No reading, no planning; just the ledger</td><td>you did not buy anything for a week</td></tr>
+<tr><td>46</td><td>2027-11-19</td><td>Cash flow: the ninety-day forecast</td><td>Build it from the ledger; find the tight month</td><td>one month named, one lever identified</td></tr>
+<tr><td>47</td><td>2027-11-26</td><td>Contracts: the three clauses that matter</td><td>Read one contract properly; mark scope, term, and exit</td><td>three clauses understood, one renegotiated</td></tr>
+<tr><td>48</td><td>2027-12-03</td><td>Reading a balance sheet in twenty minutes</td><td>Take one public company; find its three weakest numbers</td><td>three numbers, correctly read</td></tr>
+<tr><td>49</td><td>2027-12-10</td><td>Status in a small room: the cost of being right</td><td>Review three arguments you won; price them</td><td>one apology made, or one deliberately withheld</td></tr>
+<tr><td>50</td><td>2027-12-17</td><td>The quiet ledger: attention spent</td><td>Tally a week’s hours by what you actually chose</td><td>one hour reclaimed and reassigned</td></tr>
+<tr><td>51</td><td>2027-12-24</td><td>Choose the year’s thread</td><td>One system, one question, one measurement</td><td>three named</td></tr>
+<tr><td>52</td><td>2027-12-31</td><td>The 2028 operating plan: hours, money, commitments</td><td>One page: what gets the hours, what gets cut, what gets no decision until March</td><td>a page that fits on the wall, dated</td></tr>
+</tbody>
+</table>
+</div>
+<hr>
+<h2 id="sat--qigong-yoga-breathwork-healing-sleep-recovery-rest"><a class="header" href="#sat--qigong-yoga-breathwork-healing-sleep-recovery-rest">Sat — Qigong, yoga, breathwork, healing, sleep, recovery, rest</a></h2>
+<p><em>2027-01-09 through 2028-01-01. Fifty-two sessions.</em></p>
+<div class="table-wrapper">
+<table>
+<thead>
+<tr><th>Week</th><th>Date</th><th>Topic</th><th>The drill</th><th>Done when</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>2027-01-09</td><td>Standing: zhan zhuang, the basic posture</td><td>20 minutes standing, 5 in the morning, 5 at night</td><td>you can stand 20 minutes without shifting</td></tr>
+<tr><td>2</td><td>2027-01-16</td><td>The eight brocades (ba duan jin)</td><td>Learn all eight; practise slowly twice</td><td>the sequence from memory</td></tr>
+<tr><td>3</td><td>2027-01-23</td><td>The six healing sounds</td><td>One sound per day; note the effect</td><td>six sounds, six notes</td></tr>
+<tr><td>4</td><td>2027-01-30</td><td>Yoga: sun salutation A, ten rounds</td><td>Ten rounds, breath-linked, slow</td><td>ten rounds without losing the breath count</td></tr>
+<tr><td>5</td><td>2027-02-06</td><td>Yoga: the hip series</td><td>Pigeon, lizard, 90/90, five minutes each</td><td>hips open enough to sit cross-legged comfortably</td></tr>
+<tr><td>6</td><td>2027-02-13</td><td>Yoga: the spine series</td><td>Cat-cow, thread-the-needle, twists</td><td>you can rotate without holding your breath</td></tr>
+<tr><td>7</td><td>2027-02-20</td><td>Restorative and yin: the long holds</td><td>Three holds of five minutes each</td><td>you can be still for five minutes</td></tr>
+<tr><td>8</td><td>2027-02-27</td><td>Pranayama: ujjayi, the ocean breath</td><td>Ten minutes, seated</td><td>the sound is steady, the breath even</td></tr>
+<tr><td>9</td><td>2027-03-06</td><td>Pranayama: nadi shodhana</td><td>Ten minutes, alternating nostrils</td><td>the count is equal on both sides</td></tr>
+<tr><td>10</td><td>2027-03-13</td><td>Pranayama: bhramari and the humming breath</td><td>Ten minutes</td><td>the vibration is felt in the chest</td></tr>
+<tr><td>11</td><td>2027-03-20</td><td>Box breathing, extended</td><td>Ten minutes of 4-4-4-4; then 5-5-5-5</td><td>the count holds through distraction</td></tr>
+<tr><td>12</td><td>2027-03-27</td><td>Resonance breathing at 5.5</td><td>Ten minutes, twice daily</td><td>breaths per minute under six</td></tr>
+<tr><td>13</td><td>2027-04-03</td><td>The physiological sigh, drilled</td><td>Twenty rounds, then ten minutes of practice</td><td>you can down-regulate in three breaths</td></tr>
+<tr><td>14</td><td>2027-04-10</td><td>Breath and the cold: the safe version</td><td>Cold exposure with nasal breathing only, no holds, never alone</td><td>you end warm and calm</td></tr>
+<tr><td>15</td><td>2027-04-17</td><td>Sleep: the protocol, reviewed</td><td>Review the sleep room, light, caffeine, and the log</td><td>three fixes applied</td></tr>
+<tr><td>16</td><td>2027-04-24</td><td>Sleep: the wind-down hour</td><td>Design and run a 60-minute wind-down</td><td>in bed by 20:30, three nights running</td></tr>
+<tr><td>17</td><td>2027-05-01</td><td>Sleep: the naps and the afternoon trough</td><td>20-minute naps only, before 14:00</td><td>a week of naps without grogginess</td></tr>
+<tr><td>18</td><td>2027-05-08</td><td>Recovery: reading your own signals</td><td>Score sleep, soreness, mood, and appetite daily for a week</td><td>seven days of data, one pattern</td></tr>
+<tr><td>19</td><td>2027-05-15</td><td>Recovery: the deload, planned and taken</td><td>A week at half volume, on purpose</td><td>you finish stronger, not restless</td></tr>
+<tr><td>20</td><td>2027-05-22</td><td>Qigong: the microcosmic orbit, introduction</td><td>Learn the sequence; practise seated</td><td>the circuit from memory</td></tr>
+<tr><td>21</td><td>2027-05-29</td><td>Qigong: the walking practice</td><td>Twenty minutes of slow walking with the breath</td><td>the walk and breath stay linked</td></tr>
+<tr><td>22</td><td>2027-06-05</td><td>Meditation: the anchor and the drift</td><td>Fifteen minutes, noting drift, ten times</td><td>you can return to the anchor in under five breaths</td></tr>
+<tr><td>23</td><td>2027-06-12</td><td>Meditation: the open practice</td><td>Fifteen minutes, no anchor</td><td>you can sit without fidgeting</td></tr>
+<tr><td>24</td><td>2027-06-19</td><td>Prayer: the Holy Hour, unhurried</td><td>One full hour, no clock-watching</td><td>you finished without checking the time</td></tr>
+<tr><td>25</td><td>2027-06-26</td><td>Prayer: intercession as a discipline</td><td>A written list, prayed slowly</td><td>a list with names, and you prayed it</td></tr>
+<tr><td>26</td><td>2027-07-03</td><td>The examen, done properly</td><td>Five minutes: gratitude, fault, resolution</td><td>three lines written</td></tr>
+<tr><td>27</td><td>2027-07-10</td><td>Fasting: the short fast, safe</td><td>16 hours, water only, no training that day</td><td>you broke the fast calmly, not desperately</td></tr>
+<tr><td>28</td><td>2027-07-17</td><td>Fasting: the longer fast, prepared</td><td>24 hours, planned, with a light day either side</td><td>you planned it and did it</td></tr>
+<tr><td>29</td><td>2027-07-24</td><td>Healing: the injury you have been ignoring</td><td>Assess it honestly; book or begin the fix</td><td>a plan with a date</td></tr>
+<tr><td>30</td><td>2027-07-31</td><td>Healing: sleep as the repair mechanism</td><td>One week of 20:30 bedtimes</td><td>seven nights logged</td></tr>
+<tr><td>31</td><td>2027-08-07</td><td>Mobility: the daily minimum</td><td>Ten minutes, every day, for a week</td><td>seven days, no exceptions</td></tr>
+<tr><td>32</td><td>2027-08-14</td><td>Mobility: the feet and the ankles</td><td>Toe spreads, calf raises, ankle circles</td><td>you can squat with heels down</td></tr>
+<tr><td>33</td><td>2027-08-21</td><td>Mobility: the shoulders and the neck</td><td>Hangs, CARs, and the wall slides</td><td>overhead reach improves measurably</td></tr>
+<tr><td>34</td><td>2027-08-28</td><td>Self-massage and the lacrosse ball</td><td>Twenty minutes on the tight spots</td><td>three spots found and worked</td></tr>
+<tr><td>35</td><td>2027-09-04</td><td>Heat: the sauna or the hot bath</td><td>15–20 minutes, hydrated, then cool down</td><td>you slept better that night</td></tr>
+<tr><td>36</td><td>2027-09-11</td><td>Cold: the house as the practice</td><td>A winter week at 45°F, layers, outdoors daily</td><td>you stopped noticing the cold</td></tr>
+<tr><td>37</td><td>2027-09-18</td><td>Rest: the Sabbath, kept</td><td>A full day: no work, no measuring, no screen</td><td>the day was kept and not negotiated</td></tr>
+<tr><td>38</td><td>2027-09-25</td><td>Rest: the nap as a skill</td><td>Three naps, 20 minutes, at the same time</td><td>you woke without an alarm</td></tr>
+<tr><td>39</td><td>2027-10-02</td><td>Silence: the hour without words</td><td>One hour, no speech, no input</td><td>you did not narrate it to yourself</td></tr>
+<tr><td>40</td><td>2027-10-09</td><td>Walking: the long slow pray</td><td>Ninety minutes, no destination</td><td>you finished without wanting it to end</td></tr>
+<tr><td>41</td><td>2027-10-16</td><td>Breath and the bag: the bridge session</td><td>Bag rounds where the only goal is breathing</td><td>nasal breathing through five rounds</td></tr>
+<tr><td>42</td><td>2027-10-23</td><td>Breath and the mat: the bridge session</td><td>Grappling rounds where breathing is the score</td><td>no breath-holds in any round</td></tr>
+<tr><td>43</td><td>2027-10-30</td><td>Breath and the iron: the bridge session</td><td>Lifting with exhale on effort, never holding</td><td>no Valsalva, no strain</td></tr>
+<tr><td>44</td><td>2027-11-06</td><td>The deload week: nothing but rest</td><td>No training, no fasting, no cold. Sleep and walk</td><td>you ended restless and healthy</td></tr>
+<tr><td>45</td><td>2027-11-13</td><td>Read: one book on breath or sleep</td><td>Read it properly; write one page</td><td>a page with the argument</td></tr>
+<tr><td>46</td><td>2027-11-20</td><td>Read: one book on healing or the body</td><td>Same method</td><td>a page with one thing you will change</td></tr>
+<tr><td>47</td><td>2027-11-27</td><td>Teaching it: teach the breath</td><td>Teach 4-6 breathing to one person</td><td>they can do it without you</td></tr>
+<tr><td>48</td><td>2027-12-04</td><td>Set the 2028 recovery baseline</td><td>Record sleep hours, breaths per minute, pain, mobility reach: the numbers January will beat</td><td>four numbers written down</td></tr>
+<tr><td>49</td><td>2027-12-11</td><td>Breath: the seated retention test, safe</td><td>Measure comfortable breath-hold, seated, never in water, no strain</td><td>a number, and no dizziness</td></tr>
+<tr><td>50</td><td>2027-12-18</td><td>Sleep: the dark room and the wake-time audit</td><td>Check blackout, temperature, and seven days of wake times</td><td>seven identical wake times logged</td></tr>
+<tr><td>51</td><td>2027-12-25</td><td>Choose the year’s thread</td><td>One practice, one measure, one commitment</td><td>three named</td></tr>
+<tr><td>52</td><td>2028-01-01</td><td>Plan the 2028 practice: daily minimums and monthly checkpoints</td><td>Write the daily floor and the twelve checkpoints, dated</td><td>twelve dated checkpoints, one floor</td></tr>
+</tbody>
+</table>
+</div>
 
                     </main>
 
                     <nav class="nav-wrapper" aria-label="Page navigation">
                         <!-- Mobile navigation buttons -->
 
-                            <a rel="next prefetch" href="BigPicture.html" class="mobile-nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                                <i class="fa fa-angle-right"></i>
-                            </a>
 
                         <div style="clear: both"></div>
                     </nav>
@@ -271,29 +639,15 @@
 
             <nav class="nav-wide-wrapper" aria-label="Page navigation">
 
-                    <a rel="next prefetch" href="BigPicture.html" class="nav-chapters next" title="Next chapter" aria-label="Next chapter" aria-keyshortcuts="Right">
-                        <i class="fa fa-angle-right"></i>
-                    </a>
             </nav>
 
         </div>
 
-        <!-- Livereload script (if served using the cli tool) -->
-        <script>
-            const wsProtocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
-            const wsAddress = wsProtocol + "//" + location.host + "/" + "__livereload";
-            const socket = new WebSocket(wsAddress);
-            socket.onmessage = function (event) {
-                if (event.data === "reload") {
-                    socket.close();
-                    location.reload();
-                }
-            };
-
-            window.onbeforeunload = function() {
-                socket.close();
-            }
-        </script>
+        <template id=fa-eye><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M288 32c-80.8 0-145.5 36.8-192.6 80.6C48.6 156 17.3 208 2.5 243.7c-3.3 7.9-3.3 16.7 0 24.6C17.3 304 48.6 356 95.4 399.4C142.5 443.2 207.2 480 288 480s145.5-36.8 192.6-80.6c46.8-43.5 78.1-95.4 93-131.1c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C433.5 68.8 368.8 32 288 32zM432 256c0 79.5-64.5 144-144 144s-144-64.5-144-144s64.5-144 144-144s144 64.5 144 144zM288 192c0 35.3-28.7 64-64 64c-11.5 0-22.3-3-31.6-8.4c-.2 2.8-.4 5.5-.4 8.4c0 53 43 96 96 96s96-43 96-96s-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6z"/></svg></span></template>
+        <template id=fa-eye-slash><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M38.8 5.1C28.4-3.1 13.3-1.2 5.1 9.2S-1.2 34.7 9.2 42.9l592 464c10.4 8.2 25.5 6.3 33.7-4.1s6.3-25.5-4.1-33.7L525.6 386.7c39.6-40.6 66.4-86.1 79.9-118.4c3.3-7.9 3.3-16.7 0-24.6c-14.9-35.7-46.2-87.7-93-131.1C465.5 68.8 400.8 32 320 32c-68.2 0-125 26.3-169.3 60.8L38.8 5.1zM223.1 149.5C248.6 126.2 282.7 112 320 112c79.5 0 144 64.5 144 144c0 24.9-6.3 48.3-17.4 68.7L408 294.5c5.2-11.8 8-24.8 8-38.5c0-53-43-96-96-96c-2.8 0-5.6 .1-8.4 .4c5.3 9.3 8.4 20.1 8.4 31.6c0 10.2-2.4 19.8-6.6 28.3l-90.3-70.8zm223.1 298L373 389.9c-16.4 6.5-34.3 10.1-53 10.1c-79.5 0-144-64.5-144-144c0-6.9 .5-13.6 1.4-20.2L83.1 161.5C60.3 191.2 44 220.8 34.5 243.7c-3.3 7.9-3.3 16.7 0 24.6c14.9 35.7 46.2 87.7 93 131.1C174.5 443.2 239.2 480 320 480c47.8 0 89.9-12.9 126.2-32.5z"/></svg></span></template>
+        <template id=fa-copy><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M502.6 70.63l-61.25-61.25C435.4 3.371 427.2 0 418.7 0H255.1c-35.35 0-64 28.66-64 64l.0195 256C192 355.4 220.7 384 256 384h192c35.2 0 64-28.8 64-64V93.25C512 84.77 508.6 76.63 502.6 70.63zM464 320c0 8.836-7.164 16-16 16H255.1c-8.838 0-16-7.164-16-16L239.1 64.13c0-8.836 7.164-16 16-16h128L384 96c0 17.67 14.33 32 32 32h47.1V320zM272 448c0 8.836-7.164 16-16 16H63.1c-8.838 0-16-7.164-16-16L47.98 192.1c0-8.836 7.164-16 16-16H160V128H63.99c-35.35 0-64 28.65-64 64l.0098 256C.002 483.3 28.66 512 64 512h192c35.2 0 64-28.8 64-64v-32h-47.1L272 448z"/></svg></span></template>
+        <template id=fa-play><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"/></svg></span></template>
+        <template id=fa-clock-rotate-left><span class=fa-svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 6.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2022 Fonticons, Inc. --><path d="M75 75L41 41C25.9 25.9 0 36.6 0 57.9V168c0 13.3 10.7 24 24 24H134.1c21.4 0 32.1-25.9 17-41l-30.8-30.8C155 85.5 203 64 256 64c106 0 192 86 192 192s-86 192-192 192c-40.8 0-78.6-12.7-109.7-34.4c-14.5-10.1-34.4-6.6-44.6 7.9s-6.6 34.4 7.9 44.6C151.2 495 201.7 512 256 512c141.4 0 256-114.6 256-256S397.4 0 256 0C185.3 0 121.3 28.7 75 75zm181 53c-13.3 0-24 10.7-24 24V256c0 6.4 2.5 12.5 7 17l72 72c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-65-65V152c0-13.3-10.7-24-24-24z"/></svg></span></template>
 
 
 
@@ -302,15 +656,16 @@
         </script>
 
 
-        <script src="elasticlunr.min.js"></script>
-        <script src="mark.min.js"></script>
-        <script src="searcher.js"></script>
+        <script src="elasticlunr-ef4e11c1.min.js"></script>
+        <script src="mark-09e88c2c.min.js"></script>
+        <script src="searcher-09f2665d.js"></script>
 
-        <script src="clipboard.min.js"></script>
-        <script src="highlight.js"></script>
-        <script src="book.js"></script>
+        <script src="clipboard-1626706a.min.js"></script>
+        <script src="highlight-abc7f01d.js"></script>
+        <script src="book-609e4cb8.js"></script>
 
         <!-- Custom JS scripts -->
+
 
 
     </div>
