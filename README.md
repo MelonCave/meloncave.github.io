@@ -1,22 +1,48 @@
-# MELON CAVE is about caving in the melons of the demons driving the bad habits of being yourself.
+# MELON CAVE
 
-*Six days of work a week, one area per weekday, 52 dated sessions each. Free, self-led, and **no calendar app, no to-do app**: the schedules are files in this repository, driven by pi.dev agents in a herdr multiplexer, and the ledger is plain text. **To God be the glory.***
+**Caving in the melons of the demons driving the bad habits of being yourself.**
 
-**Dates.** Week 1 begins Monday 2027-01-04. Each table carries that weekday's dates for all fifty-two weeks.
+One area per weekday, six days a week, fifty-two dated sessions each. A practice log with drills and gates, written for a man who has been operating, owning and investing for sixty years — not an introduction to any of it.
 
-
+No calendar app, no productivity system to buy. The schedules are files in this repository, driven by `pi.dev` agents in a `herdr` multiplexer, and the ledger is plain text.
 
 ---
 
-## The objective
+## Contents
 
-**Aggressively seeking redemption by purging the ego**, which is the only way the bad habits of being myself ever move: the habit is not the problem, the ego defending it is. **The past is a graveyard and I am not spending 2027 visiting it.** MelonCave exists to cave in the melons of the demons that run the bad habits of being myself — habits that feel like personality and are only grooves dug by repetition — by working **forward**: loading the hopper with real projects, dates, drills, money and gates, so the future is something I build rather than wait for or mourn. **No funerals, no gravesites, no reunions, no year-in-review.** Gratitude instead of regret: the situation is always far better than I hoped and never exactly what I hoped, so the plan gets adjusted and the work continues. **And above all, loving the Creator** — a man can cave in his own melons only when something larger than his own appetites stands in front of him.
+- [What this is](#what-this-is)
+- [How it works](#how-it-works)
+- [The six areas](#the-six-areas)
+- [How a day runs](#how-a-day-runs)
+- [The six schedules](#the-six-schedules)
+- [The scoreboard](#the-scoreboard)
+- [Repository layout](#repository-layout)
+- [Building the book](#building-the-book)
+- [Licence](#licence)
 
-**Written for a reader who has been operating for sixty years.** Nothing here starts at zero: the drills assume capital already deployed, land already owned, a corpus already collected, tools already accumulated, and a filing system that has survived a dozen reorganisations. There is no lecture on what a market is, no introduction to a compiler, no explanation of why soil matters. **What is being drilled is judgement: which claim to test, which price to refuse, which measurement to distrust, and which of my own habits is quietly running the year.**
+---
 
-## The six areas, and the demon in each
+## What this is
 
-**One area per weekday, all year. The demon column is the real syllabus; the skill is only the drill that caves the demon in.**
+Six disciplines, one per weekday, worked all year. Each week has a single topic, a drill with a number in it, and a pass/fail test — **"done when"** — so the week either happened or it did not. Nothing here is periodised for a competition, and nothing here is a curriculum for teaching anyone else; it is one man's practice log with dates attached.
+
+**The objective is forward motion.** No funerals, no gravesites, no reunions, no year-in-review: load the hopper with real projects, real dates, real money and real gates, and let gratitude do the work that regret cannot. The year ends by drafting the next one.
+
+**What it is not:** not a course, not a claim of mastery, and not a substitute for instruction — two of these areas can hurt you, and those weeks say so.
+
+## How it works
+
+| Layer | What it is |
+|---|---|
+| **The schedules** | Markdown tables in this repository. One row per week, one date per row |
+| **The agents** | `pi.dev`, running against open-weight models through OpenRouter |
+| **The multiplexer** | `herdr` — one pane per discipline, all six working at once |
+| **The ledger** | plain text, committed, diffable. Every artifact photographed and dated |
+| **The site** | mdBook, built to `book/` and deployed by the workflow in `.github/workflows/` |
+
+The agents are cheap and getting cheaper; that is what makes six disciplines affordable for one body with about 45 focused hours a week. What they cannot do is decide what the week is for. That decision is made every Saturday, in writing, and it is the whole method.
+
+## The six areas
 
 | Day | The area | The demon | The artifact | The test |
 |---|---|---|---|---|
@@ -27,17 +53,11 @@
 | **Fri** | ArtificialDad.net, DRAIN.tips, the sticky and unpleasant | **helplessness** — a paid stranger must touch everything | a thing repaired, photographed, priced | it held, and I know what it would have cost |
 | **Sat** | recovery, repair, refactor, compactification | **accumulation** — keeping everything, compacting nothing | a week made reusable | the week is smaller at the end, and next week is dated |
 
-**They feed each other:** Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday makes the week reusable. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five.**
-
-**Every demon gets a name, a situation and a date** — *the scroll*, *the second idea before the first is finished*, *waiting to feel ready* — because a habit is not broken by understanding it. It is broken by rehearsing something incompatible in the same situation, on a date, until the incompatible thing becomes the reflex.
-
-## The meta-cognition frame
-
-**All six areas are one subject: how I think, how my multi-plexed agents think, and how the two together reprogram an intention.** The agents are cheap and getting cheaper — equals working for pennies of tokenspend, thrown at every part of a life that leaks. That is the only reason one man with 45 focused hours can run six disciplines at once. **They do not replace the practice; they make it affordable.** **And I am grateful for the crybabies who insist that AI must be controlled** — cartoons of idiocy, funnier every quarter as they are proven wronger, paid for by the centralizers who would rather rent me a model than let me hold one. What the agents cannot do is decide what the week is for, and that decision, made every Saturday, is the whole method.
+They feed each other: Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday makes the week reusable. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five.**
 
 ## How a day runs
 
-**Holy Hour first, seven days, before any instrument is picked up** — Scripture, prayer, examen, silence. Then 25 focused minutes, 4 of martial or breath drill, 1 to reset, repeated. **The body sets the pace, the Spirit sets the order.** Bed by 20:30: tomorrow's first block is paid for tonight.
+Holy Hour first, seven days, before any instrument is picked up — Scripture, prayer, examen, silence. Then 25 focused minutes, 4 of martial or breath drill, 1 to reset, repeated. The body sets the pace, the Spirit sets the order. Bed by 20:30: tomorrow's first block is paid for tonight.
 
 | The block | Minutes | What happens | The rule |
 |---|---|---|---|
@@ -46,30 +66,13 @@
 | **Agent block** | 30 | research, draft, check | they cost pennies; make them earn them |
 | **Body, log, shutdown** | 45 | bag or walk; one line with a number; tomorrow's first block named | no decision at 04:30 that could be made at 20:15 |
 
-**Sunday is the Sabbath and has no agenda: it is kept, not scheduled.** No catch-up, no plan, no reading for the week. **A seventh working day is how the first six become a lie.**
+**The rules that do not change:** the session ends with the test, not the clock; one topic per week; every artifact photographed and dated; money committed rather than intended; nothing taught to anyone until week 50; film one session a month; the year ends by drafting the next one.
 
-## The rules that do not change
+**Sunday is the Sabbath and has no agenda: it is kept, not scheduled.** A seventh working day is how the first six become a lie.
 
-| Rule | Why |
-|---|---|
-| **The session ends with the test, not the clock** | if "done when" did not happen, it was a workout, not practice |
-| **One topic per week; every artifact photographed and dated** | memory is the cheapest liar available |
-| **Money is committed, not intended** | an unpriced project is a mood with a diagram |
-| **Nothing is taught to anyone until week 50** | teach-back comes late, when I know how little I know |
-| **Film one session a month** | a camera is the only coach I can afford weekly |
-| **The year ends by drafting the next one** | a year that ends looking back ends in an argument with myself |
+## The six schedules
 
-## What this is not
-
-**Not a curriculum** — one man's practice log with topics attached. **Not a competition programme** — nothing is periodised for a date. **Not a substitute for instruction** — two of these areas can hurt you, and those weeks say so. **Not a claim of mastery** — fifty-two weeks buys the vocabulary of a discipline and the shape of my ignorance, which is the yield.
-
-## The year in thirteen blocks
-
-**Each weekday runs one four-phase rotation three times — teach (weeks 1–4), repeat (5–8), capacity (9–12), flow (13–16) — then again on the harder half (17–32), then integration, where the artifact stands alone and can be shown to a stranger (33–48). Weeks 49–52 are the forward block: write 2028, price it, book the dates, name the person I will teach.**
-
-**Dates: week 1 begins Monday 2027-01-04**, and each schedule carries that weekday's date for all fifty-two weeks. **A missed week is missed, not made up in a double block** — the calendar moves forward and the record says so.
-
----
+Week 1 begins **Monday 2027-01-04**. Each table carries its weekday's date for all fifty-two weeks. A missed week is missed, not made up in a double block — the calendar moves forward and the record says so.
 
 ## Monday — economics, auctions, markets, and caving in the centralizers
 
@@ -425,9 +428,11 @@
 
 ---
 
+---
+
 ## The scoreboard
 
-**A landing page that cannot be scored is a poster.** Six numbers, in one file:
+A landing page that cannot be scored is a poster. Six numbers, in one file:
 
 | What | Frequency | The target shape |
 |---|---|---|
@@ -438,23 +443,35 @@
 | **Life measured** | monthly | the same tests, taken the same way, compared |
 | **Cost per artifact** | monthly | dollars, not tokens — the number that decides what gets built next |
 
-**The one prohibition:** *no week is scored from memory.* No photograph, no log, no week — and saying otherwise is the habit this repository exists to cave in.
+**The one prohibition:** no week is scored from memory. No photograph, no log, no week.
 
-## The forward test
+## Repository layout
 
-**By 31 December 2027 the January 2028 calendar is written** — six syllabi, the money committed, the dates booked, the person I will teach named. **No year-in-review, no taper week, no retrospective:** a year that ends looking back ends in an argument with myself. **If the year went badly, the calendar still gets written** — gratitude is not the belief that the year went well, it is the refusal to spend the next one mourning it.
+```
+.
+├── README.md                  this file, and the schedules
+├── book.toml                  mdBook configuration
+├── src/
+│   ├── SUMMARY.md             the book's table of contents
+│   └── Manifesto.md           the long form: objective, method, schedules
+├── lyrics/                    the dub-poetry corpus and the Suno prompts
+├── book/                      built site, generated — do not edit
+└── .github/workflows/         build and deploy to Pages
+```
 
-## What would make this fail
+## Building the book
 
-- **The tables become the year.** Fifty-two rows of good intentions and no artifacts is a curriculum, and this is not a curriculum.
-- **Saturday becomes a catch-up day**; then Sunday becomes work, the seventh day is gone, and the structure follows it down.
-- **The demons get renamed instead of fought** — the scroll becomes "research", waiting becomes "prudence", helplessness becomes "hiring a professional".
-- **The scoreboard is skipped in the good weeks**, which are the only weeks that teach anything.
+```bash
+mdbook build      # writes ./book
+mdbook serve      # preview at http://localhost:3000
+```
 
-## Start here, tonight
+`src/` is the book's source directory. `book/` is generated output, rebuilt on every push to `main` by the deploy workflow.
 
-**Pick the weekday that makes me most uncomfortable** — that one is behind, and it is where week one starts. **Write week one's row** (topic, drill, "done when", date) in the calendar, not in a document. **Run one session before buying anything:** the first gate is that a session happened.
+## Licence
 
-**Free. Self-led. No tool required. To God be the glory.**
+Apache-2.0 — see [LICENSE](LICENSE).
 
+Mark Bruns · [markbruns.github.io](https://markbruns.github.io) · [github.com/MarkBruns](https://github.com/MarkBruns) · [x.com/MarkBruns](https://x.com/MarkBruns)
 
+*To God be the glory.*
