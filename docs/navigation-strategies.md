@@ -1,34 +1,38 @@
 # Navigating this content: five strategies and one multiplexer
 
-*A brainstorm, not a decision. Every option below is written so that it can be refused with a reason rather than argued with.*
+*Revised after reading the Herdr and Pi documentation. Where this document contradicts its first version, the documentation won — the corrections are marked **[corrected]** with the source.*
 
-**The problem, stated plainly.** One body of content now has three audiences, and only one of them is a reader:
+**Sources.** Herdr: [concepts](https://herdr.dev/tui/docs/concepts/), [agents](https://herdr.dev/tui/docs/agents/), [agent automation](https://herdr.dev/tui/docs/agent-automation/), [session state](https://herdr.dev/tui/docs/session-state/), [agent guide](https://herdr.dev/agent-guide.md). Pi: [skills](https://docs.pi.dev/latest/skills), [sessions and context](https://docs.pi.dev/latest/sessions), [README](https://pi.dev).
+
+---
+
+## 0. The three audiences
 
 | The job | Who | What it needs at 04:30 | What it must never do |
 |---|---|---|---|
 | **The book** | a reader who will never run a session | the narrative, the six areas, the dated schedules, browsable and searchable | leak the operating surface, or grow a build step nobody understands |
-| **The desk** | me, with one topic and one gate | the day's row, the drill workspace, the gate, the ledger — one keystroke apart | make me scroll a 7,000-word document to find today |
-| **The agents** | `pi.dev` in `herdr` | the same files, in a pane, scoped to one task | require a browser, or a click, or my memory |
+| **The desk** | me, with one topic and one gate | the day's row, the drill workspace, the gate, the ledger — one gesture apart | make me scroll 7,000 words to find today |
+| **The agents** | `pi` inside a Herdr pane | the same files, scoped to one task | require a browser, a click, or my memory |
 
-Today all three read the same two files, `README.md` and `src/Manifesto.md`, which now contain the same schedules twice. **Duplication is the disease.** The multiplexer question — six more plexes, or seven, or nine — is the second question, and it is easier once the first is settled.
+Today all three read the same two files, and the schedules exist twice. **Duplication is the disease; the multiplexer question is second, and easier once the first is settled.**
 
 ---
 
 ## 1. What mdBook actually allows
 
-Tested on this machine today, not remembered. This is the whole design space, and it is smaller than it looks.
+Tested on this machine, not remembered.
 
 | Fact | Result |
 |---|---|
 | Chapters must resolve **inside** the source directory | a summary pointing at `../README.md` is **accepted, exits 0, and silently builds a book with no first chapter** |
-| `{{#include ../file.md}}` from **outside** the source directory | **works**, including line ranges (`:1:3`) and anchors |
+| `{{#include ../file.md}}` from **outside** the source directory | **works**, including line ranges (`:1:3`) |
 | A file **symlink** inside `src/` | works |
 | A **directory** symlink inside `src/` | works |
 | `src = "."` to make the repo root the source | copies `.git`, `book/` and `lyrics/` into the output — **337 MB of book** |
 | Two books from one tree | no `--config` flag; a second book means **a second directory** with its own `book.toml` and `SUMMARY.md` |
 | Preprocessors | arbitrary third-party or in-house, declared in `book.toml` |
 
-**The one line worth memorising:** *mdBook can read outside its source directory, but it cannot be told about it.* Include and symlink are the two doors. Everything else is a copy.
+**The line worth memorising:** *mdBook can read outside its source directory, but it cannot be told about it.* Include and symlink are the two doors. Everything else is a copy.
 
 ---
 
@@ -36,15 +40,13 @@ Tested on this machine today, not remembered. This is the whole design space, an
 
 ### A. One book, one map, sections inside it *(what exists now)*
 
-Everything in `Manifesto.md`; one `SUMMARY.md`; the reader scrolls or uses search.
-
 - **Fixes:** nothing to build, nothing to maintain.
-- **Breaks:** at 9,000 words it is a document pretending to be a site. Navigation is the browser's find bar.
+- **Breaks:** at 9,000 words it is a document pretending to be a site.
 - **Cost:** zero. **Risk:** the schedules are already duplicated in `README.md`.
 
 ### B. Fragments: one source, many views
 
-Move each day's 52 rows to `data/mon.md`, `data/tue.md`, … and have every view **include** them:
+Move each day's 52 rows to `data/mon.md` … and have every view **include** them:
 
 ```markdown
 ## Monday — economics, auctions, markets
@@ -52,121 +54,173 @@ Move each day's 52 rows to `data/mon.md`, `data/tue.md`, … and have every view
 {{#include ../data/mon.md}}
 ```
 
-- **Fixes:** the duplication, completely. One table, six views: the public book, the ops book, the day's ops page, the README, the weekday pane's header.
-- **Breaks:** edit-through-preview, because the table is no longer where you see it. Diff noise is small but the *browsing* model is not.
-- **Cost:** an afternoon for all six. **Fits if** the duplication is the thing that annoys you most. It is the only option that fixes duplication without adding a build target.
+- **Fixes:** the duplication, completely. One table, six views: public book, ops book, day page, README, and the pane's own header.
+- **Breaks:** edit-through-preview; the table is no longer where you read it.
+- **Cost:** an afternoon for all six. **Fits if** duplication is your sharpest annoyance — it is the only option that kills duplication with no new build target.
 
 ### C. Two books from one tree
 
-`book.toml` + `src/SUMMARY.md` for the **public** book; `book-ops/book.toml` + `book-ops/SUMMARY.md` for the **operating** book, whose chapters are includes and symlinks into the same content. Both build in CI; only one is published.
+`book.toml` + `src/SUMMARY.md` for the **public** book; `book-ops/` with its own `book.toml` and summary whose chapters symlink or include the same content, for the **operating** book. Only one is published.
 
-- **Fixes:** audience separation without content separation. The ops book can carry the ledger, the gates, the refusals, the cost tables and the profanity that the reader-facing book should not.
-- **Breaks:** two summaries to keep honest; a CI job that publishes only one; a rule that says which directory is public.
-- **Cost:** three hours, and it doubles the build. **Fits if** you want a reader who is not you to be able to read this without seeing the machine room.
+- **Fixes:** audience separation without content separation. The ops book can carry the ledger, the gates, the refusals, the cost tables, and the language the reader-facing book should not.
+- **Breaks:** two summaries to keep honest, a CI rule that says which is public.
+- **Cost:** three hours. **Fits if** someone other than you should read this without seeing the machine room.
 
 ### D. Seven books, one per day, plus a hub
 
-`book-mon/`, `book-tue/`, … each with its own source, built and deployed side by side; the hub links out.
-
-- **Fixes:** the psychological problem of a 52-row table — each day becomes a small, complete, dated thing a man can hold.
-- **Breaks:** everything else. Six summaries, six deploys, no global search, and cross-day connections (Saturday's whole job) become hyperlinks between sites.
-- **Cost:** a day of setup and a permanent maintenance tax. **Fails** on the one thing that matters here: the six days are supposed to feed each other.
+- **Fixes:** the psychological weight of a 52-row table.
+- **Breaks:** global search, cross-day connection (Saturday's entire job), and six deploys.
+- **Verdict:** **fails.** The six days are supposed to feed each other; separate sites make that a hyperlink.
 
 ### E. The book is a view; the work surface is the panes
 
-The schedules and the ledger live in plain files. mdBook reads them through includes and produces a **read-only report**, regenerated weekly. The doer never opens a browser; the agents never open a browser; the book exists for the reader and for the archive.
+Schedules and ledger live in plain files; mdBook reads them through includes and emits a **read-only report**, rebuilt weekly. The doer never opens a browser; the agents never open a browser.
 
-- **Fixes:** the honest separation of "publishing" from "working". Nobody edits a book to do a day's work.
-- **Breaks:** if you actually enjoy reading your own site, this takes it away.
+- **Fixes:** the honest split between publishing and working.
+- **Breaks:** if you enjoy reading your own site, it takes that away.
 - **Cost:** nearly zero — it is B with a clearer story about who the book is for.
-
-### The comparison
 
 | | Duplication | Reader UX | Doer UX | Agent UX | Build cost | Verdict |
 |---|---|---|---|---|---|---|
-| **A** one book | **worst** | poor at 9k words | poor | fine | none | status quo, already failing |
-| **B** fragments | **none** | good | good | **best** — one file per day | low | strong |
-| **C** two books | none beyond B | **best** | **best** | good | medium | strong |
-| **D** seven books | some | good per day | good | poor | high | fails the connection test |
+| **A** one book | **worst** | poor at 9k words | poor | fine | none | already failing |
+| **B** fragments | **none** | good | good | **best** | low | strong |
+| **C** two books | none | **best** | **best** | good | medium | strong |
+| **D** seven books | some | per-day fine | good | poor | high | fails the connection test |
 | **E** book as view | none | fine | **best** | **best** | none | strongest, if you stop reading yourself |
 
-**B and C are not rivals.** B is how the content stops being duplicated; C is how the two audiences stop reading each other's mail. Do B first, then C if the machine room needs a door.
+**B and C are not rivals.** B is how the content stops being duplicated; C is how the two audiences stop reading each other's mail.
 
 ---
 
-## 3. The multiplexer: main, six, and the two you did not count
+## 3. The multiplexer, in Herdr's vocabulary
 
-You suspect six more plexes plus a main one. **I think it is seven or nine, and that the count is the wrong question** — the right question is what each plex owns on disk, because a pane that owns nothing is a window you will close.
+**[corrected]** I wrote "nine plexes" as if a pane were a top-level thing. Herdr's primitives nest, and the nesting is the answer:
 
-| Plex | Panes | What each pane owns | State on disk |
+| Herdr object | What it is | What it means here |
+|---|---|---|
+| **Session** | a persistent server namespace (`herdr`, or `herdr session attach work`) | the default session. One is enough; named sessions are for a genuinely separate runtime |
+| **Workspace** | the project container; the sidebar rolls agent state up per workspace | **one workspace for this repository** |
+| **Tab** | a layout inside a workspace, for views like `agents`, `logs`, `server`, `review` | **a tab per day**: `main`, `mon` … `sat`, `ops`, `inbox` |
+| **Pane** | a real terminal, splittable right or down, addressable as `w1:p2` | the three or four jobs inside a day's tab |
+| **Agent** | a process Herdr recognises inside a pane — `working`, `blocked`, `done`, `idle`, `unknown` | the `pi` session doing that day's work |
+
+**[corrected]** The count is not "seven plexes": it is **one workspace, nine tabs, about thirty panes**, and the workspace sidebar — which goes `blocked` when any agent is blocked — is the attention router. Nobody counts panes; you look at the sidebar and go where the state says.
+
+| Tab | Panes | What each owns | State on disk |
 |---|---|---|---|
 | **main** | 4 | the week's calendar · the ledger · the open gates · the conductor agent | `week.md`, `ledger.md` |
-| **mon** | 4 | the day's schedule · the drill workspace · the gate · the log writer | `days/mon/`, `data/mon.md` |
-| **tue … fri** | 4 each | the same four, with a different workspace root | `days/tue/` … |
+| **mon** … **fri** | 3–4 each | the day's schedule · the drill workspace (shell) · the gate (verifier) · the log writer | `days/mon/`, `data/mon.md` |
 | **sat** | 4 | the week's artifacts · the refactor diff · the compaction targets · the agent | `weeks/2027-Wnn/` |
-| **ops** *(the eighth)* | 3 | the book's build · the deploy · the link check | `book/`, CI |
-| **inbox** *(the ninth)* | 2 | the hopper · captured junk awaiting a day | `inbox/` |
+| **ops** | 3 | the book build · the deploy · the link check | `book/`, CI |
+| **inbox** | 2 | the hopper · captured junk awaiting a day | `inbox/` |
 
-**Seven plexes × four panes is twenty-eight windows.** That is not a workspace, that is a haystack. Three rules make it survivable:
+### What the documentation changes about the rules
 
-1. **One plex visible at a time.** The physical screen shows one day; herdr's jump keys are the navigation, not the mouse. If a plex cannot be reached in one keystroke, it does not exist.
-2. **Panes write files; sessions do not carry state.** Everything that survives a reboot is a file named by ISO date. A pane that remembers something in scrollback is a pane that will lie to me on Monday.
-3. **Agents tick, they do not poll.** Six background agents polling is a tokenspend leak wearing a productivity costume. The conductor wakes a day's agent with a task; nothing else runs idle.
+**[corrected]** I said "jump keys are the navigation, not the mouse." **Herdr is mouse-first by design**, and the docs say to teach mouse before keyboard: click panes and tabs, drag split borders, right-click for menus. Keyboard is an optional layer — prefix `ctrl+b`, `prefix+?` for every live binding, `navigate` mode for workspaces. **So my rule becomes: the mouse is the navigation; the keyboard is the reflex for the three or four moves you repeat.**
 
-**The two you did not count, and why they earn their place:** the **ops** plex is the only thing that keeps the published book from being hand-built, and the **inbox** plex is where the hopper lives — the object the whole method is built to keep loaded. Skip them and the six day-plexes become six places to put off decisions.
+| The rule I wrote | What the docs actually require |
+|---|---|
+| "One plex visible at a time" | one **workspace** at a time is fine; inside it, the **sidebar state** decides which tab you open — not a memorised key |
+| "Panes write files; sessions carry no state" | **[half corrected]** processes survive detach, layout survives a server restart, and with the Pi integration (`--kind pi`, integration ≥ 2) the **agent conversation resumes too** via `pi --session <id>`. What does **not** survive without `[experimental] pane_history = true` is scrollback — and that flag is off by default because pane history can contain secrets. **So: files carry the gate; the agent session carries the conversation; scrollback carries nothing you may rely on** |
+| "Agents tick, they do not poll" | still right, and the docs give the mechanism: `agent prompt --wait` blocks until a settled state (`idle`, `done`, `blocked`), so a conductor can wait on an event instead of polling six panes |
+| "One agent per day" | right, and it earns more than parallelism: `herdr agent attach <name>` drops you straight into that day's agent, and `herdr agent read` gets its output without stealing focus |
+
+### The commands, concretely
+
+Layout first, agent second — **`agent start` never creates or splits a pane**, and every create command returns JSON you should parse rather than predict:
+
+```bash
+ws=$(herdr workspace create --cwd ~/Work/GitHub/meloncave.github.io --label meloncave --no-focus)
+root=$(printf '%s\n' "$ws" | jq -r '.result.root_pane.pane_id')
+
+tab=$(herdr tab create --workspace "$root" --label mon --no-focus)   # a tab per day
+pane=$(printf '%s\n' "$tab" | jq -r '.result.root_pane.pane_id')
+
+herdr agent start mon-desk --kind pi --pane "$pane"
+herdr agent prompt mon-desk "Read data/mon.md, do week 12's row, write days/mon/w12.md, stop at the gate." \
+  --wait --timeout 120000
+herdr agent read mon-desk --source recent-unwrapped --lines 80
+```
+
+Three status traps the docs are explicit about, and they land exactly on the method:
+
+1. **`done` is not "done when".** `done` means the agent finished and you have not looked at it. `idle` means finished and seen. **Neither means the gate passed.** The gate is a file, and the file is the only thing that decides a week.
+2. **`blocked` is not a decision.** It means Herdr recognised an approval or question UI. Detection is deliberately strict, and the docs warn that a novel prompt can show as `idle` — *"idle status is not authorization to approve an action."* **The pane that may buy, publish or deploy is the pane with a human in it.**
+3. **`pane wait-output` is not `agent wait`.** Waiting for text is for tests and servers; waiting for lifecycle is for agents. Confusing them is how a conductor concludes "done" because a string matched.
+
+**One more thing the docs hand you almost for free: worktrees as workspace boundaries.** `herdr worktree create --cwd … --branch day/mon --label "Monday variant"` opens a branch as its own workspace, grouped with the parent. **That is your "two different paths" ambition with no new machinery:** a second reading of Monday's schedule is a branch, and a branch is a workspace you can flip between.
 
 ---
 
-## 4. The Pythonic part: one environment per day
+## 4. The Pi side: navigation is a slash command, not a menu
 
-The reason to want separate environments is the same as the reason to want separate panes: **each day has different tools and none of them should be able to break the others.** Six environments also means six dependency trees, which is six chances for `torch` to eat a terabyte.
+**[corrected]** My draft treated the agent as a reader of files. Pi has its own navigation surfaces, and they are better than any table of contents:
 
-| Env | Installs | Why it is separate |
+| Surface | Where it lives | What it buys here |
 |---|---|---|
-| `env/base` | python, uv, ruff, pytest, pandas | shared; everything else layers on it |
-| `env/mon` | auction maths, option pricing, ledger parsing | nothing numerical that Wednesday needs |
-| `env/tue` | geometry kernels, SMT bindings, MLIP clients | the heavy one; pin it and lock it |
-| `env/wed` | soil statistics, GIS, raster tools | geospatial deps that break everything they touch |
-| `env/thu` | simulation clients, serial/telemetry tooling | likely needs its own machine, not its own venv |
+| **Skills** | `SKILL.md`, discovered in `~/.pi/agent/skills/`, `.agents/skills/`, or a project's | one skill per day — `/skill:mon` loads Monday's discipline, its verify command, and its refusals, and nothing else is in context |
+| **Prompt templates** | `~/.pi/agent/prompts/*.md` → `/name` | **`/mon`, `/tue`, … `/sat` as the top-level navigation.** Typing `/wed` is the fastest interface to a discipline that exists |
+| **`AGENTS.md`** | global, then parent directories, then `cwd` | a per-day `AGENTS.md` inside `days/wed/` scopes constraints, done-when and do-not-touch for that day only |
+| **Sessions** | JSONL trees; `--name`, `--continue`, `--resume`, `/tree`, `/fork`, `/clone` | one named session per day-week (`--name wed-w12`), resumable, branchable when a drill forks into two attempts |
+
+**The philosophical fact that settles the topology:** Pi deliberately ships **no sub-agents, no background bash, no plan mode, no built-in to-dos** — the README says to use tmux for background work and a `TODO.md` for todos. **Herdr is that tmux, with agent state on top.** So the six-pane topology is not an embellishment of Pi; it is the shape Pi is designed to be driven in.
+
+**Two rules that follow:**
+
+- **The day's discipline is a skill, not a conversation.** Prose briefs live in `README.md` and the book; the agent gets a skill with a checklist and a verify command, because a skill loads on demand and a pasted brief loads every time.
+- **A day's work forks as a session, not a folder.** `/fork` before a variant, `/tree` to compare two attempts; the winner becomes the row in `data/mon.md`. That is branch-parallel work with no new tooling.
+
+---
+
+## 5. The Pythonic part: one environment per day
+
+| Env | Installs | Why separate |
+|---|---|---|
+| `env/base` | python, uv, ruff, pytest, pandas | shared; everything layers on it |
+| `env/mon` | auction maths, option pricing, ledger parsing | nothing numerical Wednesday needs |
+| `env/tue` | geometry kernels, SMT bindings, MLIP clients | the heavy one; pin and lock it |
+| `env/wed` | soil statistics, GIS, raster tools | geospatial deps break everything they touch |
+| `env/thu` | simulation clients, serial tooling | likely wants its own machine, not its own venv |
 | `env/fri` | **nothing** — markdown and a photo folder | the joke is that Friday has no software |
 | `env/sat` | mdbook, ledger tooling, diff skills | the only env allowed to write `book/` |
-
-**Mechanics, if you want them:** `uv` with a `pyproject.toml` and a lockfile per day, a shared `env/base` as the source of truth for versions, and one command per day:
 
 ```bash
 uv run --project env/mon make drill    # the day's drill
 uv run --project env/mon make gate     # the day's test
-uv run --project env/mon make log      # write the day's line
+uv run --project env/mon make log      # the day's line
 ```
 
-**The rule that keeps it Pythonic rather than six snowflakes:** the agent calls `make`, never a chat message. `make drill`, `make gate`, `make log` are the same three verbs for all six days, and a day that needs a fourth verb has a broken schedule, not a missing script. `requirements.txt` per day is enough if you never want to solve a dependency by hand; `pyproject.toml` plus a lock is right if the environments must be reproducible in 2028.
+**The rule that keeps six environments from becoming six snowflakes:** the agent calls `make`, never a chat message, and the three verbs are identical on all six days. A day that needs a fourth verb has a broken schedule, not a missing script. `requirements.txt` per day is enough if you never solve a dependency by hand; `pyproject.toml` plus a lock is right if these must reproduce in 2028.
 
 ---
 
-## 5. Three experiments worth running before any of this is chosen
+## 6. Three experiments, cheap, in order
 
 | # | Experiment | Cost | What it settles |
 |---|---|---|---|
-| 1 | **Fragment one day.** Move Monday's 52 rows to `data/mon.md`, include it in both the README and the Manifesto, build. | 2 hours | whether includes feel like a single source of truth or like editing through a letterbox |
-| 2 | **Build two books.** `book-ops/` with its own `book.toml` and a summary that symlinks the same chapters; publish only the public one. | 3 hours | whether the machine room needs its own door |
-| 3 | **Run three plexes, not seven.** main, Monday, Saturday — one week, and log every jump and every piece of state you lose. | 1 week | the real pane count. My guess is that four of the six days do not need a live plex daily, only a live *file* |
+| 1 | **Fragment one day.** Move Monday's 52 rows to `data/mon.md`, include it in both the README and the Manifesto, build. | 2 hours | whether includes feel like one source of truth or like editing through a letterbox |
+| 2 | **One workspace, nine tabs.** `workspace create`, then a tab per day with three panes; capture every ID from JSON; do **not** start agents yet. | 3 hours | whether the tab-per-day topology is legible in the sidebar, and whether you can find the blocked tab |
+| 3 | **One real week with two live day-tabs**, Monday and Saturday, one `pi` agent each, `agent prompt --wait`. Log every jump, every wait, and every piece of state you lose. | 1 week | the real pane count. My guess: four of the six days never need a live agent daily, only a live file |
 
 **Do them in that order.** Experiment 1 removes the duplication regardless of what you decide about the rest, and it is cheap enough to start tonight.
 
 ---
 
-## 6. What I would do, if you want the opinion you asked for by asking
+## 7. What I would do
 
-**B, then E, then C if the machine room needs a door.** Fragments first, because duplication is the only failure on that list that compounds daily. Book-as-view second, because a published report should never be the place where work happens. Two books third, and only when you have a reader who should not see the ledger.
+**B, then E, then C if the machine room needs a door.** Fragments first, because duplication is the only failure on that list that compounds daily. Book-as-view second. Two books third, and only when there is a reader who should not see the ledger.
 
-**Three plexes for a week before seven.** The pane count is a hypothesis about attention, and attention is the one resource this whole repository is built to spend carefully. If a day's plex is never opened on its day, that day's surface is a file and an agent, not a window.
+**One workspace, nine tabs — not nine workspaces, and not seven "plexes."** The sidebar is the only navigation that scales, and it only aggregates per workspace. Nine workspaces means nine sidebars to check by hand.
+
+**Pi sessions named by day-week, skills named by day, prompt templates named by day.** `/mon` should be the fastest interface to Monday that exists, and `--name mon-w12` should be the thing that comes back after a reboot.
 
 ---
 
-## 7. Questions only you can answer
+## 8. Questions only you can answer
 
 1. **Is the public book the whole method, or the shelf?** If it is the shelf, C is required. If it is the method, C is a door nobody walks through.
-2. **Does a day's schedule need to be readable while the day is running?** If yes, the day-plex is a real window. If no, the schedule is a Saturday artifact and the plex is three panes of ceremony.
-3. **Which day gets its own machine?** Thursday, almost certainly — and maybe Wednesday, if the geospatial stack is as hostile as it usually is.
-4. **Ledger in git, or in a database?** Git is diffable and free; a database is queryable and becomes a second system to maintain. My vote is git until a query is impossible without it.
-5. **Is herdr's persistence a resume or a state machine?** If restoring a layout restores *where I was*, it is a state machine and it needs the same discipline as the ledger. If it only restores *what was open*, it is a convenience and can be broken without consequence.
+2. **Does a day's schedule need to be readable while the day is running?** If yes, the day-tab is real. If no, the schedule is a Saturday artifact and the tab is three panes of ceremony.
+3. **Which day gets its own machine?** Thursday almost certainly — and maybe Wednesday, if the geospatial stack is as hostile as it usually is.
+4. **Ledger in git, or in a database?** Git is diffable and free; a database is queryable and becomes a second system. My vote: git until a query is impossible without it.
+5. **Do you want pane history on?** It restores scrollback after a server restart and it stores every secret that ever scrolled past. Default is off, and the docs are right to default it off.
+6. **Does the ops tab ever touch anything destructive?** Herdr will happily run `herdr server stop`, close panes, and hand a `blocked` prompt to whichever agent is looking. The approval belongs to the pane with a human in it — the docs say so, and so should the schedule.
