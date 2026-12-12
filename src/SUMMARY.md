@@ -1,6 +1,3 @@
 # Summary
 
-- [Program Yourself](Manifesto.md)
-
-- [The MELON CAVE README.md](README.md)
-
+- [MELON CAVE — the landing page and the 2027 schedules](Manifesto.md)
