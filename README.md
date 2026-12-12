@@ -1,6 +1,6 @@
 # MELON CAVE is about caving in the melons of the demons driving the bad habits of being yourself.
 
-*Six days of work a week, one area per weekday, 52 dated sessions each. Free. Self-led. No tool required, no app to install, no system to buy. **To God be the glory.***
+*Six days of work a week, one area per weekday, 52 dated sessions each. Free, self-led, and **no calendar app, no to-do app**: the schedules are files in this repository, driven by pi.dev agents in a herdr multiplexer, and the ledger is plain text. **To God be the glory.***
 
 **Dates.** Week 1 begins Monday 2027-01-04. Each table carries that weekday's dates for all fifty-two weeks.
 
@@ -11,6 +11,8 @@
 ## The objective
 
 **Aggressively seeking redemption by purging the ego**, which is the only way the bad habits of being myself ever move: the habit is not the problem, the ego defending it is. **The past is a graveyard and I am not spending 2027 visiting it.** MelonCave exists to cave in the melons of the demons that run the bad habits of being myself — habits that feel like personality and are only grooves dug by repetition — by working **forward**: loading the hopper with real projects, dates, drills, money and gates, so the future is something I build rather than wait for or mourn. **No funerals, no gravesites, no reunions, no year-in-review.** Gratitude instead of regret: the situation is always far better than I hoped and never exactly what I hoped, so the plan gets adjusted and the work continues. **And above all, loving the Creator** — a man can cave in his own melons only when something larger than his own appetites stands in front of him.
+
+**Written for a reader who has been operating for sixty years.** Nothing here starts at zero: the drills assume capital already deployed, land already owned, a corpus already collected, tools already accumulated, and a filing system that has survived a dozen reorganisations. There is no lecture on what a market is, no introduction to a compiler, no explanation of why soil matters. **What is being drilled is judgement: which claim to test, which price to refuse, which measurement to distrust, and which of my own habits is quietly running the year.**
 
 ## The six areas, and the demon in each
 
@@ -74,116 +76,116 @@
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-04 | What a market actually is | list my last 20 sales, venue and price | 20 dated rows |
-| 2 | 2027-01-11 | Price discovery, three venues | same item listed three ways | three dated outcomes |
-| 3 | 2027-01-18 | Bidding arithmetic | max bid = value - fees - risk, ten old bids | ten bids checked |
-| 4 | 2027-01-25 | Information asymmetry | one listing with full provenance written | provenance note a stranger can read |
-| 5 | 2027-02-01 | Auction formats, on paper | run English, sealed, Dutch, reverse | four formats in one table |
-| 6 | 2027-02-08 | My real take rate | read my own statements | one percentage, sourced |
-| 7 | 2027-02-15 | The buyer's landed cost | ten purchases costed to the door | ten landed costs |
-| 8 | 2027-02-22 | Shills, deadbeats, fraud | name five patterns from memory, then verify | five patterns with an example each |
-| 9 | 2027-03-01 | Liquidity: time to sale | median days-to-sale on my own lots | one median, dated |
-| 10 | 2027-03-08 | What dead stock costs | inventory it, price the holding | inventory plus annual cost |
-| 11 | 2027-03-15 | A private exchange for labour | define one swap and its escrow | one swap executed on terms |
-| 12 | 2027-03-22 | Rate card v1 | build it from real jobs, not wishes | three tiers, written |
-| 13 | 2027-03-29 | Escrow without a bank | write the terms I would accept | terms a stranger can sign |
-| 14 | 2027-04-05 | Freight and shipping | quote ten shipments | ten quotes tabulated |
-| 15 | 2027-04-12 | One real listing, live | publish it | live listing with a timestamp |
-| 16 | 2027-04-19 | Sell one thing to a stranger | do it | money received, receipt filed |
-| 17 | 2027-04-26 | The spread I captured | compute against a baseline | one number, dated |
-| 18 | 2027-05-03 | Second venue, same item | list in both, compare | two outcomes side by side |
-| 19 | 2027-05-10 | Bundle or single | run both, a week each | clearance times recorded |
-| 20 | 2027-05-17 | Three buyer personas | price for poverty, thrift, collector | three profiles, three prices |
-| 21 | 2027-05-24 | The centralizer's slice | compute the regulatory cut per trade | one percentage, sourced |
-| 22 | 2027-05-31 | Kill a middleman | one direct sale that bypassed a platform | transaction done, fee avoided |
-| 23 | 2027-06-07 | Auction my own labour | take the lowest bid I would accept | the floor, written down |
-| 24 | 2027-06-14 | The reputation asset | collect three references | three a stranger can check |
-| 25 | 2027-06-21 | Contracts in one page | write one | one page, enforceable terms |
-| 26 | 2027-06-28 | Price by value, not cost | reprice the rate card | new list with the reasoning |
-| 27 | 2027-07-05 | A price series I own | publish six weeks of it | public series with dates |
-| 28 | 2027-07-12 | Reverse auction: buy three ways | run it on one purchase | bids compared |
-| 29 | 2027-07-19 | Distribution: who finds it | test three channels, count views | channel table with numbers |
-| 30 | 2027-07-26 | Retire a subscription | cancel one, bank it | cancelled, savings logged |
-| 31 | 2027-08-02 | Re-audit the take rate | recompute after 30 weeks | new rate against week six |
-| 32 | 2027-08-09 | Design a two-trader exchange | write the rulebook | rulebook a stranger can use |
-| 33 | 2027-08-16 | Buy the tool used, not new | one used tool, priced against new | tool bought, delta logged |
-| 34 | 2027-08-23 | Empty the shelf | clear ten items | ten sold, ten receipts |
-| 35 | 2027-08-30 | Goods for labour | price the swap in writing | one swap, one written price |
-| 36 | 2027-09-06 | The year's trading profit | one number from the ledger | profit, dated |
-| 37 | 2027-09-13 | Price risk transfer | one policy quote against self-insurance | the comparison |
-| 38 | 2027-09-20 | Counterparty failures I survive | write three mitigations | three mitigations, dated |
-| 39 | 2027-09-27 | The market I would build at 20 | one page, honest | one page, dated |
-| 40 | 2027-10-04 | Teach one person to bid | teach it, then watch | they bid, I did not interfere |
-| 41 | 2027-10-11 | What I will not sell | write the refusals | a list of refusals |
-| 42 | 2027-10-18 | Scarcity by design | what I will not produce | the boundary, dated |
-| 43 | 2027-10-25 | The 2028 rate card, priced now | draft it this week | draft with dates |
-| 44 | 2027-11-01 | Forecast next quarter, sealed | write the number, seal it | sealed forecast, dated |
-| 45 | 2027-11-08 | Reconcile forecast to ledger | one table | variance, explained |
-| 46 | 2027-11-15 | Profit per hour | compute over the last ten jobs | dollars per hour |
-| 47 | 2027-11-22 | The trade I regret, costed | put a number on it | number in the ledger |
-| 48 | 2027-11-29 | Next year's first listing | dated, in the calendar | date on the calendar |
-| 49 | 2027-12-06 | Rulebook v2 | revise from this year's disputes | v2 with changes marked |
-| 50 | 2027-12-13 | The Monday lesson for 2028 | one page | one page, dated |
-| 51 | 2027-12-20 | Pre-commit the first 2028 auction | confirm the date | date confirmed |
-| 52 | 2027-12-27 | Publish the 2028 Monday syllabus | publish it | live link, dated |
+| 1 | 2027-01-04 | Reserve price under thin demand | model it, then set it on one real lot | predicted vs realized clearing price |
+| 2 | 2027-01-11 | Return on attention, not on capital | rank my ventures by it | a ranked table, rate named |
+| 3 | 2027-01-18 | My informational edges and their half-lives | map three, date each | three edges with decay times |
+| 4 | 2027-01-25 | Carry cost versus turnover | compute the break-even holding period | a number, dated |
+| 5 | 2027-02-01 | Counterparty scoring under asymmetric information | five counterparties, evidence only | a scorecard |
+| 6 | 2027-02-08 | Settlement without institutions | design a two-party escrow | exposure bounded both sides |
+| 7 | 2027-02-15 | The regulatory tax per transaction | compute it on my own trades | a percentage, cited |
+| 8 | 2027-02-22 | Shill equilibrium in a thin market | model it, then bid against it | predicted vs actual |
+| 9 | 2027-03-01 | Establishing a local benchmark price | publish one | a benchmark, dated |
+| 10 | 2027-03-08 | Depreciation curve for used capital goods | fit ten sales | residuals in a table |
+| 11 | 2027-03-15 | The price of optionality here | what waiting is worth | a dollar figure |
+| 12 | 2027-03-22 | Vintage term structure in a distressed class | sample three vintages | a curve |
+| 13 | 2027-03-29 | Liquidity premium in my own market | measure the spread | a percentage |
+| 14 | 2027-04-05 | Barter, net of tax | price the swap after tax | a net number |
+| 15 | 2027-04-12 | The cost of being paid late | model receivables | dollars per month of delay |
+| 16 | 2027-04-19 | Own versus lease on a depreciating asset | a break-even model | the crossover year |
+| 17 | 2027-04-26 | Concentration risk in a personal book | compute the HHI | a number |
+| 18 | 2027-05-03 | The tail I should actually insure | premium versus expected loss | a comparison table |
+| 19 | 2027-05-10 | My labour's opportunity cost against its market price | both numbers, same hour | the spread |
+| 20 | 2027-05-17 | Who buys what I sell, and at what margin | map the chain | a chain with margins |
+| 21 | 2027-05-24 | Speculation or arbitrage? | classify my last twenty trades | a classification table |
+| 22 | 2027-05-31 | The tax on patience and the tax on urgency | model both | a comparison |
+| 23 | 2027-06-07 | Negotiating from indifference | rehearse, then do it | one deal moved |
+| 24 | 2027-06-14 | The reputation premium, priced | three references to a price delta | a number |
+| 25 | 2027-06-21 | Contracts that survive a counterparty's death | rewrite one | a survivorship clause |
+| 26 | 2027-06-28 | My price series as inventory | value it | a valuation |
+| 27 | 2027-07-05 | The cost of non-delivery | model the reputational loss | a number |
+| 28 | 2027-07-12 | Hedging a physical position | paper-trade the hedge | a hedge ratio |
+| 29 | 2027-07-19 | Fixed and marginal cost of a local exchange | break-even volume | a number |
+| 30 | 2027-07-26 | Retiring a revenue stream on purpose | plan the exit | a dated exit |
+| 31 | 2027-08-02 | Re-auditing the take rate at week thirty | recompute | delta against week six |
+| 32 | 2027-08-09 | Two-sided auction design | rules plus the incentive analysis | a rulebook |
+| 33 | 2027-08-16 | What the right to say no is worth | price it | a number |
+| 34 | 2027-08-23 | Selling surplus without breaking the local price | stage the sales | a recorded price path |
+| 35 | 2027-08-30 | Pricing skilled labour by barter | three trades priced | a price list |
+| 36 | 2027-09-06 | Profit attribution: which decision made the money | decompose the year | an attribution table |
+| 37 | 2027-09-13 | Risk transfer versus self-insurance | quote one, model the other | the comparison |
+| 38 | 2027-09-20 | Three counterparty failures I can survive | with mitigations | a table |
+| 39 | 2027-09-27 | The exchange I would build with free capital | one page | a page |
+| 40 | 2027-10-04 | Teaching a thirty-year operator to bid | teach, then watch | they outbid me |
+| 41 | 2027-10-11 | Refusals: what I will not sell at any price | write them | a list |
+| 42 | 2027-10-18 | Scarcity by design: which products I refuse to make | the boundary | a boundary, dated |
+| 43 | 2027-10-25 | The 2028 rate card at a stated discount rate | draft it | a draft, dated |
+| 44 | 2027-11-01 | Q1 2028 take rate | forecast and seal it | a sealed number |
+| 45 | 2027-11-08 | Forecast against realized, the year | one reconciliation table | error, explained |
+| 46 | 2027-11-15 | Profit per hour over the last ten jobs | compute it | dollars per hour |
+| 47 | 2027-11-22 | The decision I regret, costed at my own cost of capital | cost it | a number |
+| 48 | 2027-11-29 | First 2028 listing | dated | a date |
+| 49 | 2027-12-06 | Rulebook v2 from the year's disputes | revise it | v2 with changes marked |
+| 50 | 2027-12-13 | The Monday lesson for 2028 | one page | a page, dated |
+| 51 | 2027-12-20 | Pre-commit the first 2028 auction | confirm the date | a confirmed date |
+| 52 | 2027-12-27 | Publish the 2028 Monday syllabus | publish it | a live link |
 
 ## Tuesday — engineering toolchains, computational materials, nanotoolworks
 
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-05 | Toolchain versus package | draw intent to artifact | a diagram, vendor removed |
-| 2 | 2027-01-12 | Install from source, once | build one tool from source | it builds, version pinned |
-| 3 | 2027-01-19 | The intent, written down | write one need as a machine program | a program, not prose |
-| 4 | 2027-01-26 | The first gate | one check the artifact must pass | a failing artifact and a passing one |
-| 5 | 2027-02-02 | Deterministic verifier | write a check that cannot lie | ten identical verdicts |
-| 6 | 2027-02-09 | Measure valid-IR rate | 20 emissions through a grammar | one percentage |
-| 7 | 2027-02-16 | Lowering, by hand | rewrite one intent three levels down | three files, one chain |
-| 8 | 2027-02-23 | Fail loudly | make the toolchain refuse bad input | one refusal, logged |
-| 9 | 2027-03-02 | Reproducibility | rebuild last week's artifact from scratch | same output hash |
-| 10 | 2027-03-09 | The parts corpus | label ten parts with their gates | ten rows, ten gates |
-| 11 | 2027-03-16 | Nano scale, first look | one open simulation, one real number | a number I can defend |
-| 12 | 2027-03-23 | Properties, not vibes | look up three real material properties | three sourced values |
-| 13 | 2027-03-30 | Cost per artifact | price the toolchain's tokens and minutes | one dollar figure |
-| 14 | 2027-04-06 | One artifact out the door | build, gate, photograph | artifact plus gate log |
-| 15 | 2027-04-13 | Second backend, same intent | compile for a different maker | two artifacts, one intent |
-| 16 | 2027-04-20 | The verifier I trust | failure table first | ten known modes |
-| 17 | 2027-04-27 | Speed under a deadline | same artifact in half the time | both times recorded |
-| 18 | 2027-05-04 | Worse tools, same result | do it on the cheap hardware | artifact still passes |
-| 19 | 2027-05-11 | A gate that runs in one second | time it | under a second, measured |
-| 20 | 2027-05-18 | The library the agent writes | let it write its own helper | a library with a version |
-| 21 | 2027-05-25 | Nothing new, twice the size | repeat last week at 2x | 2x artifact, same gates |
-| 22 | 2027-06-01 | Instrument the chain | log every step and its cost | a log I can read |
-| 23 | 2027-06-08 | Second rotation: the hard half | pick the hardest part I own | it is named, dated |
-| 24 | 2027-06-15 | Materials at nano scale, second pass | one measurement, repeated | two values, compared |
-| 25 | 2027-06-22 | Emit, verify, correct | one loop, three iterations | a corrected artifact |
-| 26 | 2027-06-29 | Corpus to 25 parts | 25 labelled parts with gates | 25 rows |
-| 27 | 2027-07-06 | The toolchain, documented | write the six steps | six steps a stranger can follow |
-| 28 | 2027-07-13 | Drop a vendor | replace one paid component | replacement running |
-| 29 | 2027-07-20 | The agent's own DSL | let it define its verbs | a small grammar, written |
-| 30 | 2027-07-27 | Make the gate adversarial | try to pass it with junk | junk refused, logged |
-| 31 | 2027-08-03 | Throughput | three artifacts in one day | three gate logs |
-| 32 | 2027-08-10 | The seam between days | Monday's price on Tuesday's artifact | one costed artifact |
-| 33 | 2027-08-17 | Cold start | someone else's machine, from zero | it builds for them |
-| 34 | 2027-08-24 | Corpus to 40 parts | 40 rows, 40 gates | 40 labelled parts |
-| 35 | 2027-08-31 | The failure I did not see | found by the gate, not by me | the gate named it first |
-| 36 | 2027-09-07 | Halve the token spend | same artifact, half the cost | cost table |
-| 37 | 2027-09-14 | One artifact sold or used | it leaves the shed | receipt or photograph |
-| 38 | 2027-09-21 | Refactor the chain | delete one step, keep the gates | fewer steps, same result |
-| 39 | 2027-09-28 | The nano question, answered honestly | what I still cannot compute | a list of unknowns |
-| 40 | 2027-10-05 | Teach the toolchain to a stranger | they build the artifact | they did, unaided |
-| 41 | 2027-10-12 | The gates I would keep at gunpoint | rank them | five gates, ranked |
-| 42 | 2027-10-19 | Cost per solved task | one number | dollars per artifact |
-| 43 | 2027-10-26 | Third rotation: integration | the artifact stands alone | no hand-holding, it runs |
-| 44 | 2027-11-02 | Second maker, same design | produce it twice, differently | two builds, one spec |
-| 45 | 2027-11-09 | The documentation debt | fix the worst page | one page, rewritten |
-| 46 | 2027-11-16 | What the corpus proves | one paragraph, no adjectives | a paragraph with numbers |
-| 47 | 2027-11-23 | The chain without me | run it end to end, untouched | it runs, unattended |
-| 48 | 2027-11-30 | The 2028 toolchain, sketched | six steps, dated | sketch, dated |
-| 49 | 2027-12-07 | Forecast 2028's valid-IR rate | seal it | sealed, dated |
-| 50 | 2027-12-14 | The Tuesday lesson for 2028 | one page | one page, dated |
-| 51 | 2027-12-21 | Pre-commit the 2028 first build | date it | date confirmed |
-| 52 | 2027-12-28 | Publish the 2028 Tuesday syllabus | publish | live link, dated |
+| 1 | 2027-01-05 | Dialect design for a physical IR | sketch one dialect, name its ops | an ops table |
+| 2 | 2027-01-12 | Lowering pass design | one pass, three levels | a chain that runs |
+| 3 | 2027-01-19 | Verifier soundness versus completeness | choose one, justify it | a written trade-off |
+| 4 | 2027-01-26 | An SMT-backed gate | encode one property | a proof or a counterexample |
+| 5 | 2027-02-02 | Property-based tests over geometry | one property, ten thousand cases | a failure found |
+| 6 | 2027-02-09 | Cost model per artifact | instrument tokens and minutes | dollars per artifact |
+| 7 | 2027-02-16 | Valid-IR rate under a grammar | twenty emissions | a percentage |
+| 8 | 2027-02-23 | Deterministic replay | rebuild, compare hashes | a matching hash |
+| 9 | 2027-03-02 | A corpus of gated parts | label twenty | twenty gate rows |
+| 10 | 2027-03-09 | MLIP versus DFT for one question | pick one, justify the cost | a cost table |
+| 11 | 2027-03-16 | Uncertainty quantification | error bars on one computed property | a number with a bound |
+| 12 | 2027-03-23 | The nano-scale question, honestly scoped | what is computable and what is not | a list |
+| 13 | 2027-03-30 | Agent loop latency budget | measure every hop | a budget table |
+| 14 | 2027-04-06 | Throughput against quality at fixed spend | run the curve | three points |
+| 15 | 2027-04-13 | Structured emission against prose plus a checker | same task, both pipelines | cost per accepted artifact |
+| 16 | 2027-04-20 | Failure taxonomy of the chain | ten modes | a table |
+| 17 | 2027-04-27 | Cold start on a stranger's machine | from zero | it builds for them |
+| 18 | 2027-05-04 | Dropping a paid dependency | replace it | the replacement running |
+| 19 | 2027-05-11 | Second maker, one intent | two backends | two artifacts |
+| 20 | 2027-05-18 | The library the agent writes | version it | a version |
+| 21 | 2027-05-25 | A gate that runs in one second | time it | under a second |
+| 22 | 2027-06-01 | The adversarial gate | try to pass it with junk | junk refused, logged |
+| 23 | 2027-06-08 | Refactoring the chain | delete a step, keep the gates | fewer steps, same result |
+| 24 | 2027-06-15 | Second rotation: the hardest part I own | name it | it is named, dated |
+| 25 | 2027-06-22 | The corpus at forty parts | forty gates | forty rows |
+| 26 | 2027-06-29 | Cost per solved artifact, halved | same gates | a cost table |
+| 27 | 2027-07-06 | Documented in six steps | a stranger follows them | they built it |
+| 28 | 2027-07-13 | The seam to Monday | carry Monday's price into Tuesday's build | one costed artifact |
+| 29 | 2027-07-20 | Integration: the artifact stands alone | no help given | it runs |
+| 30 | 2027-07-27 | The three gates I would keep at gunpoint | rank them | three, ranked |
+| 31 | 2027-08-03 | Materials properties, verified | three values, sourced | a table |
+| 32 | 2027-08-10 | Process: temperature, tolerance, cycle time | real numbers from the supplier | a spec sheet |
+| 33 | 2027-08-17 | Design for manufacture, second pass | simplify one part | fewer operations |
+| 34 | 2027-08-24 | The tolerance stack | compute one | the stack, numbered |
+| 35 | 2027-08-31 | Mass and cost budget per part | both | a table |
+| 36 | 2027-09-07 | One artifact sold or used | it leaves the shed | a receipt |
+| 37 | 2027-09-14 | Verifying a physical claim | measure it | a measurement |
+| 38 | 2027-09-21 | Simulation against measurement | one of each, compared | the delta |
+| 39 | 2027-09-28 | The nano toolchain, scoped | what I would need to buy | a list with prices |
+| 40 | 2027-10-05 | Teaching the chain to a stranger | they build the artifact | they did, unaided |
+| 41 | 2027-10-12 | What the corpus proves | one paragraph, numbers only | a paragraph |
+| 42 | 2027-10-19 | The chain without me | run it untouched | an unattended run |
+| 43 | 2027-10-26 | Cost per part at three volumes | a curve | three points |
+| 44 | 2027-11-02 | The 2028 toolchain, sketched | six steps | a sketch, dated |
+| 45 | 2027-11-09 | 2028 valid-IR rate | forecast and seal | a sealed number |
+| 46 | 2027-11-16 | The Tuesday lesson for 2028 | a page | a page, dated |
+| 47 | 2027-11-23 | Pre-commit the 2028 first build | a date | a date |
+| 48 | 2027-11-30 | Publish the 2028 Tuesday syllabus | publish | a live link |
+| 49 | 2027-12-07 | The dependency I will not take | write the refusal | a list |
+| 50 | 2027-12-14 | What this chain cannot do | name the boundary | a page |
+| 51 | 2027-12-21 | Hand the chain to an apprentice | they run it | they did |
+| 52 | 2027-12-28 | Close the year: one artifact, one number | log it | a log line |
 
 ---
 
@@ -192,116 +194,116 @@
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-06 | Read the ground: soil test | one test, three depths | lab sheet, dated |
-| 2 | 2027-01-13 | Aggregate stability | wet-sieve three samples | scores, three plots |
-| 3 | 2027-01-20 | Infiltration | timed ring, three holes | minutes per inch, plotted |
-| 4 | 2027-01-27 | Life count: worms and roots | dig one spade, count | count per spade, dated |
-| 5 | 2027-02-03 | Compost, turned and measured | build a pile, log temperature | temperature series |
-| 6 | 2027-02-10 | Cover crop, first sowing | one species, one row | seed in the ground, dated |
-| 7 | 2027-02-17 | Plot map, honest | draw it with the failures on it | one map, dated |
-| 8 | 2027-02-24 | Water: where it goes | walk the lot in rain | a drainage sketch |
-| 9 | 2027-03-03 | Pasture rest cycle | split the paddock in two | a rotation date on the gate |
-| 10 | 2027-03-10 | Hazelnut: site, spacing, guild | plant or plan one | planted or dated plan |
-| 11 | 2027-03-17 | Mycorrhizae, the cheap way | inoculate one bed | inoculated, photographed |
-| 12 | 2027-03-24 | What kills life here | list five causes, check each | five causes, dated |
-| 13 | 2027-03-31 | Compost tea, measured | brew, apply, log | before and after numbers |
-| 14 | 2027-04-07 | Bed rebuilt, one season | one bed, rebuilt with what is here | bed finished, weighed |
-| 15 | 2027-04-14 | Mulch budget | price the carbon I can buy | a dollar figure |
-| 16 | 2027-04-21 | Biodiversity transect | count species in a 10 m line | a species list, dated |
-| 17 | 2027-04-28 | Pest without poison | one intervention, no spray | damage counted before and after |
-| 18 | 2027-05-05 | The life-per-area number | compute one | one number, dated |
-| 19 | 2027-05-12 | Second sowing, worse weather | sow into the bad week | germination rate |
-| 20 | 2027-05-19 | Yield, weighed not guessed | weigh one crop | grams, dated |
-| 21 | 2027-05-26 | Soil again: same three depths | repeat week one | delta, three depths |
-| 22 | 2027-06-02 | Water retention after mulching | time the same infiltration | minutes, compared |
-| 23 | 2027-06-09 | The guild that fed us | list what produced food | list with quantities |
-| 24 | 2027-06-16 | Animals: the cheapest fertility | one source, priced | cost per unit, dated |
-| 25 | 2027-06-23 | Hay, storage, waste | measure a bale's loss | loss percentage |
-| 26 | 2027-06-30 | The winter test: what survives | walk it in January | survivor list, dated |
-| 27 | 2027-07-07 | Seed saving, one variety | save, label, dry | a labelled envelope |
-| 28 | 2027-07-14 | Propagation, unaided | cuttings, no heat mat | rooted, counted |
-| 29 | 2027-07-21 | Fruit: prune for light | prune one tree | before and after photograph |
-| 30 | 2027-07-28 | The bed that failed, costed | name it and price it | cost in the ledger |
-| 31 | 2027-08-04 | Third rotation: the whole lot | walk it and gate every bed | six gates, one map |
-| 32 | 2027-08-11 | Compost at scale | turn the whole pile system | volume, dated |
-| 33 | 2027-08-18 | Soil food web, one measurement | one test, one reading | a value I can compare |
-| 34 | 2027-08-25 | Water storage | catch it, measure it | litres per rain, dated |
-| 35 | 2027-09-01 | Guild design, second pass | one new guild, three species | planted, dated |
-| 36 | 2027-09-08 | The no-input year | what did not get bought | a list of zeros |
-| 37 | 2027-09-15 | Soil carbon as LIFE, measured | one lab number, one biomass number | both, dated |
-| 38 | 2027-09-22 | Defend life, kill nothing useful | identify the predator | a photograph, a decision |
-| 39 | 2027-09-29 | Pasture: days of rest observed | count them | days, dated |
-| 40 | 2027-10-06 | The hazelnut hedge | plant the line | count planted, dated |
-| 41 | 2027-10-13 | Emergency: three days without power | test the garden's role | what fed us, dated |
-| 42 | 2027-10-20 | Biomass, weighed | cut and weigh one area | kilograms, dated |
-| 43 | 2027-10-27 | The greenhouse effect, measured | one bed under cover | delta versus open |
-| 44 | 2027-11-03 | Seed inventory, honest | count what is viable | an inventory, dated |
-| 45 | 2027-11-10 | What the neighbours grow | walk, look, ask | three observations |
-| 46 | 2027-11-17 | Soil test three: the trend | compare all three | one chart, dated |
-| 47 | 2027-11-24 | The 2028 planting calendar | write it, dated | calendar, dated |
-| 48 | 2027-12-01 | Forecast next year's yield | seal the number | sealed, dated |
-| 49 | 2027-12-08 | The Wednesday lesson for 2028 | one page | one page, dated |
-| 50 | 2027-12-15 | Pre-commit the first 2028 sowing | date it | date confirmed |
-| 51 | 2027-12-22 | Publish the 2028 Wednesday syllabus | publish | live link, dated |
-| 52 | 2027-12-29 | The lot as an observatory | one page: what it now measures | one page, dated |
+| 1 | 2027-01-06 | What the lab measures against what lives | reconcile one test | a reconciliation table |
+| 2 | 2027-01-13 | Aggregate stability as a proxy | why it works, and its failure mode | a paragraph, cited |
+| 3 | 2027-01-20 | Infiltration: the ring test's error bars | three holes, noise bounded | a bounded number |
+| 4 | 2027-01-27 | Root-exudate priming | what the literature claims, what I can test | three testable claims |
+| 5 | 2027-02-03 | Mycorrhizal colonisation, quantified | one staining, one count | a percentage |
+| 6 | 2027-02-10 | The herd as a selection experiment | define the trait and the cull rule | a written rule |
+| 7 | 2027-02-17 | Grazing impact on aggregate stability | measure before and after | a delta |
+| 8 | 2027-02-24 | Biomass allometry | one species, one equation | a computed mass |
+| 9 | 2027-03-03 | Tissue tests against soil tests | which answers which question | a decision table |
+| 10 | 2027-03-10 | Disturbance regime: frequency, intensity, timing | write it | a written regime |
+| 11 | 2027-03-17 | Energy return on management inputs | joules in against calories out | a ratio |
+| 12 | 2027-03-24 | Life per hectare, one metric, defended | define it | a defined metric |
+| 13 | 2027-03-31 | Compost as process control, not recipe | C:N, moisture, temperature logged | a logged curve |
+| 14 | 2027-04-07 | Cover-crop termination | what the residue does to infiltration | a measured delta |
+| 15 | 2027-04-14 | Catchment and storage, sized | litres per storm | a sized system |
+| 16 | 2027-04-21 | Hazelnut genetics and site | which variety earns its place here | a planting decision, dated |
+| 17 | 2027-04-28 | The pasture rest interval, observed | recovery to target height | days, measured |
+| 18 | 2027-05-05 | Earthworm counts as an assay | protocol, error, trend | a protocol and a number |
+| 19 | 2027-05-12 | Microbial diversity on a cheap assay | run one | a number with a caveat |
+| 20 | 2027-05-19 | Carbon as life: the case against the ledger | write it with numbers | a page |
+| 21 | 2027-05-26 | The bed that failed: root cause | diagnose it, do not reschedule | a cause, dated |
+| 22 | 2027-06-02 | Yield per unit of input | one crop, both numbers | a ratio |
+| 23 | 2027-06-09 | The seed inventory as capital | viability, value, replacement cost | a valuation |
+| 24 | 2027-06-16 | Fruit: pruning for light and structure | before and after | a photograph and a count |
+| 25 | 2027-06-23 | The predator I stopped killing | one intervention, damage counted | a before and after |
+| 26 | 2027-06-30 | Irrigation: is it worth it here | cost per millimetre | a break-even |
+| 27 | 2027-07-07 | Second soil test, same three depths | repeat exactly | a delta table |
+| 28 | 2027-07-14 | The genetics I would buy | three traits, priced | a shortlist |
+| 29 | 2027-07-21 | Compaction: find it, then fix it | penetrometer, then the fix | before and after |
+| 30 | 2027-07-28 | The carbon I actually sequestered | measure it, then discount the claim | a number with a caveat |
+| 31 | 2027-08-04 | Third rotation: every bed gated | six gates, one map | a mapped gate table |
+| 32 | 2027-08-11 | The guild that survived a bad year | what held, what died | a mortality table |
+| 33 | 2027-08-18 | Animals as the cheapest fertility, priced | cost per unit of nutrient | a number |
+| 34 | 2027-08-25 | Hay: storage loss, weighed | in and out | a loss percentage |
+| 35 | 2027-09-01 | The no-input year: what was not bought | a list of zeros | a list with prices avoided |
+| 36 | 2027-09-08 | Three days without power | what the land actually fed us | a meal count |
+| 37 | 2027-09-15 | Water rights and setbacks | confirm them in writing | a written confirmation |
+| 38 | 2027-09-22 | The neighbour's regime, compared | three observations | a comparison |
+| 39 | 2027-09-29 | What the land can carry | a stocking rate with a margin | a number |
+| 40 | 2027-10-06 | Teaching the measurement to an apprentice | they take the test | same protocol, same number |
+| 41 | 2027-10-13 | The claims I will not make | write them | a list |
+| 42 | 2027-10-20 | The metric I distrust | name it and say why | a paragraph |
+| 43 | 2027-10-27 | The 2028 planting calendar, costed | dated and priced | a calendar |
+| 44 | 2027-11-03 | 2028 yield forecast | sealed | a sealed number |
+| 45 | 2027-11-10 | Forecast against realized, the year | a table with error | a table |
+| 46 | 2027-11-17 | The Wednesday lesson for 2028 | a page | a page, dated |
+| 47 | 2027-11-24 | Pre-commit the first 2028 sowing | a date | a date |
+| 48 | 2027-12-01 | Publish the 2028 Wednesday syllabus | publish | a live link |
+| 49 | 2027-12-08 | The experiment I should have run | design it | a design, dated |
+| 50 | 2027-12-15 | What "life" means here, defined once | one definition | a definition |
+| 51 | 2027-12-22 | Hand the observatory to someone else | they measure | they did, unaided |
+| 52 | 2027-12-29 | Close the year: the land's one number | log it | a log line |
 
 ## Thursday — harsh robotics, warfighting, and jobs humans should not do
 
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-07 | What harsh means | list the conditions that break gear | a list, dated |
-| 2 | 2027-01-14 | Teleoperation, first link | drive something from across the yard | one task completed remotely |
-| 3 | 2027-01-21 | Latency budget, measured | time a round trip | milliseconds, dated |
-| 4 | 2027-01-28 | Degraded sensor: make it work | one camera, dust and rain | task still done |
-| 5 | 2027-02-04 | Failure table, ten rows | write it before the test | ten failure modes |
-| 6 | 2027-02-11 | Cold: operate at -18 C | one task in the cold | task done, time logged |
-| 7 | 2027-02-18 | Heat: operate above 40 C | one task, hot | task done, no shutdowns |
-| 8 | 2027-02-25 | Power budget | measure amps, minutes, joules | a table |
-| 9 | 2027-03-04 | Radio range, honestly tested | walk until it dies | metres, dated |
-| 10 | 2027-03-11 | Safety interlock | build one that cannot be overridden | a test that proves it |
-| 11 | 2027-03-18 | Space thinking: mass and delta-v | compute for one small payload | a number with units |
-| 12 | 2027-03-25 | Radiation and vacuum, on paper | what breaks first | a ranked list |
-| 13 | 2027-04-01 | The rig that survives a drop | build the frame | dropped, still working |
-| 14 | 2027-04-08 | Task one: pick and place blind | no camera, fixed pose | ten successes out of ten |
-| 15 | 2027-04-15 | Task two: in the wind | outside, gusting | task done, logged |
-| 16 | 2027-04-22 | Battery in the cold | capacity versus temperature | a curve, three points |
-| 17 | 2027-04-29 | The human in the loop, timed | how long until a human must touch it | seconds, dated |
-| 18 | 2027-05-06 | Second rotation: the ugly job | pick the one nobody wants | it is named, dated |
-| 19 | 2027-05-13 | Water and mud | operate in it | task done, cleaned |
-| 20 | 2027-05-20 | The tool that needs no human | one autonomous run | no interventions, logged |
-| 21 | 2027-05-27 | Field repair | fix it where it broke | repair done, time logged |
-| 22 | 2027-06-03 | Dust ingress | test the seal | a before and after |
-| 23 | 2027-06-10 | Long duration: four hours | run it | four hours, no fault |
-| 24 | 2027-06-17 | Remote diagnostics | read its state from another room | one successful read |
-| 25 | 2027-06-24 | The failure I caused | name it | a failure entry, dated |
-| 26 | 2027-07-01 | Two units, one operator | run both | both tasks done |
-| 27 | 2027-07-08 | The rig, documented | six steps to rebuild it | six steps, dated |
-| 28 | 2027-07-15 | Rules of engagement, written | what it may and may not do | a page, signed |
-| 29 | 2027-07-22 | Autonomy with a hard stop | one kill switch, tested | test passed |
-| 30 | 2027-07-29 | Throughput in the harsh | tasks per hour, measured | a number, dated |
-| 31 | 2027-08-05 | The seam to Tuesday | Tuesday's artifact carried by Thursday's rig | one demonstration |
-| 32 | 2027-08-12 | Nobody coming to help | run it where help is an hour away | task done, logged |
-| 33 | 2027-08-19 | Cost per task | one number | dollars per task |
-| 34 | 2027-08-26 | Third rotation: the full mission | start to finish, no notes | mission done, logged |
-| 35 | 2027-09-02 | The second unit, independently built | build it twice | two units, one spec |
-| 36 | 2027-09-09 | Cold and dark | run it at night, at temperature | task done |
-| 37 | 2027-09-16 | What a human should never do | three tasks, written | three refusals, dated |
-| 38 | 2027-09-23 | The rig I would sell | price it | a price, dated |
-| 39 | 2027-09-30 | Safety review, adversarial | try to hurt it | three findings |
-| 40 | 2027-10-07 | Escape from the lab | run it outside for a week | seven logs, dated |
-| 41 | 2027-10-14 | What the field taught | one page, numbers only | one page, dated |
-| 42 | 2027-10-21 | The documentation debt | fix the worst page | one page, rewritten |
-| 43 | 2027-10-28 | The 2028 mission, sketched | dated | sketch, dated |
-| 44 | 2027-11-04 | Forecast failure rate | seal it | sealed, dated |
-| 45 | 2027-11-11 | The Thursday lesson for 2028 | one page | one page, dated |
-| 46 | 2027-11-18 | Pre-commit the 2028 first trial | date it | date confirmed |
-| 47 | 2027-11-25 | Publish the 2028 Thursday syllabus | publish | live link, dated |
-| 48 | 2027-12-02 | The rig as a moral argument | one paragraph | a paragraph, dated |
-| 49 | 2027-12-09 | What I will not build | the refusals | a list, dated |
-| 50 | 2027-12-16 | The mission nobody funds | write it anyway | one page, dated |
-| 51 | 2027-12-23 | Hand the rig to someone else | they run it | they did, unaided |
-| 52 | 2027-12-30 | The last trial: forward only | run it once, log it, close the year | log, dated |
+| 1 | 2027-01-07 | Requirements: mission, environment, acceptable failure | write all three | a one-page requirement |
+| 2 | 2027-01-14 | Fail-operational versus fail-safe | choose per subsystem | a table |
+| 3 | 2027-01-21 | Latency budget, end to end | measure every hop | a budget in milliseconds |
+| 4 | 2027-01-28 | Fusion under degraded sensing | run with one modality dead | task still done |
+| 5 | 2027-02-04 | Comms link budget | compute range against data rate | a curve |
+| 6 | 2027-02-11 | Thermal design without active cooling | derate to ambient | a derating table |
+| 7 | 2027-02-18 | Energy per task, not battery capacity | compute it | joules per task |
+| 8 | 2027-02-25 | Duty cycle and MTBF under load | model, then run | predicted against actual |
+| 9 | 2027-03-04 | Runtime monitors for autonomy | one monitor, one violation caught | a caught violation |
+| 10 | 2027-03-11 | Rules of engagement, formalised | write them as invariants | an invariant list |
+| 11 | 2027-03-18 | Human-in-the-loop latency | how long until a human must act | seconds, measured |
+| 12 | 2027-03-25 | Geofence and kill switch | test both | both passed |
+| 13 | 2027-04-01 | Dust ingress: IP rating against reality | test the seal | a photographed result |
+| 14 | 2027-04-08 | Cold start at minus twenty | one task | task done, time logged |
+| 15 | 2027-04-15 | Heat soak in direct sun | one task | task done, no shutdown |
+| 16 | 2027-04-22 | Shock and vibration to a spec | drop and shake | the unit still works |
+| 17 | 2027-04-29 | Field repair with what is on the truck | break it, fix it | repair time, logged |
+| 18 | 2027-05-06 | The sensor that lies | detect and reject it | a rejected reading |
+| 19 | 2027-05-13 | Two units, one operator | run both at once | both tasks done |
+| 20 | 2027-05-20 | Second rotation: the mission nobody funds | define it and run it | a run log |
+| 21 | 2027-05-27 | Radiation tolerance on paper | TID and SEE budgets | a budget table |
+| 22 | 2027-06-03 | Vacuum: what breaks first | rank it | five items, ranked |
+| 23 | 2027-06-10 | Delta-v for a small payload | compute it | a number with units |
+| 24 | 2027-06-17 | Mass budget: every gram justified | a table | a table |
+| 25 | 2027-06-24 | Telemetry on one kilobit per second | run the task | task done |
+| 26 | 2027-07-01 | Navigation without GPS | dead reckoning plus landmarks | a completed traverse |
+| 27 | 2027-07-08 | What the machine may decide | a decision-rights table | a signed table |
+| 28 | 2027-07-15 | Adversarial safety review | three findings | three findings, fixed |
+| 29 | 2027-07-22 | The mission that failed, root-caused | one cause | a cause, dated |
+| 30 | 2027-07-29 | Throughput in the harsh | tasks per hour | a number |
+| 31 | 2027-08-05 | Cost per task, all in | one number | dollars per task |
+| 32 | 2027-08-12 | A week with no human touch | run seven days | seven logs |
+| 33 | 2027-08-19 | The seam to Tuesday | Tuesday's artifact carried by Thursday's rig | one demonstration |
+| 34 | 2027-08-26 | Integration: the mission end to end | no notes | mission done |
+| 35 | 2027-09-02 | Second unit, independently built | two units, one spec | both work |
+| 36 | 2027-09-09 | Field documentation | six steps to rebuild | six steps |
+| 37 | 2027-09-16 | The refusal: what I will not build | a list | a list |
+| 38 | 2027-09-23 | What a human should never be asked to do | three tasks | three refusals |
+| 39 | 2027-09-30 | The rig I would sell, priced | a price with a margin | a price |
+| 40 | 2027-10-07 | Teaching the operator | they run the mission | they did |
+| 41 | 2027-10-14 | The failure that was my fault | an entry in the ledger | a ledger entry |
+| 42 | 2027-10-21 | What the field taught that the lab could not | three findings | three findings |
+| 43 | 2027-10-28 | The 2028 mission, scoped | scope, cost, date | a scope |
+| 44 | 2027-11-04 | 2028 failure rate | forecast and seal | a sealed number |
+| 45 | 2027-11-11 | Forecast against actual | a table | a table |
+| 46 | 2027-11-18 | The Thursday lesson for 2028 | a page | a page, dated |
+| 47 | 2027-11-25 | Pre-commit the first 2028 trial | a date | a date |
+| 48 | 2027-12-02 | Publish the 2028 Thursday syllabus | publish | a live link |
+| 49 | 2027-12-09 | The capability I will not deploy | a refusal | a list |
+| 50 | 2027-12-16 | The rig as a moral argument | one paragraph | a paragraph |
+| 51 | 2027-12-23 | Hand the rig to another operator | they run it | they did |
+| 52 | 2027-12-30 | Close the year: one mission, one number | log it | a log line |
 
 ---
 
@@ -310,116 +312,116 @@
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-08 | The shutoffs, all of them | find and label water, gas, power | a photograph of each |
-| 2 | 2027-01-15 | Unclog a drain with a snake | the slow one | drained, timed |
-| 3 | 2027-01-22 | Replace a supply line | one braided line | no leaks, 24 hours |
-| 4 | 2027-01-29 | Toilet rebuild | flapper, fill valve | flushes, no running |
-| 5 | 2027-02-05 | Water heater: flush it | sediment out | a bucket, dated |
-| 6 | 2027-02-12 | Furnace fault codes | read one, fix one | heat restored, code cleared |
-| 7 | 2027-02-19 | Change the filter, note the date | one filter | date on the unit |
-| 8 | 2027-02-26 | Electrical: GFCI replaced | one device | test and reset work |
-| 9 | 2027-03-05 | Outlets mapped | every circuit, named | a panel map |
-| 10 | 2027-03-12 | Winterize, honestly | one line drained | a checklist done |
-| 11 | 2027-03-19 | Sump pump test | pour water | pump ran, timed |
-| 12 | 2027-03-26 | Well pressure tank | read the pressure | a value, dated |
-| 13 | 2027-04-02 | Septic: what I know | read the system | a diagram, dated |
-| 14 | 2027-04-09 | Soldering copper | one joint, pressure tested | 24 hours dry |
-| 15 | 2027-04-16 | PEX instead | one run, crimped | no leaks, dated |
-| 16 | 2027-04-23 | The tool I should own | buy it used | a price, dated |
-| 17 | 2027-04-30 | The repair I paid for | price it against doing it | a comparison |
-| 18 | 2027-05-07 | Drywall patch | one hole, painted | invisible, photographed |
-| 19 | 2027-05-14 | A door that closes | hang and adjust | closes, no drag |
-| 20 | 2027-05-21 | Caulk and air seal | one window | a before and after |
-| 21 | 2027-05-28 | The thermostat as a contract | program it, log the bill | a monthly delta |
-| 22 | 2027-06-04 | Water pressure, measured | one gauge, three taps | three readings |
-| 23 | 2027-06-11 | Noise in the pipes | find the cause | cause fixed |
-| 24 | 2027-06-18 | The floor drain nobody cleaned | clean it | a photograph, dated |
-| 25 | 2027-06-25 | Second rotation: the worst job | pick it, do it | done, dated |
-| 26 | 2027-07-02 | The sticky thing avoided since spring | do that one | done, dated |
-| 27 | 2027-07-09 | Gutters and grading | water away from the house | a dry basement test |
-| 28 | 2027-07-16 | The appliance that is dying | price repair versus replace | a number, dated |
-| 29 | 2027-07-23 | Older wiring: what I will not touch | write the boundary | a list, signed |
-| 30 | 2027-07-30 | Gas: the rule I never break | write it | a page, dated |
-| 31 | 2027-08-06 | Emergency: water everywhere | shut it off in under a minute | a timed test |
-| 32 | 2027-08-13 | The whole house audit | one walk, one list | twenty items |
-| 33 | 2027-08-20 | Third rotation: teach the house | label everything for a stranger | every valve labelled |
-| 34 | 2027-08-27 | The repair log | one page, all jobs | a log, dated |
-| 35 | 2027-09-03 | What the last repair saved | compute it | dollars, dated |
-| 36 | 2027-09-10 | The fear inventory | name five, do the smallest | one gone, dated |
-| 37 | 2027-09-17 | Plumbing under pressure, again | the hardest joint | holds, pressure tested |
-| 38 | 2027-09-24 | HVAC: airflow measured | one vent, one reading | a value, dated |
-| 39 | 2027-10-01 | The basement as a workshop | organise it | photograph, dated |
-| 40 | 2027-10-08 | Tools: what is missing | buy one | a receipt |
-| 41 | 2027-10-15 | The job I would hire out | price it honestly | a quote, dated |
-| 42 | 2027-10-22 | Neighbours: one skill swapped | trade a repair | one swap done |
-| 43 | 2027-10-29 | The documentation debt | photograph the whole system | a folder, dated |
-| 44 | 2027-11-05 | The 2028 repair list | dated, priced | a list, dated |
-| 45 | 2027-11-12 | Forecast next year's maintenance spend | seal it | sealed, dated |
-| 46 | 2027-11-19 | The Friday lesson for 2028 | one page | one page, dated |
-| 47 | 2027-11-26 | Pre-commit the first 2028 repair | date it | date confirmed |
-| 48 | 2027-12-03 | Publish the 2028 Friday syllabus | publish | live link, dated |
-| 49 | 2027-12-10 | The house that needs nothing | one page on what is truly done | one page, dated |
-| 50 | 2027-12-17 | What I still will not touch | the refusals | a list, dated |
-| 51 | 2027-12-24 | Hand the tools to someone younger | teach one job | they did it |
-| 52 | 2027-12-31 | The last repair: forward only | do it, log it, close the year | log, dated |
+| 1 | 2027-01-08 | The house as a system: water, air, power, waste | draw all four | one diagram |
+| 2 | 2027-01-15 | Hydronic balancing | measure flow, correct the delta-T | a balanced loop |
+| 3 | 2027-01-22 | Combustion analysis on the furnace | CO, oxygen, draft | a printed analysis |
+| 4 | 2027-01-29 | Static pressure and duct sizing | measure, then correct | a before and after |
+| 5 | 2027-02-05 | Well pump curve against pressure tank | read both, set the cut-in | a setpoint, justified |
+| 6 | 2027-02-12 | Septic: drain-field condition without digging | diagnose it | a verdict, dated |
+| 7 | 2027-02-19 | Service panel load calculation | compute it per the code article | a calculation |
+| 8 | 2027-02-26 | Knob-and-tube: what is defensible | assess one circuit | a written assessment |
+| 9 | 2027-03-05 | Recirculating hot water: the real cost | gas to keep it hot for a week | a dollar figure |
+| 10 | 2027-03-12 | Ground fault and arc fault, placed correctly | audit the panel | a corrected panel |
+| 11 | 2027-03-19 | The tool I should have bought years ago | buy it, use it once | a price and a job |
+| 12 | 2027-03-26 | Solder against press fittings | cost per joint | a comparison |
+| 13 | 2027-04-02 | A PEX manifold, designed | a manifold and a map | an installed manifold |
+| 14 | 2027-04-09 | Water quality: what to test and what it costs | test it | a lab report |
+| 15 | 2027-04-16 | Retrofitted radiant floor: worth it? | cost per BTU | a break-even |
+| 16 | 2027-04-23 | Air sealing, measured with a blower door | before and after | a CFM50 delta |
+| 17 | 2027-04-30 | The second inch of insulation never pays | compute it | a curve |
+| 18 | 2027-05-07 | Windows: replace or restore | a lifecycle cost | a decision |
+| 19 | 2027-05-14 | Roof: repair or replace, with a date | a dated plan | a plan |
+| 20 | 2027-05-21 | Gutters, grading and the basement | trace the water path | a photographed fix |
+| 21 | 2027-05-28 | Mould: cause, not cleanup | find the moisture source | a cause and a fix |
+| 22 | 2027-06-04 | The old wiring I will not touch | write the boundary | a list |
+| 23 | 2027-06-11 | Gas: the rule that never bends | written and posted | a posted rule |
+| 24 | 2027-06-18 | Emergency shutoffs, labelled and tested | label every valve | a photographed label |
+| 25 | 2027-06-25 | Water damage in three minutes | a timed shutoff | a time |
+| 26 | 2027-07-02 | The appliance that dies: repair or replace | a lifecycle model | a decision |
+| 27 | 2027-07-09 | Tools as capital: inventory and value | an inventory | a valued list |
+| 28 | 2027-07-16 | The workshop, organised for work | shelving, light, power | a photograph |
+| 29 | 2027-07-23 | The job I paid for: what it taught | an after-action | a page |
+| 30 | 2027-07-30 | Second rotation: the worst thing in the house | fix it | fixed, dated |
+| 31 | 2027-08-06 | The neighbour's skill I can trade | one swap | a swap done |
+| 32 | 2027-08-13 | Documentation a stranger can use | the whole system | a binder, dated |
+| 33 | 2027-08-20 | What a licensed trade actually does | shadow one for a day | notes, dated |
+| 34 | 2027-08-27 | The money in doing it myself, honestly | hours at my rate against the quote | a number |
+| 35 | 2027-09-03 | The repair that failed | why it failed | a cause, dated |
+| 36 | 2027-09-10 | Maintenance as an annuity | price the annual spend | a number |
+| 37 | 2027-09-17 | The winter checklist that prevents the flood | written and run | a signed checklist |
+| 38 | 2027-09-24 | Summer cooling load, measured | one measurement | a number |
+| 39 | 2027-10-01 | The house's one number | cost per square foot per year | a number |
+| 40 | 2027-10-08 | Teaching one job to someone younger | teach, then watch | they did it |
+| 41 | 2027-10-15 | What I will not attempt | a list | a list |
+| 42 | 2027-10-22 | The fear inventory, priced | five fears, do the cheapest | one gone |
+| 43 | 2027-10-29 | The 2028 repair list, costed | dated and priced | a list |
+| 44 | 2027-11-05 | 2028 maintenance spend | forecast and seal | a sealed number |
+| 45 | 2027-11-12 | Forecast against actual | a table | a table |
+| 46 | 2027-11-19 | The Friday lesson for 2028 | a page | a page, dated |
+| 47 | 2027-11-26 | Pre-commit the first 2028 repair | a date | a date |
+| 48 | 2027-12-03 | Publish the 2028 Friday syllabus | publish | a live link |
+| 49 | 2027-12-10 | The system I refuse to install | a list | a list |
+| 50 | 2027-12-17 | The house that needs nothing | what is truly done | a page |
+| 51 | 2027-12-24 | Hand the tools to someone | they do the job | they did |
+| 52 | 2027-12-31 | Close the year: one repair, one number | log it | a log line |
 
 ## Saturday — recovery, repair, refactor, and the week's own work on itself
 
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-09 | Sleep measured, not felt | seven nights, hours and wake time | a table |
-| 2 | 2027-01-16 | The week's line, written | one line per day | seven lines |
-| 3 | 2027-01-23 | Refactor the notes | cut a third | before and after counts |
-| 4 | 2027-01-30 | Prune the repos | archive or delete | a list, dated |
-| 5 | 2027-02-06 | Compact the calendar | kill one recurring thing | calendar, dated |
-| 6 | 2027-02-13 | Breath: the long exhale | ten minutes, counted | a session, logged |
-| 7 | 2027-02-20 | Walk, no device | one hour | distance, dated |
-| 8 | 2027-02-27 | Mobility: the stiff places | five, held long | a list, dated |
-| 9 | 2027-03-06 | Predictions resolved | open last week's | every one marked |
-| 10 | 2027-03-13 | Contradictions found | name three in my own week | three, written |
-| 11 | 2027-03-20 | Parallels across the six days | one connection that paid | a paragraph |
-| 12 | 2027-03-27 | The measurement I dodged | take it | a number, dated |
-| 13 | 2027-04-03 | Week ahead, dated | every block named | a calendar |
-| 14 | 2027-04-10 | Money, reconciled | one number | the ledger |
-| 15 | 2027-04-17 | The thing I avoided | name it, schedule it | a date |
-| 16 | 2027-04-24 | Body: the honest number | weight, or a lift, or a walk time | a value, dated |
-| 17 | 2027-05-01 | The file system, compacted | delete what is dead | gigabytes, dated |
-| 18 | 2027-05-08 | Read one thing slowly | a chapter, no skimming | notes, dated |
-| 19 | 2027-05-15 | The Sabbath eve | prepare nothing for Sunday | evening, kept |
-| 20 | 2027-05-22 | Second rotation: the habit audit | name the demon of the month | one name, dated |
-| 21 | 2027-05-29 | The habit that won this week | name it, keep it | one line |
-| 22 | 2027-06-05 | The habit that won me | name it, cave it in | a drill, dated |
-| 23 | 2027-06-12 | Fasting, one day | water only | a day, logged |
-| 24 | 2027-06-19 | The gratitude ledger | ten things, dated | ten lines |
-| 25 | 2027-06-26 | What I regretted, costed | a number | the ledger |
-| 26 | 2027-07-03 | The hopper, refilled | five projects for the future | five names, dated |
+| 1 | 2027-01-09 | Sleep architecture, from the data | thirty nights, plotted | a trend |
+| 2 | 2027-01-16 | The week's throughput in artifacts | count them | a number |
+| 3 | 2027-01-23 | Refactor the notes: merge, cut, rename | one pass | before and after counts |
+| 4 | 2027-01-30 | Prune the corpus | what no longer earns its place | a deletion list |
+| 5 | 2027-02-06 | Compact the knowledge base | one page per project, maximum | a page count |
+| 6 | 2027-02-13 | Conditioning: what the numbers say | resting rate, HRV, load | a trend |
+| 7 | 2027-02-20 | Strength: the load-velocity relationship | one lift, three loads | a curve |
+| 8 | 2027-02-27 | Breath: CO2 tolerance as the metric | one protocol, one measure | a number |
+| 9 | 2027-03-06 | Mobility: the joint limiting the lift | find it, fix it | a range gain |
+| 10 | 2027-03-13 | Predictions resolved | open every sealed number | a marked list |
+| 11 | 2027-03-20 | Contradictions in my own week | three, named | three, written |
+| 12 | 2027-03-27 | The measurement I dodged | take it | a number |
+| 13 | 2027-04-03 | Next week's calendar, dated | every block named | a calendar |
+| 14 | 2027-04-10 | Money: the week's actual spend | one number | the ledger |
+| 15 | 2027-04-17 | The project that stalled: why | one cause | a cause, dated |
+| 16 | 2027-04-24 | Recovery debt: sleep and load, computed | both | a number |
+| 17 | 2027-05-01 | One home per item | audit ten items | ten resolved |
+| 18 | 2027-05-08 | Read one thing that contradicts me | notes | a page |
+| 19 | 2027-05-15 | Sabbath eve: nothing prepared | kept | an evening |
+| 20 | 2027-05-22 | Habit audit: the month's demon | named | a name |
+| 21 | 2027-05-29 | The habit that won | kept | a line |
+| 22 | 2027-06-05 | The habit that won me | a drill to cave it in | a drill, dated |
+| 23 | 2027-06-12 | Fasting, one day, with a measurement | water only | a logged day |
+| 24 | 2027-06-19 | The gratitude ledger: ten specific things | dated | ten lines |
+| 25 | 2027-06-26 | Regret, costed | a number | an entry in the ledger |
+| 26 | 2027-07-03 | The hopper: five projects for the future | named, with dates | five rows |
 | 27 | 2027-07-10 | Prune the hopper | kill two | two crossed out |
-| 28 | 2027-07-17 | The stronghold, one page | what is still standing in the way | one page, dated |
-| 29 | 2027-07-24 | Teach-back, unaided | teach one thing to one person | they did it |
-| 30 | 2027-07-31 | Third rotation: the quarter reviewed | thirteen weeks, one table | a table, dated |
-| 31 | 2027-08-07 | The system that is too complicated | delete one part | fewer parts, dated |
-| 32 | 2027-08-14 | The tool I bought and did not use | sell or use it | decision, dated |
-| 33 | 2027-08-21 | Deep rest, two hours | no input, no screen | two hours, logged |
-| 34 | 2027-08-28 | The house, quiet | one room, sorted | a photograph |
-| 35 | 2027-09-04 | The body, measured again | same test as week sixteen | a delta |
-| 36 | 2027-09-11 | Sleep debt, computed | hours owed | a number, dated |
-| 37 | 2027-09-18 | The bag, one round, easy | no ambition | one round |
-| 38 | 2027-09-25 | The walk, longer | two hours | distance, dated |
-| 39 | 2027-10-02 | The journal, compacted | one month into one page | a page, dated |
-| 40 | 2027-10-09 | What the year actually built | list the artifacts | a list, dated |
-| 41 | 2027-10-16 | The artifact count, honest | count them | a number |
-| 42 | 2027-10-23 | The forward test begun | 2028 calendar open | dates written |
-| 43 | 2027-10-30 | 2028: the six syllabi drafted | one line each | six lines, dated |
-| 44 | 2027-11-06 | 2028: the money committed | one number | a figure, dated |
-| 45 | 2027-11-13 | 2028: the first week scheduled | every block named | a calendar |
-| 46 | 2027-11-20 | The person I will teach in 2028 | name them | a name, dated |
-| 47 | 2027-11-27 | The year's one lesson | a single sentence | one sentence |
-| 48 | 2027-12-04 | The refusal I keep | one thing I will not do again | written, dated |
-| 49 | 2027-12-11 | Rest, properly | nothing, on purpose | a day, logged |
-| 50 | 2027-12-18 | The next year, opened | file created, dated | a file, dated |
-| 51 | 2027-12-25 | Publish the 2028 Saturday syllabus | publish | live link, dated |
-| 52 | 2028-01-01 | The last Saturday: forward only | no review, only the calendar | 2028 written |
+| 28 | 2027-07-17 | The stronghold: what still stands in the way | one page | a page |
+| 29 | 2027-07-24 | Teach-back, unaided | teach one thing | they did it |
+| 30 | 2027-07-31 | The quarter as a table | thirteen weeks | a table |
+| 31 | 2027-08-07 | The system too complicated: delete a part | fewer parts | a part deleted |
+| 32 | 2027-08-14 | The tool I bought and did not use | sell it or use it | a decision |
+| 33 | 2027-08-21 | Deep rest, two hours, no input | logged | two hours |
+| 34 | 2027-08-28 | The workspace, reset | one room | a photograph |
+| 35 | 2027-09-04 | The body, measured again | the same tests as week sixteen | a delta |
+| 36 | 2027-09-11 | One rep at a personal record pace | attempted | a number |
+| 37 | 2027-09-18 | The deliberately easy week | logged | a week |
+| 38 | 2027-09-25 | The long walk | two hours | distance |
+| 39 | 2027-10-02 | The journal, compacted: a month per page | one page | a page, dated |
+| 40 | 2027-10-09 | The year's artifacts, listed | all of them | a list |
+| 41 | 2027-10-16 | The artifact count, honest | a number | a number |
+| 42 | 2027-10-23 | The forward test begun | the 2028 calendar opened | dates written |
+| 43 | 2027-10-30 | Six 2028 syllabi drafted | one line each | six lines |
+| 44 | 2027-11-06 | 2028 money committed | one number | a figure |
+| 45 | 2027-11-13 | The first 2028 week scheduled | every block | a calendar |
+| 46 | 2027-11-20 | The person I will teach in 2028 | named | a name |
+| 47 | 2027-11-27 | The year's one lesson | one sentence | a sentence |
+| 48 | 2027-12-04 | The refusal I keep | written | a line |
+| 49 | 2027-12-11 | Rest, properly | nothing, on purpose | a day |
+| 50 | 2027-12-18 | The next year, opened | a file created | a file |
+| 51 | 2027-12-25 | Publish the 2028 Saturday syllabus | publish | a live link |
+| 52 | 2028-01-01 | Close the year: calendar only, no review | 2028 written | 2028 written |
 
 ---
 
