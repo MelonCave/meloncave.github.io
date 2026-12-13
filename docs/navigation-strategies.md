@@ -69,7 +69,7 @@ Move each day's 52 rows to `data/mon.md` … and have every view **include** the
 ### D. Seven books, one per day, plus a hub
 
 - **Fixes:** the psychological weight of a 52-row table.
-- **Breaks:** global search, cross-day connection (Saturday's entire job), and six deploys.
+- **Breaks:** global search, the cross-day connection between the six, and six deploys.
 - **Verdict:** **fails.** The six days are supposed to feed each other; separate sites make that a hyperlink.
 
 ### E. The book is a view; the work surface is the panes
@@ -110,7 +110,7 @@ Schedules and ledger live in plain files; mdBook reads them through includes and
 |---|---|---|---|
 | **main** | 4 | the week's calendar · the ledger · the open gates · the conductor agent | `week.md`, `ledger.md` |
 | **mon** … **fri** | 3–4 each | the day's schedule · the drill workspace (shell) · the gate (verifier) · the log writer | `days/mon/`, `data/mon.md` |
-| **sat** | 4 | the week's artifacts · the refactor diff · the compaction targets · the agent | `weeks/2027-Wnn/` |
+| **sat** | 4 | the OS and its updates · the interface audit · the compute and its prices · the agent | `days/sat/`, `data/sat.md` |
 | **ops** | 3 | the book build · the deploy · the link check | `book/`, CI |
 | **inbox** | 2 | the hopper · captured junk awaiting a day | `inbox/` |
 

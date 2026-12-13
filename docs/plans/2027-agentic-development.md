@@ -76,7 +76,7 @@ From `README.md` at the repo root the line is `{{#include data/mon.md}}`. mdBook
 |---|---|---|---|
 | `main` | 4 | this week's calendar · the ledger · the open gates · the conductor | `week.md`, `ledger.md` |
 | `mon` … `fri` | 3 each | the day's row and schedule · the drill shell · the gate's verifier | `days/<day>/`, `data/<day>.md` |
-| `sat` | 4 | the week's artefacts · the refactor diff · the compaction target · the log writer | `weeks/2027-Wnn/` |
+| `sat` | 4 | the OS and its updates · the interface audit · the compute and its prices · the log writer | `days/sat/`, `data/sat.md` |
 | `ops` | 3 | the book build · the deploy · the link check | `book/` (built, never edited) |
 | `inbox` | 2 | the hopper · captured junk awaiting a day | `inbox/` |
 
@@ -98,7 +98,7 @@ From `README.md` at the repo root the line is `{{#include data/mon.md}}`. mdBook
 
 ## Phase 3 · One real week, two live day-tabs — Mon 2027-01-18 → Sat 2027-01-23
 
-**Two days live, four days as files.** Monday (week 3: *my informational edges and their half-lives*) and Saturday (week 3: *refactor the notes: merge, cut, rename*) each get a live `pi` agent in their tab. Tuesday to Friday get the same files and no agent. The week's yield is the number of days that turn out to need one.
+**Two days live, four days as files.** Monday (week 3: *my informational edges and their half-lives*) and Saturday (week 3: *minutes by surface: shell, browser, agent, editor*) each get a live `pi` agent in their tab. Tuesday to Friday get the same files and no agent. The week's yield is the number of days that turn out to need one.
 
 **The pi surfaces, and where they live.**
 
@@ -116,7 +116,7 @@ From `README.md` at the repo root the line is `{{#include data/mon.md}}`. mdBook
 | **3.3** Wed 2027-01-20 · **Gate** | `mon-desk` and `sat-desk` agents running in the `mon` and `sat` tabs; sessions named `mon-w03`, `sat-w03` | `herdr agent start mon-desk --kind pi --pane "$MON_PANE" -- --name mon-w03` then `herdr agent prompt mon-desk "Read data/mon.md, do week 3's row, write days/mon/w03.md, stop at the gate." --wait --timeout 900000` | `herdr agent list > /tmp/herdr/agents.json` shows exactly 2 live agents in the `mon` and `sat` tabs, and after `herdr server stop` plus a restart, `pi --session mon-w03` opens Monday's conversation where it stopped | `herdr agent send-keys mon-desk esc` then close the panes; re-run the layout script |
 | **3.4** Thu 2027-01-21 | `days/mon/w03.md` carries two attempts | in `mon-desk`: `/fork` before the variant, then `/tree` to compare, then the winning attempt is written into `data/mon.md`'s week-3 row | two attempts exist in one tree, `days/mon/w03.md` marks one `winner:`, and the losing attempt is still readable | `/tree` back to the fork point; no file to restore |
 | **3.5** Fri 2027-01-22 | `ops/w03-jumps.csv` new, one row per jump: time, tab, target, reason, seconds lost, agent | no agent today — the subtraction is the measurement | Friday's row in the log says `agent: none`, Friday's gate still passed, and the log has a row for every jump, including the ones that wasted nothing | nothing; a control has no rollback |
-| **3.6** Sat 2027-01-23 · **Gate** | `ops/exp3.md` new | `herdr agent prompt sat-desk "Compact this week: count the artefacts, the jumps, the minutes lost and the days that needed an agent. Write ops/exp3.md." --wait --timeout 900000` | `ops/exp3.md` carries four numbers — jumps, minutes lost, days that needed a live agent, panes actually used — and one sentence naming which days are file-only. Fewer than four numbers means the week is written down as failed | the file is a report; delete it and the week still happened |
+| **3.6** Sat 2027-01-23 · **Gate** | `ops/exp3.md` new | `herdr agent prompt sat-desk "Close the machine's book for this week: count the jumps, the minutes lost, the days that needed an agent and the panes actually used. Write ops/exp3.md." --wait --timeout 900000` | `ops/exp3.md` carries four numbers — jumps, minutes lost, days that needed a live agent, panes actually used — and one sentence naming which days are file-only. Fewer than four numbers means the week is written down as failed | the file is a report; delete it and the week still happened |
 
 **The point of the week.** Four of six days are expected to need no agent at all: a live file and a live verifier, not a live conversation. If Saturday's file says all six days needed an agent, the tabs are right and the cost is real; if it says two, Phase 2 is closed and nothing after it gets built until a day demands it.
 
