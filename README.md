@@ -1,445 +1,201 @@
-# MELON CAVE
+# MELON CAVE — the week
 
-**Caving in the melons of the demons driving the bad habits of being yourself.**
+**How one week runs: Sunday to Saturday, Holy Hour first, three big things carried from Monday, everything scored on Saturday afternoon.**
 
-One area per weekday, six days a week, fifty-two dated sessions each. A practice log with drills and gates, written for a man who has been operating, owning and investing for sixty years — not an introduction to any of it.
+*"If ye love me, keep my commandments."* — John 14:15
 
-No calendar app, no productivity system to buy. The schedules are files in this repository, driven by `pi.dev` agents in a `herdr` multiplexer, and the ledger is plain text.
+The six areas and their fifty-two dated sessions for each weekday live in the book: **[src/Manifesto.md](src/Manifesto.md)** · [read the book](https://meloncave.github.io/). This file is the operating manual for the week that carries them.
 
 ---
 
 ## Contents
 
-- [What this is](#what-this-is)
-- [How it works](#how-it-works)
-- [The six areas](#the-six-areas)
-- [How a day runs](#how-a-day-runs)
-- [The six schedules](#the-six-schedules)
-- [The scoreboard](#the-scoreboard)
-- [Repository layout](#repository-layout)
-- [Building the book](#building-the-book)
-- [Licence](#licence)
+- [The week in one page](#the-week-in-one-page)
+- [Why the day begins with Holy Hour, and why with music](#why-the-day-begins-with-holy-hour-and-why-with-music)
+- [The seven hymns](#the-seven-hymns)
+- [Sunday — rest, and one seed sentence](#sunday--rest-and-one-seed-sentence)
+- [Monday — the strategy hour, then the details](#monday--the-strategy-hour-then-the-details)
+- [Tuesday — the biggest thing, and the weapons](#tuesday--the-biggest-thing-and-the-weapons)
+- [Wednesday to Saturday morning](#wednesday-to-saturday-morning)
+- [Saturday afternoon — the audit](#saturday-afternoon--the-audit)
+- [The rhythms and tricks that make this survivable](#the-rhythms-and-tricks-that-make-this-survivable)
+- [The machine that holds the week](#the-machine-that-holds-the-week)
+- [What would make this fail](#what-would-make-this-fail)
+- [The six 52-week schedules](#the-six-52-week-schedules)
+- [Repository layout](#repository-layout) · [Building the book](#building-the-book) · [Licence](#licence)
 
 ---
 
-## What this is
+## The week in one page
 
-Six disciplines, one per weekday, worked all year. Each week has a single topic, a drill with a number in it, and a pass/fail test — **"done when"** — so the week either happened or it did not. Nothing here is periodised for a competition, and nothing here is a curriculum for teaching anyone else; it is one man's practice log with dates attached.
+**Every day starts the same way: Holy Hour at 04:00, and a hymn that belongs to that day.** The order is not decorative. You cannot discern a will you have not first addressed, and you cannot hold a discipline you have not first sung.
 
-**The objective is forward motion.** No funerals, no gravesites, no reunions, no year-in-review: load the hopper with real projects, real dates, real money and real gates, and let gratitude do the work that regret cannot. The year ends by drafting the next one.
+| Day | The hour | The one job | The body | The gate by 20:15 |
+|---|---|---|---|---|
+| **Sun** | rest | reflect on the Lord and the life; very high-level thought about priorities, goals, schedules | walk, mat, sleep | a *seed sentence* for Monday, and nothing else written |
+| **Mon** | Holy Hour → **strategy** | three BIG things for the week, each with a SMART objective | **heavy bag**, measured | 3 big things written, 3 SMART rows, bag numbers logged |
+| **Tue** | Holy Hour → map the biggest | knock off the BIGGEST thing, or it survives to Wednesday | **weapons with friends** | biggest thing: done, or carried with a written reason |
+| **Wed** | Holy Hour → continue | finish the three; if finished, refactor, simplify, maintain, clean | ministry day: jail | which of the three closed, and the ministry was kept |
+| **Thu** | Holy Hour → continue | same pattern; the rig gets tested where it will actually run | mat or bag | the same ledger, advanced |
+| **Fri** | Holy Hour → continue | the sticky and unpleasant: repairs, drains, the thing avoided | repair by hand | a thing fixed, photographed, priced |
+| **Sat** | Holy Hour → **assessment** | morning: finish the three. Afternoon: score the SMART rows, open the sealed numbers | long walk | the week written, next week dated |
 
-**What it is not:** not a course, not a claim of mastery, and not a substitute for instruction — two of these areas can hurt you, and those weeks say so.
+**Sunday produces one sentence. Monday produces a plan. Tuesday spends it. Wednesday through Saturday morning pays for it. Saturday afternoon audits it.** Nothing else gets to be the week.
 
-## How it works
+---
 
-| Layer | What it is |
+## Why the day begins with Holy Hour, and why with music
+
+**The reason is scriptural, not aesthetic.**
+
+| The claim | The text |
 |---|---|
-| **The schedules** | Markdown tables in this repository. One row per week, one date per row |
-| **The agents** | `pi.dev`, running against open-weight models through OpenRouter |
-| **The multiplexer** | `herdr` — one pane per discipline, all six working at once |
-| **The ledger** | plain text, committed, diffable. Every artifact photographed and dated |
-| **The site** | mdBook, built to `book/` and deployed by the workflow in `.github/workflows/` |
+| The morning belongs to God before it belongs to the day's work | *"My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up"* — Psalm 5:3 |
+| Early, alone, before anything is asked of you | *"rising up a great while before day, he went out, and departed into a solitary place, and there prayed"* — Mark 1:35 |
+| The supply is new every morning, which is why you go and collect it | *"They are new every morning: great is thy faithfulness"* — Lamentations 3:22–23 |
+| Seek first, then the rest is added — not the reverse | *"But seek ye first the kingdom of God… and all these things shall be added unto you"* — Matthew 6:33 |
+| You are told to number the days, not merely to live them | *"So teach us to number our days, that we may apply our hearts unto wisdom"* — Psalm 90:12 |
+| Time is redeemed, not spent | *"Redeeming the time, because the days are evil"* — Ephesians 5:16 |
 
-The agents are cheap and getting cheaper; that is what makes six disciplines affordable for one body with about 45 focused hours a week. What they cannot do is decide what the week is for. That decision is made every Saturday, in writing, and it is the whole method.
+**Music comes first for a reason in the text, and it is not "it helps me focus".**
 
-## The six areas
+| The function of music | The text |
+|---|---|
+| The psalmist wakes his own instruments before he wakes the day | *"Awake up, my glory; awake, psaltery and harp: I myself will awake early"* — Psalm 57:8 |
+| Music drives off what occupies a man wrongly | *"David took an harp, and played with his hand: so Saul was refreshed, and was well, and the evil spirit departed from him"* — 1 Samuel 16:23 |
+| Music is how the prophet gets his hearing — the minstrel plays, then the hand of the LORD comes | *"But now bring me a minstrel. And it came to pass, when the minstrel played, that the hand of the LORD came upon him"* — 2 Kings 3:15 |
+| Singing is a ministry with a rota, not a mood | the sons of Asaph, *"who should prophesy with harps, with psalteries, and with cymbals"* — 1 Chronicles 25:1 |
+| New songs, commanded — not the same three on repeat | *"O sing unto the LORD a new song"* — Psalm 96:1; *"psalms and hymns and spiritual songs"* — Ephesians 5:19 |
 
-| Day | The area | The demon | The artifact | The test |
-|---|---|---|---|---|
-| **Mon** | economics, auctions, bidding, information flow | **passive dependence** — waiting to be given a price | a number, a listing, a rate, a receipt | did money move, and by how much |
-| **Tue** | toolchains, computational materials, nanotoolworks | **reverence for the vendor** — learning the product, not the chain | a gated build | a verifier that does not lie, cheaper than last quarter |
-| **Wed** | sequestering carbon as **LIFE** | **abstraction** — caring about a number, killing what should be defended | a dated measurement of life on my own ground | the same measurement twice, compared |
-| **Thu** | harsh robotics, warfighting, work humans should not do | **comfort** — designing for a lab and calling it engineering | a rig that worked in heat, dust, cold, distance or dark | nobody came to help, and it worked |
-| **Fri** | ArtificialDad.net, DRAIN.tips, the sticky and unpleasant | **helplessness** — a paid stranger must touch everything | a thing repaired, photographed, priced | it held, and I know what it would have cost |
-| **Sat** | the operating system, the interface, and how I touch compute | **tinkering** — a prettier machine and nothing finished | a measured interface: keys, scripts, prices | the same task again, cheaper, and by a script |
+**Suno is the morning's instrument set.** One scripture per hymn, one chantable refrain, six minutes, dub and charismatic tangents instead of a three-minute pop shape. The hymn is written **for the day's job**, so the discipline is heard before it is attempted.
 
-They feed each other: Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday rebuilds the machine all five run on. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five; skip Saturday and I keep renting an interface I never measured.**
-
-## How a day runs
-
-Holy Hour first, seven days, before any instrument is picked up — Scripture, prayer, examen, silence. Then 25 focused minutes, 4 of martial or breath drill, 1 to reset, repeated. The body sets the pace, the Spirit sets the order. Bed by 20:30: tomorrow's first block is paid for tonight.
-
-| The block | Minutes | What happens | The rule |
-|---|---|---|---|
-| **Holy Hour** | 60 | Scripture, prayer, examen, silence | nothing opens before it closes |
-| **Three deep blocks** | 3 × 30 | the topic, hardest first; the drill; the test | one topic per day, never two |
-| **Agent block** | 30 | research, draft, check | they cost pennies; make them earn them |
-| **Body, log, shutdown** | 45 | bag or walk; one line with a number; tomorrow's first block named | no decision at 04:30 that could be made at 20:15 |
-
-**The rules that do not change:** the session ends with the test, not the clock; one topic per week; every artifact photographed and dated; money committed rather than intended; nothing taught to anyone until week 50; film one session a month; the year ends by drafting the next one.
-
-**Sunday is the Sabbath and has no agenda: it is kept, not scheduled.** A seventh working day is how the first six become a lie.
-
-## The six schedules
-
-Week 1 begins **Monday 2027-01-04**. Each table carries its weekday's date for all fifty-two weeks. A missed week is missed, not made up in a double block — the calendar moves forward and the record says so.
-
-## Monday — economics, auctions, markets, and caving in the centralizers
-
-
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-04 | Reserve price under thin demand | model it, then set it on one real lot | predicted vs realized clearing price |
-| 2 | 2027-01-11 | Return on attention, not on capital | rank my ventures by it | a ranked table, rate named |
-| 3 | 2027-01-18 | My informational edges and their half-lives | map three, date each | three edges with decay times |
-| 4 | 2027-01-25 | Carry cost versus turnover | compute the break-even holding period | a number, dated |
-| 5 | 2027-02-01 | Counterparty scoring under asymmetric information | five counterparties, evidence only | a scorecard |
-| 6 | 2027-02-08 | Settlement without institutions | design a two-party escrow | exposure bounded both sides |
-| 7 | 2027-02-15 | The regulatory tax per transaction | compute it on my own trades | a percentage, cited |
-| 8 | 2027-02-22 | Shill equilibrium in a thin market | model it, then bid against it | predicted vs actual |
-| 9 | 2027-03-01 | Establishing a local benchmark price | publish one | a benchmark, dated |
-| 10 | 2027-03-08 | Depreciation curve for used capital goods | fit ten sales | residuals in a table |
-| 11 | 2027-03-15 | The price of optionality here | what waiting is worth | a dollar figure |
-| 12 | 2027-03-22 | Vintage term structure in a distressed class | sample three vintages | a curve |
-| 13 | 2027-03-29 | Liquidity premium in my own market | measure the spread | a percentage |
-| 14 | 2027-04-05 | Barter, net of tax | price the swap after tax | a net number |
-| 15 | 2027-04-12 | The cost of being paid late | model receivables | dollars per month of delay |
-| 16 | 2027-04-19 | Own versus lease on a depreciating asset | a break-even model | the crossover year |
-| 17 | 2027-04-26 | Concentration risk in a personal book | compute the HHI | a number |
-| 18 | 2027-05-03 | The tail I should actually insure | premium versus expected loss | a comparison table |
-| 19 | 2027-05-10 | My labour's opportunity cost against its market price | both numbers, same hour | the spread |
-| 20 | 2027-05-17 | Who buys what I sell, and at what margin | map the chain | a chain with margins |
-| 21 | 2027-05-24 | Speculation or arbitrage? | classify my last twenty trades | a classification table |
-| 22 | 2027-05-31 | The tax on patience and the tax on urgency | model both | a comparison |
-| 23 | 2027-06-07 | Negotiating from indifference | rehearse, then do it | one deal moved |
-| 24 | 2027-06-14 | The reputation premium, priced | three references to a price delta | a number |
-| 25 | 2027-06-21 | Contracts that survive a counterparty's death | rewrite one | a survivorship clause |
-| 26 | 2027-06-28 | My price series as inventory | value it | a valuation |
-| 27 | 2027-07-05 | The cost of non-delivery | model the reputational loss | a number |
-| 28 | 2027-07-12 | Hedging a physical position | paper-trade the hedge | a hedge ratio |
-| 29 | 2027-07-19 | Fixed and marginal cost of a local exchange | break-even volume | a number |
-| 30 | 2027-07-26 | Retiring a revenue stream on purpose | plan the exit | a dated exit |
-| 31 | 2027-08-02 | Re-auditing the take rate at week thirty | recompute | delta against week six |
-| 32 | 2027-08-09 | Two-sided auction design | rules plus the incentive analysis | a rulebook |
-| 33 | 2027-08-16 | What the right to say no is worth | price it | a number |
-| 34 | 2027-08-23 | Selling surplus without breaking the local price | stage the sales | a recorded price path |
-| 35 | 2027-08-30 | Pricing skilled labour by barter | three trades priced | a price list |
-| 36 | 2027-09-06 | Profit attribution: which decision made the money | decompose the year | an attribution table |
-| 37 | 2027-09-13 | Risk transfer versus self-insurance | quote one, model the other | the comparison |
-| 38 | 2027-09-20 | Three counterparty failures I can survive | with mitigations | a table |
-| 39 | 2027-09-27 | The exchange I would build with free capital | one page | a page |
-| 40 | 2027-10-04 | Teaching a thirty-year operator to bid | teach, then watch | they outbid me |
-| 41 | 2027-10-11 | Refusals: what I will not sell at any price | write them | a list |
-| 42 | 2027-10-18 | Scarcity by design: which products I refuse to make | the boundary | a boundary, dated |
-| 43 | 2027-10-25 | The 2028 rate card at a stated discount rate | draft it | a draft, dated |
-| 44 | 2027-11-01 | Q1 2028 take rate | forecast and seal it | a sealed number |
-| 45 | 2027-11-08 | Forecast against realized, the year | one reconciliation table | error, explained |
-| 46 | 2027-11-15 | Profit per hour over the last ten jobs | compute it | dollars per hour |
-| 47 | 2027-11-22 | The decision I regret, costed at my own cost of capital | cost it | a number |
-| 48 | 2027-11-29 | First 2028 listing | dated | a date |
-| 49 | 2027-12-06 | Rulebook v2 from the year's disputes | revise it | v2 with changes marked |
-| 50 | 2027-12-13 | The Monday lesson for 2028 | one page | a page, dated |
-| 51 | 2027-12-20 | Pre-commit the first 2028 auction | confirm the date | a confirmed date |
-| 52 | 2027-12-27 | Publish the 2028 Monday syllabus | publish it | a live link |
-
-## Tuesday — engineering toolchains, computational materials, nanotoolworks
-
-
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-05 | Dialect design for a physical IR | sketch one dialect, name its ops | an ops table |
-| 2 | 2027-01-12 | Lowering pass design | one pass, three levels | a chain that runs |
-| 3 | 2027-01-19 | Verifier soundness versus completeness | choose one, justify it | a written trade-off |
-| 4 | 2027-01-26 | An SMT-backed gate | encode one property | a proof or a counterexample |
-| 5 | 2027-02-02 | Property-based tests over geometry | one property, ten thousand cases | a failure found |
-| 6 | 2027-02-09 | Cost model per artifact | instrument tokens and minutes | dollars per artifact |
-| 7 | 2027-02-16 | Valid-IR rate under a grammar | twenty emissions | a percentage |
-| 8 | 2027-02-23 | Deterministic replay | rebuild, compare hashes | a matching hash |
-| 9 | 2027-03-02 | A corpus of gated parts | label twenty | twenty gate rows |
-| 10 | 2027-03-09 | MLIP versus DFT for one question | pick one, justify the cost | a cost table |
-| 11 | 2027-03-16 | Uncertainty quantification | error bars on one computed property | a number with a bound |
-| 12 | 2027-03-23 | The nano-scale question, honestly scoped | what is computable and what is not | a list |
-| 13 | 2027-03-30 | Agent loop latency budget | measure every hop | a budget table |
-| 14 | 2027-04-06 | Throughput against quality at fixed spend | run the curve | three points |
-| 15 | 2027-04-13 | Structured emission against prose plus a checker | same task, both pipelines | cost per accepted artifact |
-| 16 | 2027-04-20 | Failure taxonomy of the chain | ten modes | a table |
-| 17 | 2027-04-27 | Cold start on a stranger's machine | from zero | it builds for them |
-| 18 | 2027-05-04 | Dropping a paid dependency | replace it | the replacement running |
-| 19 | 2027-05-11 | Second maker, one intent | two backends | two artifacts |
-| 20 | 2027-05-18 | The library the agent writes | version it | a version |
-| 21 | 2027-05-25 | A gate that runs in one second | time it | under a second |
-| 22 | 2027-06-01 | The adversarial gate | try to pass it with junk | junk refused, logged |
-| 23 | 2027-06-08 | Refactoring the chain | delete a step, keep the gates | fewer steps, same result |
-| 24 | 2027-06-15 | Second rotation: the hardest part I own | name it | it is named, dated |
-| 25 | 2027-06-22 | The corpus at forty parts | forty gates | forty rows |
-| 26 | 2027-06-29 | Cost per solved artifact, halved | same gates | a cost table |
-| 27 | 2027-07-06 | Documented in six steps | a stranger follows them | they built it |
-| 28 | 2027-07-13 | The seam to Monday | carry Monday's price into Tuesday's build | one costed artifact |
-| 29 | 2027-07-20 | Integration: the artifact stands alone | no help given | it runs |
-| 30 | 2027-07-27 | The three gates I would keep at gunpoint | rank them | three, ranked |
-| 31 | 2027-08-03 | Materials properties, verified | three values, sourced | a table |
-| 32 | 2027-08-10 | Process: temperature, tolerance, cycle time | real numbers from the supplier | a spec sheet |
-| 33 | 2027-08-17 | Design for manufacture, second pass | simplify one part | fewer operations |
-| 34 | 2027-08-24 | The tolerance stack | compute one | the stack, numbered |
-| 35 | 2027-08-31 | Mass and cost budget per part | both | a table |
-| 36 | 2027-09-07 | One artifact sold or used | it leaves the shed | a receipt |
-| 37 | 2027-09-14 | Verifying a physical claim | measure it | a measurement |
-| 38 | 2027-09-21 | Simulation against measurement | one of each, compared | the delta |
-| 39 | 2027-09-28 | The nano toolchain, scoped | what I would need to buy | a list with prices |
-| 40 | 2027-10-05 | Teaching the chain to a stranger | they build the artifact | they did, unaided |
-| 41 | 2027-10-12 | What the corpus proves | one paragraph, numbers only | a paragraph |
-| 42 | 2027-10-19 | The chain without me | run it untouched | an unattended run |
-| 43 | 2027-10-26 | Cost per part at three volumes | a curve | three points |
-| 44 | 2027-11-02 | The 2028 toolchain, sketched | six steps | a sketch, dated |
-| 45 | 2027-11-09 | 2028 valid-IR rate | forecast and seal | a sealed number |
-| 46 | 2027-11-16 | The Tuesday lesson for 2028 | a page | a page, dated |
-| 47 | 2027-11-23 | Pre-commit the 2028 first build | a date | a date |
-| 48 | 2027-11-30 | Publish the 2028 Tuesday syllabus | publish | a live link |
-| 49 | 2027-12-07 | The dependency I will not take | write the refusal | a list |
-| 50 | 2027-12-14 | What this chain cannot do | name the boundary | a page |
-| 51 | 2027-12-21 | Hand the chain to an apprentice | they run it | they did |
-| 52 | 2027-12-28 | Close the year: one artifact, one number | log it | a log line |
+**The rule that keeps the hymn honest:** if the lyric cannot name the day's big thing in plain words, the day has no theme yet — write the theme first, then the song, then the work.
 
 ---
 
-## Wednesday — sequestering carbon as LIFE
+## The seven hymns
 
-
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-06 | What the lab measures against what lives | reconcile one test | a reconciliation table |
-| 2 | 2027-01-13 | Aggregate stability as a proxy | why it works, and its failure mode | a paragraph, cited |
-| 3 | 2027-01-20 | Infiltration: the ring test's error bars | three holes, noise bounded | a bounded number |
-| 4 | 2027-01-27 | Root-exudate priming | what the literature claims, what I can test | three testable claims |
-| 5 | 2027-02-03 | Mycorrhizal colonisation, quantified | one staining, one count | a percentage |
-| 6 | 2027-02-10 | The herd as a selection experiment | define the trait and the cull rule | a written rule |
-| 7 | 2027-02-17 | Grazing impact on aggregate stability | measure before and after | a delta |
-| 8 | 2027-02-24 | Biomass allometry | one species, one equation | a computed mass |
-| 9 | 2027-03-03 | Tissue tests against soil tests | which answers which question | a decision table |
-| 10 | 2027-03-10 | Disturbance regime: frequency, intensity, timing | write it | a written regime |
-| 11 | 2027-03-17 | Energy return on management inputs | joules in against calories out | a ratio |
-| 12 | 2027-03-24 | Life per hectare, one metric, defended | define it | a defined metric |
-| 13 | 2027-03-31 | Compost as process control, not recipe | C:N, moisture, temperature logged | a logged curve |
-| 14 | 2027-04-07 | Cover-crop termination | what the residue does to infiltration | a measured delta |
-| 15 | 2027-04-14 | Catchment and storage, sized | litres per storm | a sized system |
-| 16 | 2027-04-21 | Hazelnut genetics and site | which variety earns its place here | a planting decision, dated |
-| 17 | 2027-04-28 | The pasture rest interval, observed | recovery to target height | days, measured |
-| 18 | 2027-05-05 | Earthworm counts as an assay | protocol, error, trend | a protocol and a number |
-| 19 | 2027-05-12 | Microbial diversity on a cheap assay | run one | a number with a caveat |
-| 20 | 2027-05-19 | Carbon as life: the case against the ledger | write it with numbers | a page |
-| 21 | 2027-05-26 | The bed that failed: root cause | diagnose it, do not reschedule | a cause, dated |
-| 22 | 2027-06-02 | Yield per unit of input | one crop, both numbers | a ratio |
-| 23 | 2027-06-09 | The seed inventory as capital | viability, value, replacement cost | a valuation |
-| 24 | 2027-06-16 | Fruit: pruning for light and structure | before and after | a photograph and a count |
-| 25 | 2027-06-23 | The predator I stopped killing | one intervention, damage counted | a before and after |
-| 26 | 2027-06-30 | Irrigation: is it worth it here | cost per millimetre | a break-even |
-| 27 | 2027-07-07 | Second soil test, same three depths | repeat exactly | a delta table |
-| 28 | 2027-07-14 | The genetics I would buy | three traits, priced | a shortlist |
-| 29 | 2027-07-21 | Compaction: find it, then fix it | penetrometer, then the fix | before and after |
-| 30 | 2027-07-28 | The carbon I actually sequestered | measure it, then discount the claim | a number with a caveat |
-| 31 | 2027-08-04 | Third rotation: every bed gated | six gates, one map | a mapped gate table |
-| 32 | 2027-08-11 | The guild that survived a bad year | what held, what died | a mortality table |
-| 33 | 2027-08-18 | Animals as the cheapest fertility, priced | cost per unit of nutrient | a number |
-| 34 | 2027-08-25 | Hay: storage loss, weighed | in and out | a loss percentage |
-| 35 | 2027-09-01 | The no-input year: what was not bought | a list of zeros | a list with prices avoided |
-| 36 | 2027-09-08 | Three days without power | what the land actually fed us | a meal count |
-| 37 | 2027-09-15 | Water rights and setbacks | confirm them in writing | a written confirmation |
-| 38 | 2027-09-22 | The neighbour's regime, compared | three observations | a comparison |
-| 39 | 2027-09-29 | What the land can carry | a stocking rate with a margin | a number |
-| 40 | 2027-10-06 | Teaching the measurement to an apprentice | they take the test | same protocol, same number |
-| 41 | 2027-10-13 | The claims I will not make | write them | a list |
-| 42 | 2027-10-20 | The metric I distrust | name it and say why | a paragraph |
-| 43 | 2027-10-27 | The 2028 planting calendar, costed | dated and priced | a calendar |
-| 44 | 2027-11-03 | 2028 yield forecast | sealed | a sealed number |
-| 45 | 2027-11-10 | Forecast against realized, the year | a table with error | a table |
-| 46 | 2027-11-17 | The Wednesday lesson for 2028 | a page | a page, dated |
-| 47 | 2027-11-24 | Pre-commit the first 2028 sowing | a date | a date |
-| 48 | 2027-12-01 | Publish the 2028 Wednesday syllabus | publish | a live link |
-| 49 | 2027-12-08 | The experiment I should have run | design it | a design, dated |
-| 50 | 2027-12-15 | What "life" means here, defined once | one definition | a definition |
-| 51 | 2027-12-22 | Hand the observatory to someone else | they measure | they did, unaided |
-| 52 | 2027-12-29 | Close the year: the land's one number | log it | a log line |
-
-## Thursday — harsh robotics, warfighting, and jobs humans should not do
-
-
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-07 | Requirements: mission, environment, acceptable failure | write all three | a one-page requirement |
-| 2 | 2027-01-14 | Fail-operational versus fail-safe | choose per subsystem | a table |
-| 3 | 2027-01-21 | Latency budget, end to end | measure every hop | a budget in milliseconds |
-| 4 | 2027-01-28 | Fusion under degraded sensing | run with one modality dead | task still done |
-| 5 | 2027-02-04 | Comms link budget | compute range against data rate | a curve |
-| 6 | 2027-02-11 | Thermal design without active cooling | derate to ambient | a derating table |
-| 7 | 2027-02-18 | Energy per task, not battery capacity | compute it | joules per task |
-| 8 | 2027-02-25 | Duty cycle and MTBF under load | model, then run | predicted against actual |
-| 9 | 2027-03-04 | Runtime monitors for autonomy | one monitor, one violation caught | a caught violation |
-| 10 | 2027-03-11 | Rules of engagement, formalised | write them as invariants | an invariant list |
-| 11 | 2027-03-18 | Human-in-the-loop latency | how long until a human must act | seconds, measured |
-| 12 | 2027-03-25 | Geofence and kill switch | test both | both passed |
-| 13 | 2027-04-01 | Dust ingress: IP rating against reality | test the seal | a photographed result |
-| 14 | 2027-04-08 | Cold start at minus twenty | one task | task done, time logged |
-| 15 | 2027-04-15 | Heat soak in direct sun | one task | task done, no shutdown |
-| 16 | 2027-04-22 | Shock and vibration to a spec | drop and shake | the unit still works |
-| 17 | 2027-04-29 | Field repair with what is on the truck | break it, fix it | repair time, logged |
-| 18 | 2027-05-06 | The sensor that lies | detect and reject it | a rejected reading |
-| 19 | 2027-05-13 | Two units, one operator | run both at once | both tasks done |
-| 20 | 2027-05-20 | Second rotation: the mission nobody funds | define it and run it | a run log |
-| 21 | 2027-05-27 | Radiation tolerance on paper | TID and SEE budgets | a budget table |
-| 22 | 2027-06-03 | Vacuum: what breaks first | rank it | five items, ranked |
-| 23 | 2027-06-10 | Delta-v for a small payload | compute it | a number with units |
-| 24 | 2027-06-17 | Mass budget: every gram justified | a table | a table |
-| 25 | 2027-06-24 | Telemetry on one kilobit per second | run the task | task done |
-| 26 | 2027-07-01 | Navigation without GPS | dead reckoning plus landmarks | a completed traverse |
-| 27 | 2027-07-08 | What the machine may decide | a decision-rights table | a signed table |
-| 28 | 2027-07-15 | Adversarial safety review | three findings | three findings, fixed |
-| 29 | 2027-07-22 | The mission that failed, root-caused | one cause | a cause, dated |
-| 30 | 2027-07-29 | Throughput in the harsh | tasks per hour | a number |
-| 31 | 2027-08-05 | Cost per task, all in | one number | dollars per task |
-| 32 | 2027-08-12 | A week with no human touch | run seven days | seven logs |
-| 33 | 2027-08-19 | The seam to Tuesday | Tuesday's artifact carried by Thursday's rig | one demonstration |
-| 34 | 2027-08-26 | Integration: the mission end to end | no notes | mission done |
-| 35 | 2027-09-02 | Second unit, independently built | two units, one spec | both work |
-| 36 | 2027-09-09 | Field documentation | six steps to rebuild | six steps |
-| 37 | 2027-09-16 | The refusal: what I will not build | a list | a list |
-| 38 | 2027-09-23 | What a human should never be asked to do | three tasks | three refusals |
-| 39 | 2027-09-30 | The rig I would sell, priced | a price with a margin | a price |
-| 40 | 2027-10-07 | Teaching the operator | they run the mission | they did |
-| 41 | 2027-10-14 | The failure that was my fault | an entry in the ledger | a ledger entry |
-| 42 | 2027-10-21 | What the field taught that the lab could not | three findings | three findings |
-| 43 | 2027-10-28 | The 2028 mission, scoped | scope, cost, date | a scope |
-| 44 | 2027-11-04 | 2028 failure rate | forecast and seal | a sealed number |
-| 45 | 2027-11-11 | Forecast against actual | a table | a table |
-| 46 | 2027-11-18 | The Thursday lesson for 2028 | a page | a page, dated |
-| 47 | 2027-11-25 | Pre-commit the first 2028 trial | a date | a date |
-| 48 | 2027-12-02 | Publish the 2028 Thursday syllabus | publish | a live link |
-| 49 | 2027-12-09 | The capability I will not deploy | a refusal | a list |
-| 50 | 2027-12-16 | The rig as a moral argument | one paragraph | a paragraph |
-| 51 | 2027-12-23 | Hand the rig to another operator | they run it | they did |
-| 52 | 2027-12-30 | Close the year: one mission, one number | log it | a log line |
+| Day | The hymn to have ready | The verse it carries |
+|---|---|---|
+| Sun | *New Every Morning* | Lam 3:23 |
+| Mon | *He Directeth His Steps* | Prov 16:9 — *"A man's heart deviseth his way: but the LORD directeth his steps"* |
+| Tue | *He Teacheth My Hands To War* | Ps 144:1 |
+| Wed | *Fight For Your Brethren* | Neh 4:14 — *"fight for your brethren, your sons, and your daughters, your wives, and your houses"* |
+| Thu | *Counteth The Cost* | Luke 14:28 |
+| Fri | *Prepare Thy Work Without* | Prov 24:27 |
+| Sat | *Number Our Days* | Ps 90:12 |
 
 ---
 
-## Friday — ArtificialDad.net and DRAIN.tips
+## Sunday — rest, and one seed sentence
 
+**Sunday is kept, not scheduled.** No catch-up, no plan, no reading for the week. Rest is a command, and a seventh working day is how the first six become a lie.
 
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-08 | The house as a system: water, air, power, waste | draw all four | one diagram |
-| 2 | 2027-01-15 | Hydronic balancing | measure flow, correct the delta-T | a balanced loop |
-| 3 | 2027-01-22 | Combustion analysis on the furnace | CO, oxygen, draft | a printed analysis |
-| 4 | 2027-01-29 | Static pressure and duct sizing | measure, then correct | a before and after |
-| 5 | 2027-02-05 | Well pump curve against pressure tank | read both, set the cut-in | a setpoint, justified |
-| 6 | 2027-02-12 | Septic: drain-field condition without digging | diagnose it | a verdict, dated |
-| 7 | 2027-02-19 | Service panel load calculation | compute it per the code article | a calculation |
-| 8 | 2027-02-26 | Knob-and-tube: what is defensible | assess one circuit | a written assessment |
-| 9 | 2027-03-05 | Recirculating hot water: the real cost | gas to keep it hot for a week | a dollar figure |
-| 10 | 2027-03-12 | Ground fault and arc fault, placed correctly | audit the panel | a corrected panel |
-| 11 | 2027-03-19 | The tool I should have bought years ago | buy it, use it once | a price and a job |
-| 12 | 2027-03-26 | Solder against press fittings | cost per joint | a comparison |
-| 13 | 2027-04-02 | A PEX manifold, designed | a manifold and a map | an installed manifold |
-| 14 | 2027-04-09 | Water quality: what to test and what it costs | test it | a lab report |
-| 15 | 2027-04-16 | Retrofitted radiant floor: worth it? | cost per BTU | a break-even |
-| 16 | 2027-04-23 | Air sealing, measured with a blower door | before and after | a CFM50 delta |
-| 17 | 2027-04-30 | The second inch of insulation never pays | compute it | a curve |
-| 18 | 2027-05-07 | Windows: replace or restore | a lifecycle cost | a decision |
-| 19 | 2027-05-14 | Roof: repair or replace, with a date | a dated plan | a plan |
-| 20 | 2027-05-21 | Gutters, grading and the basement | trace the water path | a photographed fix |
-| 21 | 2027-05-28 | Mould: cause, not cleanup | find the moisture source | a cause and a fix |
-| 22 | 2027-06-04 | The old wiring I will not touch | write the boundary | a list |
-| 23 | 2027-06-11 | Gas: the rule that never bends | written and posted | a posted rule |
-| 24 | 2027-06-18 | Emergency shutoffs, labelled and tested | label every valve | a photographed label |
-| 25 | 2027-06-25 | Water damage in three minutes | a timed shutoff | a time |
-| 26 | 2027-07-02 | The appliance that dies: repair or replace | a lifecycle model | a decision |
-| 27 | 2027-07-09 | Tools as capital: inventory and value | an inventory | a valued list |
-| 28 | 2027-07-16 | The workshop, organised for work | shelving, light, power | a photograph |
-| 29 | 2027-07-23 | The job I paid for: what it taught | an after-action | a page |
-| 30 | 2027-07-30 | Second rotation: the worst thing in the house | fix it | fixed, dated |
-| 31 | 2027-08-06 | The neighbour's skill I can trade | one swap | a swap done |
-| 32 | 2027-08-13 | Documentation a stranger can use | the whole system | a binder, dated |
-| 33 | 2027-08-20 | What a licensed trade actually does | shadow one for a day | notes, dated |
-| 34 | 2027-08-27 | The money in doing it myself, honestly | hours at my rate against the quote | a number |
-| 35 | 2027-09-03 | The repair that failed | why it failed | a cause, dated |
-| 36 | 2027-09-10 | Maintenance as an annuity | price the annual spend | a number |
-| 37 | 2027-09-17 | The winter checklist that prevents the flood | written and run | a signed checklist |
-| 38 | 2027-09-24 | Summer cooling load, measured | one measurement | a number |
-| 39 | 2027-10-01 | The house's one number | cost per square foot per year | a number |
-| 40 | 2027-10-08 | Teaching one job to someone younger | teach, then watch | they did it |
-| 41 | 2027-10-15 | What I will not attempt | a list | a list |
-| 42 | 2027-10-22 | The fear inventory, priced | five fears, do the cheapest | one gone |
-| 43 | 2027-10-29 | The 2028 repair list, costed | dated and priced | a list |
-| 44 | 2027-11-05 | 2028 maintenance spend | forecast and seal | a sealed number |
-| 45 | 2027-11-12 | Forecast against actual | a table | a table |
-| 46 | 2027-11-19 | The Friday lesson for 2028 | a page | a page, dated |
-| 47 | 2027-11-26 | Pre-commit the first 2028 repair | a date | a date |
-| 48 | 2027-12-03 | Publish the 2028 Friday syllabus | publish | a live link |
-| 49 | 2027-12-10 | The system I refuse to install | a list | a list |
-| 50 | 2027-12-17 | The house that needs nothing | what is truly done | a page |
-| 51 | 2027-12-24 | Hand the tools to someone | they do the job | they did |
-| 52 | 2027-12-31 | Close the year: one repair, one number | log it | a log line |
+What Sunday *is* allowed to produce: **one sentence**, written at the close of the day, naming what the week is about — the highest-level thought you had while walking or praying. Not three, not a page, not a mind-map.
 
-## Saturday — the operating system, the interface, and how I touch compute
+> *"This week is about whether the soil measurement is real, or only looks real."*
 
-**One subject: the machine between me and the work.** Omarchy and Hyprland, `pi.dev` and `herdr`, OpenRouter and the
-subscriptions that compete with it, rented iron and the card in the case, the forges and the deploy targets, macOS
-and Win11 and WSL2 and Docker, `btop` and the keyboard under my hands. The artefact is not a tidier desktop; it is
-the same task in fewer steps and fewer dollars than last month. The body's audit does not vanish with the subject
-— it lives in the daily rule — and Saturday's job is the machine that stops those blocks from leaking.
+That sentence is the input to Monday's strategy hour. **Sunday's reflection is not wasted because it is not written down; it is wasted if it is written down as a plan** — a plan made at rest, without the bag's numbers, the week's calendar or the ministry's cost, is a plan for a man who does not exist.
 
-Week one's row is done before the year opens: the inventory is dated **2026-12-31**, not the Saturday. A machine I cannot describe in December is a machine that surprises me in January.
-
-| Week | Date | Topic | The drill | Done when |
-|---|---|---|---|---|
-| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page, dated **2026-12-31** |
-| 2 | 2027-01-16 | The keystrokes I actually press | record every binding used in one working day | twenty bindings, ranked by presses |
-| 3 | 2027-01-23 | Minutes by surface: shell, browser, agent, editor | instrument one day, to the minute | a table, minutes per surface |
-| 4 | 2027-01-30 | The screen that starts the day | design it, then run it for a week | a startup layout, named |
-| 5 | 2027-02-06 | Omarchy's own defaults against my edits | diff my config against /usr/share/omarchy | a diff with a reason per line |
-| 6 | 2027-02-13 | Theme, font, contrast at 04:30 | read the screen at the hour I work | three changes, kept or reverted |
-| 7 | 2027-02-20 | The update cycle: pacman, omarchy update, and what breaks | run it in the foreground, log the failures | a log, zero surprises |
-| 8 | 2027-02-27 | Dotfiles: one repo, or three copies | consolidate, then reinstall from it | a machine rebuilt from the repo |
-| 9 | 2027-03-06 | One workspace, nine tabs, counted from JSON | build it, count it | nine tabs, twenty-eight panes |
-| 10 | 2027-03-13 | The layout script: ids parsed, never predicted | script it, run it twice | the second run creates nothing |
-| 11 | 2027-03-20 | Layout before agents: a blocked tab in ten seconds | start two agents, make one block | found in ten seconds, timed |
-| 12 | 2027-03-27 | The pane count that survives a week of use | use it seven days without rebuilding | a count that did not grow |
-| 13 | 2027-04-03 | A skill per day, a prompt per day | write six of each | /mon through /sat all resolve |
-| 14 | 2027-04-10 | Sessions named by day and week | name them, resume after a restart | a resumed conversation |
-| 15 | 2027-04-17 | /fork and /tree: two attempts at one row | fork a drill, compare, keep one | one winner marked |
-| 16 | 2027-04-24 | The AGENTS.md that scopes one directory | write one, watch the behaviour change | a day that behaves differently |
-| 17 | 2027-05-01 | OpenRouter: what my key may call | read /models/user, price ten models | ten prices, one table |
-| 18 | 2027-05-08 | Cost per solved task, not per token | measure ten tasks end to end | dollars per task |
-| 19 | 2027-05-15 | One brief, three models | run the same brief three ways | three costs, one winner |
-| 20 | 2027-05-22 | The subscription audit: Gemini AI Ultra priced against the key | price both, per month | two numbers, one decision |
-| 21 | 2027-05-29 | Rentable iron: RunPod, ThunderCompute, VAST.AI | price one GPU-hour on each | three prices, one hour |
-| 22 | 2027-06-05 | One job, run on rented iron | run it end to end | a result, with the invoice |
-| 23 | 2027-06-12 | Spot against on-demand: what an interruption costs | take one interruption on purpose | minutes lost, in dollars |
-| 24 | 2027-06-19 | The local GPU against the rented one | the same job on the card I own | two costs, one job |
-| 25 | 2027-06-26 | git as the spine: a worktree per agent | one repo, three worktrees | no two agents in one checkout |
-| 26 | 2027-07-03 | GitHub and GitLab: a mirror, not a loyalty | mirror one repo | two remotes, one push |
-| 27 | 2027-07-10 | CI that fails on the gate, not on the vibe | one workflow that goes red on purpose | a red run I caused |
-| 28 | 2027-07-17 | Cloudflare against Vercel, priced | deploy this book to both | two URLs, two bills |
-| 29 | 2027-07-24 | macOS: the same drill on the other OS | run one Monday drill there | a diff of what broke |
-| 30 | 2027-07-31 | Win11 and WSL2: where the two disagree | find three disagreements | three, written down |
-| 31 | 2027-08-07 | Docker: the image that replaces a README | containerise one drill | a clean run on a stranger's machine |
-| 32 | 2027-08-14 | btop and htop: the machine's own telemetry | find the process that eats the hour | one PID, named |
-| 33 | 2027-08-21 | Input: keyboard, pointer, dictation, measured | three words-per-minute numbers | three numbers |
-| 34 | 2027-08-28 | The screen at the distance I actually sit | measure it, then change one thing | one number, one change |
-| 35 | 2027-09-04 | Local AI: what an upgrade would buy | price VRAM, tokens per second, the break-even | a break-even month |
-| 36 | 2027-09-11 | The tool I pay for and never open | cancel it, or use it once | a receipt, or a log line |
-| 37 | 2027-09-18 | The backup that restores, tested | restore one machine's files from it | a restore, timed |
-| 38 | 2027-09-25 | Keys and tokens: where they live, when they rotated | inventory them, rotate one | a rotated key, working |
-| 39 | 2027-10-02 | The whole system as one page | draw it for a stranger | a page they can read |
-| 40 | 2027-10-09 | The dependency I will not take | name it, write the refusal | a refusal, dated |
-| 41 | 2027-10-16 | The task a stranger repeats without me | hand it over, say nothing | they did it, unaided |
-| 42 | 2027-10-23 | The month's cost of running all of this | total every line | one number per month |
-| 43 | 2027-10-30 | Six 2028 licences, priced | price the year, not the month | a table, dated |
-| 44 | 2027-11-06 | The 2028 stack, sketched: six parts | sketch it | six lines |
-| 45 | 2027-11-13 | What I stop running in 2028 | list three, kill one now | one thing off the machine |
-| 46 | 2027-11-20 | The machine I would rebuild from scratch | spec it, price it | a list with prices |
-| 47 | 2027-11-27 | The year's one lesson about my own interface | one sentence | a sentence |
-| 48 | 2027-12-04 | The refusals I keep: no dashboard, no subscription, no vendor | write them | a list, dated |
-| 49 | 2027-12-11 | The Saturday lesson for 2028, one page | write it | a page, dated |
-| 50 | 2027-12-18 | Publish the 2028 Saturday syllabus | publish | a live link |
-| 51 | 2027-12-25 | Hand the system to one person for a week | they run it without me | they did |
-| 52 | 2028-01-01 | Close the year: the 2028 calendar, no review | 2028 written | 2028 written |
+**Done when:** one dated line in the journal.
 
 ---
 
+## Monday — the strategy hour, then the details
+
+**04:00 Holy Hour, with Monday's hymn. 05:00 the strategy hour. 06:00 the day turns into details.**
+
+### Exactly three BIG things
+
+Not five, not "themes", not ten objectives. Three is a working limit, not modesty: **a fourth big thing is a new loop**, and the rule of this system is that a new loop needs an old one closed or explicitly abandoned.
+
+### Every big thing gets a SMART objective
+
+| Letter | The question it forces | The failure if it is skipped |
+|---|---|---|
+| **S**pecific | What exactly is finished, and what is not in scope? | "work on the auction tool" — a mood with a diagram |
+| **M**easurable | What number, file, receipt or photograph proves it? | the week ends in an opinion |
+| **A**chievable | Can this be done in the blocks available to it, at my actual speed? | the plan is a wish with a calendar stapled to it |
+| **R**elevant | Which of the week's jobs does this serve — Monday's money, Tuesday's chain, the ground, the neighbour? | effort lands where nothing is measured |
+| **T**ime-bound | What date and hour does it die at? | it silently survives into February |
+
+**Three worked rows:**
+
+| BIG thing | SMART objective as written | Dies at |
+|---|---|---|
+| Auction price test | predict, then bid, on 3 real lots; publish predicted vs realised in one table | Thu 18:00 |
+| Soil assay | aggregate stability on 3 beds × 3 replicates, one protocol, results in `soils/2027-W02.md` | Sat 12:00 |
+| Harness | nine tabs reproduced from a script on a clean profile; the second run creates nothing | Fri 20:00 |
+
+### Then the bag
+
+**The heavy bag is not exercise; it is Monday's instrument for prioritising the other five days.** It produces numbers that nothing else in the week produces:
+
+| The bag gives | Which decides |
+|---|---|
+| rounds at pace before form collapses | how much of Thursday's rig work the body can carry |
+| power drop between round 1 and round 6 | whether the week is a two-hard-days week or a three |
+| recovery to baseline, in hours | whether Tuesday's weapons session is an hour or thirty minutes |
+| a niggle that hurts on the third round | what gets cut from the week before it cuts you |
+
+**No week is planned before the bag is hit.** The bag is the only honest measure of the vessel you are spending.
+
+### Monday is mostly chores
+
+Most of Monday is not the strategy session. It is details: housekeeping, the queue of small repairs, refactoring what broke over the weekend, ordinary work. **Every day is like this** — the three big things are the point of the week, not the whole of the day. Monday's chores are batched into blocks, never allowed to interrupt in ones and twos.
+
+**Done when:** three big things written, three SMART rows dated, bag numbers logged, chores batched into blocks on the calendar.
+
 ---
 
-## The scoreboard
+## Tuesday — the biggest thing, and the weapons
 
-A landing page that cannot be scored is a poster. Six numbers, in one file:
+**Holy Hour, then twenty minutes mapping how the BIGGEST thing actually gets knocked off.** Mapping means: the first physical action, the obstacle that will appear, and what will be true at 18:00 tonight.
+
+**The rule that keeps the week honest:** if the biggest thing is knocked off, Wednesday starts on the second. **If it is not, the big thing survives into Wednesday — it is not doubled, and it is not replaced by something easier.** A carried thing is carried openly, with a written reason: *"carried: the lots did not clear; the price test needs a second week."*
+
+**Tuesday is weapons day: guns, knives, hands — and training with the friends you would actually be defending.**
+
+| The reason | The text |
+|---|---|
+| Defence of the household is a duty, not a hobby | *"fight for your brethren, your sons, and your daughters, your wives, and your houses"* — Nehemiah 4:14 |
+| Capability is a commanded purchase, not a preference | *"he that hath no sword, let him sell his garment, and buy one"* — Luke 22:36 |
+| The skill is given, and then trained | *"Blessed be the LORD my strength, which teacheth my hands to war, and my fingers to fight"* — Psalm 144:1 |
+
+**Why with friends, and not alone:** a technique never applied against a resisting partner is a rumour. The training group is also the only realistic unit for defending anyone — you cannot be in two rooms. It is voluntary: no ranks, no fees, no master. What is drilled: draw and retention, contact distance, edged defence, restraint, and the decision to stop.
+
+**Done when:** the biggest thing is closed or explicitly carried, and the session ran with at least one partner and a written note on what failed.
+
+---
+
+## Wednesday to Saturday morning
+
+**Holy Hour, then pick up where Tuesday stopped.** Work the three, in order. **When the three are closed, the day turns to refactoring, simplifying, maintaining, cleaning, fixing** — the work that never appears on a plan and is the reason plans keep working. The pattern repeats through Thursday, Friday and Saturday morning without variation.
+
+| Day | The body of the day | The added duty |
+|---|---|---|
+| **Wed** | the three, then refactor and simplify | **jail ministry, fixed** — it pre-empts the afternoon, and it is not cancelled to protect a big thing |
+| **Thu** | the three, then the rig, tested where it will actually run | heat, dust, cold, dark, distance |
+| **Fri** | the three, then the sticky and unpleasant: drains, repairs, the thing avoided | one thing repaired by hand, photographed, priced |
+| **Sat morning** | the three, finished or honestly carried | the machines' own work: OS, interface, compute |
+
+**The ministry block is the one thing that outranks the big things**, because people show up expecting you and a big thing does not. Do not quietly drop it, and do not pretend the week's plan absorbed it.
+
+---
+
+## Saturday afternoon — the audit
+
+**13:00. Score the week against the SMART rows, not against memory.**
+
+| The audit question | The artefact it must produce |
+|---|---|
+| Did each of the three close? | three rows, each marked done / carried / killed |
+| What did the bag predict, and what happened? | Monday's numbers against the week's actual load |
+| Which sealed number can be opened? | a prediction resolved, marked |
+| What did the week actually cost? | one number, in dollars |
+| What is next week's first block? | a date and a time, written |
+
+**The six numbers that keep a landing page from being a poster:**
 
 | What | Frequency | The target shape |
 |---|---|---|
@@ -450,19 +206,157 @@ A landing page that cannot be scored is a poster. Six numbers, in one file:
 | **Life measured** | monthly | the same tests, taken the same way, compared |
 | **Cost per artifact** | monthly | dollars, not tokens — the number that decides what gets built next |
 
-**The one prohibition:** no week is scored from memory. No photograph, no log, no week.
+**The one prohibition:** *no week is scored from memory.* No photograph, no log, no week.
+
+**Then the machines get their hour.** Saturday is the operating system, the interface, and how you touch compute: Omarchy, herdr, pi, OpenRouter, the forges, the rented iron, the four machines on one page. **One change to the harness per Saturday, no more** — a skill, a prompt, a pane, a script, a keybinding. The harness improves because it is scheduled, not because it is interesting.
+
+**Done when:** `weeks/2027-Wnn.md` exists, six audit answers in it, next week's first block dated.
+
+---
+
+## The rhythms and tricks that make this survivable
+
+**These are not motivational. Each one exists because the week fails without it.**
+
+| The trick | What it prevents |
+|---|---|
+| **The 30-minute block: 25 focus + 4 drill + 1 reset** | the open-ended session that eats the morning |
+| **Three big things, WIP limit 3** | the fourth loop nobody closes |
+| **The carry rule: unfinished survives, never doubles** | the double-block fantasy that ends in a lost Saturday |
+| **Timebox with a visible clock, not a feeling** | the hour that was actually two |
+| **Eat the frog at 05:00, not at 10:00** | the biggest thing postponed until the day is already spent |
+| **Batch the chores Monday, in blocks** | the day shredded by eleven two-minute tasks |
+| **Parkinson's law as a tool: give the task a smaller box than it wants** | the task expanding to fill whatever it is given |
+| **Count the cost before starting** — Luke 14:28 | the half-built tower you cannot afford to finish |
+| **Plan the week, submit the plan** — Prov 16:9; James 4:13–15 | planning as if the week is yours to command |
+| **No decision at 04:30 that could have been made at 20:15** | the morning spent deciding instead of doing |
+| **Shutdown ritual: one line with a number, tomorrow's first block named** | the morning that starts by looking for the plan |
+| **Examen at the close: where did I see God, where did I fail, how will I improve** | a week that ends in a summary with no next action |
+| **Single-task communion: one thing, prayed over, before the next** | the day spent in eleven half-attentions |
+| **The phone out of the room, not muted** | the scroll winning by default |
+| **Quarterly, not weekly, for anything 13 weeks wide** | re-planning the year every seven days |
+
+---
+
+## The machine that holds the week
+
+**The schedule fails in the gaps, not in the intention.** The gaps are the moment between blocks, the carried big thing nobody re-reads, the Friday repair that quietly becomes a Tuesday. Agents are cheap; the reminder layer is the thing worth building.
+
+### The topology
+
+| Herdr object | What it holds | Why it needs to be there |
+|---|---|---|
+| one workspace per repo | `melon_cave` | the sidebar rolls agent state up, so a blocked decision is visible without hunting |
+| tab `main` | `week.md`, the ledger, the open gates, **the conductor** | where the week is decided and where a human sits |
+| tabs `mon` … `sat` | that day's row, its drill shell, its verifier | the day is one click, not a scroll |
+| tab `sat`, four ways | OS, interface, compute, log | Saturday's subject is the harness itself |
+| tab `inbox` | the hopper, captured junk | a home for the thought that must not interrupt a block |
+
+### `week.md` is the only source of the week
+
+```markdown
+| # | BIG thing | SMART objective | Dies at | State |
+|---|---|---|---|---|
+| 1 | Auction price test | predict then bid 3 lots; predicted vs realised table | Thu 18:00 | open |
+| 2 | Soil assay | 3 beds × 3 reps, one protocol, soils/2027-W02.md | Sat 12:00 | open |
+| 3 | Harness | nine tabs from script; second run creates nothing | Fri 20:00 | carried from W1 |
+```
+
+Every agent reads it; nothing else holds the week.
+
+### `/mon` … `/sat` are the day's opening ritual, not a chat
+
+Each prompt template does four things in order: loads the day's skill (the discipline, the verify command, the refusals), reads `week.md` and states the day's job in one line, names the day's hymn, and asks for the first block. **Typing `/tue` should be the fastest way to be told what Tuesday is for.**
+
+### The conductor nags, the day agents work
+
+```bash
+herdr agent prompt mon-desk "Holy Hour closed? State Monday's three big things from week.md, then the first block. Nothing else." --wait --timeout 900000
+herdr agent wait sat-desk --until blocked --timeout 3600000
+```
+
+`--wait` blocks until the agent settles. **`--until blocked` is the one that matters**, because a blocked agent is a decision waiting in the sidebar — and a decision in the sidebar is one you cannot scroll past.
+
+### A block clock you cannot ignore
+
+```bash
+while :; do printf '\n  %s  |  %s left  |  next: %s\n' \
+  "$(date +%H:%M)" "$(( 30 - $(date +%M) % 30 ))m" "$(sed -n 1p ~/week.md)"; sleep 30; done
+```
+
+Cheap, dumb and honest. A clock in a pane beats a notification you will dismiss.
+
+### Three timers for the three moments that decide the week
+
+| When | What fires |
+|---|---|
+| 03:55 daily | open the Holy Hour and the day's hymn; open nothing else |
+| 20:15 daily | the shutdown line: one number, tomorrow's first block, written |
+| Sat 13:00 | the audit prompt, and the SMART rows up for scoring |
+
+`omarchy reminder` handles soft toasts — minutes-based, dismissible. **Use timers for what must happen, toasts for what should.**
+
+### The rule that keeps the harness from becoming the hobby
+
+**Every automation must produce a file with a date on it, or it gets deleted.** A pane that reminds you and writes nothing is decoration. A skill that loads the day's discipline and writes the day's gate row is a tool.
+
+### BASB, so the notes push the agenda instead of absorbing it
+
+| PARA layer | What it holds | The rule |
+|---|---|---|
+| **Projects** | the three big things, and *only* those | a fourth project note is a new loop; it must displace one |
+| **Areas** | the six days, the ministry, the ground, the body | areas never have a "done"; they have a cadence |
+| **Resources** | Omarchy, herdr, pi, OpenRouter, the priced lessons | reference, not ambition |
+| **Archives** | closed big things, dated | nothing is deleted; everything leaves the desk |
+
+The daily journal entry carries the shutdown line; `weeks/2027-Wnn.md` carries the audit; the three project notes carry the SMART rows. **Nothing else gets a note with a deadline in it.** That is how a second brain stops being a diary and starts pushing an agenda — loving the Creator above all else, and discerning and obeying His will rather than your own comfort.
+
+---
+
+## What would make this fail
+
+| The failure | The symptom | The stop |
+|---|---|---|
+| **The three big things become a wish list** | five rows in `week.md` by Wednesday | score it failed; a fourth thing is a new loop |
+| **The carry becomes a graveyard** | the same big thing carried three weeks | kill it in writing, or cut the week's scope to it alone |
+| **Holy Hour moves to make room** | a block moved before 05:00 | nothing opens before it closes; the day is already lost |
+| **The bag is skipped when busy** | Monday's numbers missing | the week is planned blind; replan after the bag, not before |
+| **The ministry is quietly dropped** | a Wednesday afternoon with no session | people show up expecting you; the big thing waits |
+| **The audit becomes a diary** | Saturday with prose and no numbers | six answers, one file, dated |
+| **The harness eats the week** | two Saturdays of configuration, no sessions | one change per Saturday, and it must produce a dated file |
+| **The hymns become decoration** | a hymn with no day-theme in it | write the theme first, then the song |
+
+---
+
+## The six 52-week schedules
+
+The week above is the chassis. The year is in the book: six areas, one per weekday, one topic per week, fifty-two dated sessions each, in thirteen four-week blocks — teach, repeat, capacity, flow, then integration, then the forward block that writes 2028.
+
+| Day | The area | Where it is written |
+|---|---|---|
+| Mon | economics, auctions, markets, information flow | [src/Manifesto.md](src/Manifesto.md) |
+| Tue | engineering toolchains, computational materials, nanotoolworks | [src/Manifesto.md](src/Manifesto.md) |
+| Wed | sequestering carbon as **LIFE** | [src/Manifesto.md](src/Manifesto.md) |
+| Thu | harsh robotics, warfighting, work humans should not do | [src/Manifesto.md](src/Manifesto.md) |
+| Fri | ArtificialDad.net, DRAIN.tips, the sticky and unpleasant | [src/Manifesto.md](src/Manifesto.md) |
+| Sat | the operating system, the interface, and how I touch compute | [src/Manifesto.md](src/Manifesto.md) |
+
+Week 1 begins **Monday 2027-01-04**. Each table carries that weekday's date for all fifty-two weeks. **A missed week is missed, not made up in a double block** — the calendar moves forward and the record says so.
+
+---
 
 ## Repository layout
 
 ```
 .
-├── README.md                  this file, and the schedules
+├── README.md                  this file: the week's operating manual
 ├── book.toml                  mdBook configuration
 ├── src/
 │   ├── SUMMARY.md             the book's table of contents
-│   └── Manifesto.md           the long form: objective, method, schedules
+│   └── Manifesto.md           the long form: objective, six areas, 312 dated sessions
+├── docs/                      planning notes and the agentic development plan
 ├── lyrics/                    the dub-poetry corpus and the Suno prompts
-├── book/                      built site, generated — do not edit
+├── book/                      built site, generated in CI — not committed
 └── .github/workflows/         build and deploy to Pages
 ```
 
@@ -473,12 +367,14 @@ mdbook build      # writes ./book
 mdbook serve      # preview at http://localhost:3000
 ```
 
-`src/` is the book's source directory. `book/` is generated output, rebuilt on every push to `main` by the deploy workflow.
+`src/` is the book's source directory. `book/` is generated output, rebuilt on every push to `main` by the deploy workflow; mdBook is pinned to the same version Omarchy packages locally.
 
 ## Licence
 
 Apache-2.0 — see [LICENSE](LICENSE).
 
 Mark Bruns · [markbruns.github.io](https://markbruns.github.io) · [github.com/MarkBruns](https://github.com/MarkBruns) · [x.com/MarkBruns](https://x.com/MarkBruns)
+
+*"A man's heart deviseth his way: but the LORD directeth his steps."* — Proverbs 16:9
 
 *To God be the glory.*

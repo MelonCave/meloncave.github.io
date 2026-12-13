@@ -116,18 +116,9 @@ capacity, flow.
 
 **All six areas are one subject: how I think, how my multi-plexed agents think, and how the two together reprogram an intention.** The agents are cheap and getting cheaper — equals working for pennies of tokenspend, thrown at every part of a life that leaks. That is the only reason one man with 45 focused hours can run six disciplines at once. **They do not replace the practice; they make it affordable.** **And I am grateful for the crybabies who insist that AI must be controlled** — cartoons of idiocy, funnier every quarter as they are proven wronger, paid for by the centralizers who would rather rent me a model than let me hold one. What the agents cannot do is decide what the week is for, and that decision, made every Saturday, is the whole method.
 
-## How a day runs
+## How the week runs
 
-**Holy Hour first, seven days, before any instrument is picked up** — Scripture, prayer, examen, silence. Then 25 focused minutes, 4 of martial or breath drill, 1 to reset, repeated. **The body sets the pace, the Spirit sets the order.** Bed by 20:30: tomorrow's first block is paid for tonight.
-
-| The block | Minutes | What happens | The rule |
-|---|---|---|---|
-| **Holy Hour** | 60 | Scripture, prayer, examen, silence | nothing opens before it closes |
-| **Three deep blocks** | 3 × 30 | the topic, hardest first; the drill; the test | one topic per day, never two |
-| **Agent block** | 30 | research, draft, check | they cost pennies; make them earn them |
-| **Body, log, shutdown** | 45 | bag or walk; one line with a number; tomorrow's first block named | no decision at 04:30 that could be made at 20:15 |
-
-**Sunday is the Sabbath and has no agenda: it is kept, not scheduled.** No catch-up, no plan, no reading for the week. **A seventh working day is how the first six become a lie.**
+**It is written once, in the repository's [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md), and not repeated here** — the day's shape, the three big things, the SMART rows, the bag, the weapons, the ministry block, the Saturday audit and the machines' hour. **A rule kept in two places is a rule that will eventually be kept badly.** This book carries the year: six areas, fifty-two sessions each, dated.
 
 ## The rules that do not change
 
@@ -514,21 +505,6 @@ and Saturday's job is the machine that stops those blocks from leaking.
 
 ---
 
-## The scoreboard
-
-**A landing page that cannot be scored is a poster.** Six numbers, in one file:
-
-| What | Frequency | The target shape |
-|---|---|---|
-| **Artifacts finished** | weekly | one per weekday, photographed and dated |
-| **Gates passed** | weekly | the "done when" happened, or the week is written down as failed |
-| **Predictions resolved** | weekly | every sealed number opened and marked |
-| **Money moved** | monthly | trading profit, repair saved, subscription retired |
-| **Life measured** | monthly | the same tests, taken the same way, compared |
-| **Cost per artifact** | monthly | dollars, not tokens — the number that decides what gets built next |
-
-**The one prohibition:** *no week is scored from memory.* No photograph, no log, no week — and saying otherwise is the habit this repository exists to cave in.
-
 ## The forward test
 
 **By 31 December 2027 the January 2028 calendar is written** — six syllabi, the money committed, the dates booked, the person I will teach named. **No year-in-review, no taper week, no retrospective:** a year that ends looking back ends in an argument with myself. **If the year went badly, the calendar still gets written** — gratitude is not the belief that the year went well, it is the refusal to spend the next one mourning it.
@@ -538,7 +514,7 @@ and Saturday's job is the machine that stops those blocks from leaking.
 - **The tables become the year.** Fifty-two rows of good intentions and no artifacts is a curriculum, and this is not a curriculum.
 - **Saturday becomes a catch-up day**; then Sunday becomes work, the seventh day is gone, and the structure follows it down.
 - **The demons get renamed instead of fought** — the scroll becomes "research", waiting becomes "prudence", helplessness becomes "hiring a professional".
-- **The scoreboard is skipped in the good weeks**, which are the only weeks that teach anything.
+- **The Saturday audit is skipped in the good weeks**, which are the only weeks that teach anything — and the audit is written in the [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md), not here.
 
 ## Start here, tonight
 
