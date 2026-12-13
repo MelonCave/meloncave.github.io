@@ -455,9 +455,11 @@ desktop — it is the same task in fewer steps and fewer dollars than it was las
 vanish with the subject: it lives in the daily rule — Holy Hour, the four minutes between blocks, bed by 20:30 —
 and Saturday's job is the machine that stops those blocks from leaking.
 
+**Week one's row is done before the year opens.** The inventory is dated **2026-12-31**, not the Saturday: a machine I cannot describe in December is a machine that surprises me in January.
+
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page |
+| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page, dated **2026-12-31** |
 | 2 | 2027-01-16 | The keystrokes I actually press | record every binding used in one working day | twenty bindings, ranked by presses |
 | 3 | 2027-01-23 | Minutes by surface: shell, browser, agent, editor | instrument one day, to the minute | a table, minutes per surface |
 | 4 | 2027-01-30 | The screen that starts the day | design it, then run it for a week | a startup layout, named |
@@ -541,6 +543,8 @@ and Saturday's job is the machine that stops those blocks from leaking.
 ## Start here, tonight
 
 **Pick the weekday that makes me most uncomfortable** — that one is behind, and it is where week one starts. **Write week one's row** (topic, drill, "done when", date) in the calendar, not in a document. **Run one session before buying anything:** the first gate is that a session happened.
+
+**The machine inventory is due 2026-12-31 — before the year opens.** Every machine, every OS, and one line saying what each one is for. Four lines, one page, dated. A machine whose purpose I cannot state in December becomes a decision I make badly in January.
 
 **Free. Self-led. No tool required. To God be the glory.**
 

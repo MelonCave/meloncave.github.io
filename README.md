@@ -376,9 +376,11 @@ and Win11 and WSL2 and Docker, `btop` and the keyboard under my hands. The artef
 the same task in fewer steps and fewer dollars than last month. The body's audit does not vanish with the subject
 — it lives in the daily rule — and Saturday's job is the machine that stops those blocks from leaking.
 
+Week one's row is done before the year opens: the inventory is dated **2026-12-31**, not the Saturday. A machine I cannot describe in December is a machine that surprises me in January.
+
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page |
+| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page, dated **2026-12-31** |
 | 2 | 2027-01-16 | The keystrokes I actually press | record every binding used in one working day | twenty bindings, ranked by presses |
 | 3 | 2027-01-23 | Minutes by surface: shell, browser, agent, editor | instrument one day, to the minute | a table, minutes per surface |
 | 4 | 2027-01-30 | The screen that starts the day | design it, then run it for a week | a startup layout, named |
