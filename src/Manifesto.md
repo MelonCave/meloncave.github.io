@@ -31,7 +31,7 @@ It's all about how we think ... how our multi-plexed agents think ... how we cha
 - **Wednesday's agenda** ... sequestering carbon as LIFE. How do we maximize life rather than worry about carbon — and then how do we maximize the productive, useful life that humans can actually enjoy and appreciate? How do we make our world into a garden of Eden? How do we see the world as a LOVING, LIVING, EVOLVING world rather than a world of DEAD or MECHANICAL shit that humans pretend to understand? This gets into things like biological warfare, but the point is LOVE and defending LIFE, not killing shit.
 - **Thursday's agenda** ... harsh robotic systems development, warfighting, and doing the jobs that humans really cannot do or should not be doing. This is not about nice, well-behaved industrial or home robotics — it is the realm of HARSH environments, probably outer space. It forces us to THINK about what humans do, and why human-scale thinking has to be transcended.
 - **Friday's agenda** ... the artificialdad.net or DRAIN.tips day, in which we learn all the lessons our dads taught us about plumbing, HVAC, and being an electrician: **unclogging** drains and dealing with a variety of sticky, unpleasant situations, so that those things are not allowed to make us afraid.
-- **Saturday is not a rest from the week; it is the week's focus on recovery and repair.** Saturday is, like SLEEP, a day to reflect upon all of the previous five days and to see parallels, connections, and contradictions ... Saturday is mainly about REFACTORING, simplifying, and compactification — it is about REST.
+- **Saturday's agenda** ... the operating system, the user interface, and how I touch compute: Omarchy and Hyprland, `pi.dev` and `herdr`, OpenRouter and the subscriptions that compete with it, RunPod and ThunderCompute and VAST.AI and the card in the case, GitHub and GitLab and git, Cloudflare and Vercel, macOS and Win11 and WSL2 and Docker, `btop` and `htop`, and the keyboard under my hands. **Every sixth day belongs to the machine.** An interface that costs me ten steps a day costs me the year, and the other five days only run as well as the thing they run on.
 
 ## What this is not
 
@@ -70,8 +70,8 @@ capacity, flow.
 - **One topic per week.** Adding a second topic is how the year becomes a set of introductions.
 - **The body sets the pace, the spirit sets the order.** Holy Hour first, seven days; the four minutes between
   focus blocks; bed by 20:30.
-- **Every Saturday is a recovery day by design.** If the week failed, Saturday is where you find out, not where
-  you catch up.
+- **Every Saturday belongs to the machine, not to the week's catch-up.** If the week failed, Saturday is where
+  you find out — and where the interface that let it fail gets rebuilt.
 - **Film one session a month.** A camera is the only coach you can afford weekly.
 - **Cross-training is not optional.** The bag pays for the mat, the mat pays for the bag, and the breath pays
   for both.
@@ -106,9 +106,9 @@ capacity, flow.
 | **Wed** | sequestering carbon as **LIFE** | **abstraction** — caring about a number, killing what should be defended | a dated measurement of life on my own ground | the same measurement twice, compared |
 | **Thu** | harsh robotics, warfighting, work humans should not do | **comfort** — designing for a lab and calling it engineering | a rig that worked in heat, dust, cold, distance or dark | nobody came to help, and it worked |
 | **Fri** | ArtificialDad.net, DRAIN.tips, the sticky and unpleasant | **helplessness** — a paid stranger must touch everything | a thing repaired, photographed, priced | it held, and I know what it would have cost |
-| **Sat** | recovery, repair, refactor, compactification | **accumulation** — keeping everything, compacting nothing | a week made reusable | the week is smaller at the end, and next week is dated |
+| **Sat** | the operating system, the interface, and how I touch compute | **tinkering** — a prettier machine and nothing finished | a measured interface: keys, scripts, prices | the same task again, cheaper, and by a script |
 
-**They feed each other:** Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday makes the week reusable. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five.**
+**They feed each other:** Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday rebuilds the machine all five run on. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five; skip Saturday and I keep renting an interface I never measured.**
 
 **Every demon gets a name, a situation and a date** — *the scroll*, *the second idea before the first is finished*, *waiting to feel ready* — because a habit is not broken by understanding it. It is broken by rehearsing something incompatible in the same situation, on a date, until the incompatible thing becomes the reflex.
 
@@ -446,63 +446,69 @@ capacity, flow.
 | 51 | 2027-12-24 | Hand the tools to someone | they do the job | they did |
 | 52 | 2027-12-31 | Close the year: one repair, one number | log it | a log line |
 
-## Saturday — recovery, repair, refactor, and the week's own work on itself
+## Saturday — the operating system, the interface, and how I touch compute
 
+**One subject: the machine between me and the work.** Omarchy and Hyprland, `pi.dev` and `herdr`, OpenRouter's
+catalogue and its prices, the rented GPU and the one in the case, the forges, the deploy targets, macOS and Win11
+and WSL2 and Docker, `btop` and `htop`, the keyboard, the screen, the microphone. **The artefact is not a tidier
+desktop — it is the same task in fewer steps and fewer dollars than it was last month.** The body's audit does not
+vanish with the subject: it lives in the daily rule — Holy Hour, the four minutes between blocks, bed by 20:30 —
+and Saturday's job is the machine that stops those blocks from leaking.
 
 | Week | Date | Topic | The drill | Done when |
 |---|---|---|---|---|
-| 1 | 2027-01-09 | Sleep architecture, from the data | thirty nights, plotted | a trend |
-| 2 | 2027-01-16 | The week's throughput in artifacts | count them | a number |
-| 3 | 2027-01-23 | Refactor the notes: merge, cut, rename | one pass | before and after counts |
-| 4 | 2027-01-30 | Prune the corpus | what no longer earns its place | a deletion list |
-| 5 | 2027-02-06 | Compact the knowledge base | one page per project, maximum | a page count |
-| 6 | 2027-02-13 | Conditioning: what the numbers say | resting rate, HRV, load | a trend |
-| 7 | 2027-02-20 | Strength: the load-velocity relationship | one lift, three loads | a curve |
-| 8 | 2027-02-27 | Breath: CO2 tolerance as the metric | one protocol, one measure | a number |
-| 9 | 2027-03-06 | Mobility: the joint limiting the lift | find it, fix it | a range gain |
-| 10 | 2027-03-13 | Predictions resolved | open every sealed number | a marked list |
-| 11 | 2027-03-20 | Contradictions in my own week | three, named | three, written |
-| 12 | 2027-03-27 | The measurement I dodged | take it | a number |
-| 13 | 2027-04-03 | Next week's calendar, dated | every block named | a calendar |
-| 14 | 2027-04-10 | Money: the week's actual spend | one number | the ledger |
-| 15 | 2027-04-17 | The project that stalled: why | one cause | a cause, dated |
-| 16 | 2027-04-24 | Recovery debt: sleep and load, computed | both | a number |
-| 17 | 2027-05-01 | One home per item | audit ten items | ten resolved |
-| 18 | 2027-05-08 | Read one thing that contradicts me | notes | a page |
-| 19 | 2027-05-15 | Sabbath eve: nothing prepared | kept | an evening |
-| 20 | 2027-05-22 | Habit audit: the month's demon | named | a name |
-| 21 | 2027-05-29 | The habit that won | kept | a line |
-| 22 | 2027-06-05 | The habit that won me | a drill to cave it in | a drill, dated |
-| 23 | 2027-06-12 | Fasting, one day, with a measurement | water only | a logged day |
-| 24 | 2027-06-19 | The gratitude ledger: ten specific things | dated | ten lines |
-| 25 | 2027-06-26 | Regret, costed | a number | an entry in the ledger |
-| 26 | 2027-07-03 | The hopper: five projects for the future | named, with dates | five rows |
-| 27 | 2027-07-10 | Prune the hopper | kill two | two crossed out |
-| 28 | 2027-07-17 | The stronghold: what still stands in the way | one page | a page |
-| 29 | 2027-07-24 | Teach-back, unaided | teach one thing | they did it |
-| 30 | 2027-07-31 | The quarter as a table | thirteen weeks | a table |
-| 31 | 2027-08-07 | The system too complicated: delete a part | fewer parts | a part deleted |
-| 32 | 2027-08-14 | The tool I bought and did not use | sell it or use it | a decision |
-| 33 | 2027-08-21 | Deep rest, two hours, no input | logged | two hours |
-| 34 | 2027-08-28 | The workspace, reset | one room | a photograph |
-| 35 | 2027-09-04 | The body, measured again | the same tests as week sixteen | a delta |
-| 36 | 2027-09-11 | One rep at a personal record pace | attempted | a number |
-| 37 | 2027-09-18 | The deliberately easy week | logged | a week |
-| 38 | 2027-09-25 | The long walk | two hours | distance |
-| 39 | 2027-10-02 | The journal, compacted: a month per page | one page | a page, dated |
-| 40 | 2027-10-09 | The year's artifacts, listed | all of them | a list |
-| 41 | 2027-10-16 | The artifact count, honest | a number | a number |
-| 42 | 2027-10-23 | The forward test begun | the 2028 calendar opened | dates written |
-| 43 | 2027-10-30 | Six 2028 syllabi drafted | one line each | six lines |
-| 44 | 2027-11-06 | 2028 money committed | one number | a figure |
-| 45 | 2027-11-13 | The first 2028 week scheduled | every block | a calendar |
-| 46 | 2027-11-20 | The person I will teach in 2028 | named | a name |
-| 47 | 2027-11-27 | The year's one lesson | one sentence | a sentence |
-| 48 | 2027-12-04 | The refusal I keep | written | a line |
-| 49 | 2027-12-11 | Rest, properly | nothing, on purpose | a day |
-| 50 | 2027-12-18 | The next year, opened | a file created | a file |
-| 51 | 2027-12-25 | Publish the 2028 Saturday syllabus | publish | a live link |
-| 52 | 2028-01-01 | Close the year: calendar only, no review | 2028 written | 2028 written |
+| 1 | 2027-01-09 | The inventory: every machine, every OS, what each is for | list them, one line each | four machines on one page |
+| 2 | 2027-01-16 | The keystrokes I actually press | record every binding used in one working day | twenty bindings, ranked by presses |
+| 3 | 2027-01-23 | Minutes by surface: shell, browser, agent, editor | instrument one day, to the minute | a table, minutes per surface |
+| 4 | 2027-01-30 | The screen that starts the day | design it, then run it for a week | a startup layout, named |
+| 5 | 2027-02-06 | Omarchy's own defaults against my edits | diff my config against /usr/share/omarchy | a diff with a reason per line |
+| 6 | 2027-02-13 | Theme, font, contrast at 04:30 | read the screen at the hour I work | three changes, kept or reverted |
+| 7 | 2027-02-20 | The update cycle: pacman, omarchy update, and what breaks | run it in the foreground, log the failures | a log, zero surprises |
+| 8 | 2027-02-27 | Dotfiles: one repo, or three copies | consolidate, then reinstall from it | a machine rebuilt from the repo |
+| 9 | 2027-03-06 | One workspace, nine tabs, counted from JSON | build it, count it | nine tabs, twenty-eight panes |
+| 10 | 2027-03-13 | The layout script: ids parsed, never predicted | script it, run it twice | the second run creates nothing |
+| 11 | 2027-03-20 | Layout before agents: a blocked tab in ten seconds | start two agents, make one block | found in ten seconds, timed |
+| 12 | 2027-03-27 | The pane count that survives a week of use | use it seven days without rebuilding | a count that did not grow |
+| 13 | 2027-04-03 | A skill per day, a prompt per day | write six of each | /mon through /sat all resolve |
+| 14 | 2027-04-10 | Sessions named by day and week | name them, resume after a restart | a resumed conversation |
+| 15 | 2027-04-17 | /fork and /tree: two attempts at one row | fork a drill, compare, keep one | one winner marked |
+| 16 | 2027-04-24 | The AGENTS.md that scopes one directory | write one, watch the behaviour change | a day that behaves differently |
+| 17 | 2027-05-01 | OpenRouter: what my key may call | read /models/user, price ten models | ten prices, one table |
+| 18 | 2027-05-08 | Cost per solved task, not per token | measure ten tasks end to end | dollars per task |
+| 19 | 2027-05-15 | One brief, three models | run the same brief three ways | three costs, one winner |
+| 20 | 2027-05-22 | The subscription audit: Gemini AI Ultra priced against the key | price both, per month | two numbers, one decision |
+| 21 | 2027-05-29 | Rentable iron: RunPod, ThunderCompute, VAST.AI | price one GPU-hour on each | three prices, one hour |
+| 22 | 2027-06-05 | One job, run on rented iron | run it end to end | a result, with the invoice |
+| 23 | 2027-06-12 | Spot against on-demand: what an interruption costs | take one interruption on purpose | minutes lost, in dollars |
+| 24 | 2027-06-19 | The local GPU against the rented one | the same job on the card I own | two costs, one job |
+| 25 | 2027-06-26 | git as the spine: a worktree per agent | one repo, three worktrees | no two agents in one checkout |
+| 26 | 2027-07-03 | GitHub and GitLab: a mirror, not a loyalty | mirror one repo | two remotes, one push |
+| 27 | 2027-07-10 | CI that fails on the gate, not on the vibe | one workflow that goes red on purpose | a red run I caused |
+| 28 | 2027-07-17 | Cloudflare against Vercel, priced | deploy this book to both | two URLs, two bills |
+| 29 | 2027-07-24 | macOS: the same drill on the other OS | run one Monday drill there | a diff of what broke |
+| 30 | 2027-07-31 | Win11 and WSL2: where the two disagree | find three disagreements | three, written down |
+| 31 | 2027-08-07 | Docker: the image that replaces a README | containerise one drill | a clean run on a stranger's machine |
+| 32 | 2027-08-14 | btop and htop: the machine's own telemetry | find the process that eats the hour | one PID, named |
+| 33 | 2027-08-21 | Input: keyboard, pointer, dictation, measured | three words-per-minute numbers | three numbers |
+| 34 | 2027-08-28 | The screen at the distance I actually sit | measure it, then change one thing | one number, one change |
+| 35 | 2027-09-04 | Local AI: what an upgrade would buy | price VRAM, tokens per second, the break-even | a break-even month |
+| 36 | 2027-09-11 | The tool I pay for and never open | cancel it, or use it once | a receipt, or a log line |
+| 37 | 2027-09-18 | The backup that restores, tested | restore one machine's files from it | a restore, timed |
+| 38 | 2027-09-25 | Keys and tokens: where they live, when they rotated | inventory them, rotate one | a rotated key, working |
+| 39 | 2027-10-02 | The whole system as one page | draw it for a stranger | a page they can read |
+| 40 | 2027-10-09 | The dependency I will not take | name it, write the refusal | a refusal, dated |
+| 41 | 2027-10-16 | The task a stranger repeats without me | hand it over, say nothing | they did it, unaided |
+| 42 | 2027-10-23 | The month's cost of running all of this | total every line | one number per month |
+| 43 | 2027-10-30 | Six 2028 licences, priced | price the year, not the month | a table, dated |
+| 44 | 2027-11-06 | The 2028 stack, sketched: six parts | sketch it | six lines |
+| 45 | 2027-11-13 | What I stop running in 2028 | list three, kill one now | one thing off the machine |
+| 46 | 2027-11-20 | The machine I would rebuild from scratch | spec it, price it | a list with prices |
+| 47 | 2027-11-27 | The year's one lesson about my own interface | one sentence | a sentence |
+| 48 | 2027-12-04 | The refusals I keep: no dashboard, no subscription, no vendor | write them | a list, dated |
+| 49 | 2027-12-11 | The Saturday lesson for 2028, one page | write it | a page, dated |
+| 50 | 2027-12-18 | Publish the 2028 Saturday syllabus | publish | a live link |
+| 51 | 2027-12-25 | Hand the system to one person for a week | they run it without me | they did |
+| 52 | 2028-01-01 | Close the year: the 2028 calendar, no review | 2028 written | 2028 written |
 
 ---
 
