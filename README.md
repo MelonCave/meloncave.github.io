@@ -16,8 +16,10 @@ The six areas and their fifty-two dated sessions for each weekday live in the bo
 - [Sunday — rest, and one seed sentence](#sunday--rest-and-one-seed-sentence)
 - [Monday — the strategy hour, then the details](#monday--the-strategy-hour-then-the-details)
 - [Tuesday — the biggest thing, and the weapons](#tuesday--the-biggest-thing-and-the-weapons)
-- [Wednesday to Saturday morning](#wednesday-to-saturday-morning)
-- [Saturday afternoon — the audit](#saturday-afternoon--the-audit)
+- [Wednesday — close the three, then refactor](#wednesday--close-the-three-then-refactor)
+- [Thursday — refinement and subtraction, the day that decides the week](#thursday--refinement-and-subtraction-the-day-that-decides-the-week)
+- [Friday — the sticky, the unpleasant, and one fewer thing](#friday--the-sticky-the-unpleasant-and-one-fewer-thing)
+- [Saturday — the audit, and the machines](#saturday--the-audit-and-the-machines)
 - [The rhythms and tricks that make this survivable](#the-rhythms-and-tricks-that-make-this-survivable)
 - [The machine that holds the week](#the-machine-that-holds-the-week)
 - [What would make this fail](#what-would-make-this-fail)
@@ -35,12 +37,14 @@ The six areas and their fifty-two dated sessions for each weekday live in the bo
 | **Sun** | rest | reflect on the Lord and the life; very high-level thought about priorities, goals, schedules | walk, mat, sleep | a *seed sentence* for Monday, and nothing else written |
 | **Mon** | Holy Hour → **strategy** | three BIG things for the week, each with a SMART objective | **heavy bag**, measured | 3 big things written, 3 SMART rows, bag numbers logged |
 | **Tue** | Holy Hour → map the biggest | knock off the BIGGEST thing, or it survives to Wednesday | **weapons with friends** | biggest thing: done, or carried with a written reason |
-| **Wed** | Holy Hour → continue | finish the three; if finished, refactor, simplify, maintain, clean | ministry day: jail | which of the three closed, and the ministry was kept |
-| **Thu** | Holy Hour → continue | same pattern; the rig gets tested where it will actually run | mat or bag | the same ledger, advanced |
-| **Fri** | Holy Hour → continue | the sticky and unpleasant: repairs, drains, the thing avoided | repair by hand | a thing fixed, photographed, priced |
-| **Sat** | Holy Hour → **assessment** | morning: finish the three. Afternoon: score the SMART rows, open the sealed numbers | long walk | the week written, next week dated |
+| **Wed** | Holy Hour → close | close the three; whatever is left becomes Thursday's material | ministry day: jail | which of the three closed, and the ministry was kept |
+| **Thu** | Holy Hour → **refine** | REFACTOR: fewer steps, same result; the rig tested where it will actually run | mat or bag | before/after counts, and a part deleted |
+| **Fri** | Holy Hour → **subtract** | SIMPLIFY: the sticky, the unpleasant, one fewer thing, one fewer decision | repair by hand | a thing fixed and priced, and one thing deleted |
+| **Sat** | Holy Hour → **assess** | morning: polish what Thursday and Friday left; afternoon: score the SMART rows, open the sealed numbers | long walk | the week written, next week dated |
 
-**Sunday produces one sentence. Monday produces a plan. Tuesday spends it. Wednesday through Saturday morning pays for it. Saturday afternoon audits it.** Nothing else gets to be the week.
+**Sunday produces one sentence. Monday produces a plan. Tuesday spends it. Wednesday closes it. Thursday refines it. Friday subtracts from it. Saturday audits it.** Nothing else gets to be the week.
+
+**The first three days choose and spend; the last four make the result worth keeping** — and Thursday and Friday most of all, because they are the days almost nobody does.
 
 ---
 
@@ -168,24 +172,68 @@ Most of Monday is not the strategy session. It is details: housekeeping, the que
 
 ---
 
-## Wednesday to Saturday morning
+## Wednesday — close the three, then refactor
 
-**Holy Hour, then pick up where Tuesday stopped.** Work the three, in order. **When the three are closed, the day turns to refactoring, simplifying, maintaining, cleaning, fixing** — the work that never appears on a plan and is the reason plans keep working. The pattern repeats through Thursday, Friday and Saturday morning without variation.
+**Holy Hour, then pick up exactly where Tuesday stopped.** Work the three in order, and do not re-prioritise midweek: an order that changes daily is a week with no order.
 
-| Day | The body of the day | The added duty |
-|---|---|---|
-| **Wed** | the three, then refactor and simplify | **jail ministry, fixed** — it pre-empts the afternoon, and it is not cancelled to protect a big thing |
-| **Thu** | the three, then the rig, tested where it will actually run | heat, dust, cold, dark, distance |
-| **Fri** | the three, then the sticky and unpleasant: drains, repairs, the thing avoided | one thing repaired by hand, photographed, priced |
-| **Sat morning** | the three, finished or honestly carried | the machines' own work: OS, interface, compute |
+**When the three are closed, Wednesday turns to refactoring, simplifying, maintaining, cleaning, fixing** — the work that never appears on a plan and is the reason plans keep working.
 
-**The ministry block is the one thing that outranks the big things**, because people show up expecting you and a big thing does not. Do not quietly drop it, and do not pretend the week's plan absorbed it.
+**Wednesday afternoon is the ministry, and it is fixed.** It pre-empts the big things, because people show up expecting you and a big thing does not. Do not quietly drop it, and do not pretend the week's plan absorbed it.
+
+**Done when:** the ledger says which of the three closed, the ministry was kept, and one refactor has started.
 
 ---
 
-## Saturday afternoon — the audit
+## Thursday — refinement and subtraction, the day that decides the week
 
-**13:00. Score the week against the SMART rows, not against memory.**
+**Anyone can pick one big thing and knock it off. That is a morning's work and it looks like progress.**
+
+The week is not decided there. It is decided by what happens after the thing is knocked off, which is this, repeated until it hurts: **polish, polish, refactor, SUBTRACT, simplify, polish, focus, focus, focus more.** It is tedious in a way that picking the big thing never is. It is also the only work that makes the other five days cheaper, and the only work that a week of good intentions cannot fake.
+
+**Thursday and Friday may be the most important days of the week.** Thursday refines; Friday subtracts. Everything before them is choosing and spending; everything after them is scoring.
+
+**Thursday's rule: the afternoon belongs to what already exists.** No new big thing after 12:00, no new tool, no new branch — the afternoon is spent making yesterday's result smaller, clearer and faster.
+
+| What refinement means, concretely | The gate that proves it |
+|---|---|
+| delete a step from a chain | fewer steps, same result |
+| merge two notes into one home | one fewer file to remember |
+| rename a thing so a stranger can follow it | a stranger follows it |
+| shrink an interface to one field | one field, not five |
+| remove a dependency | it builds without it |
+| halve the time the task takes | a stopwatch, twice, before and after |
+| delete a pane, a tab, a script, a keybinding | the count went down |
+| rewrite the paragraph at half the length | word count before and after |
+| tighten the tolerance, reduce the stack | a number, not a diagram |
+| run the whole thing twice from scratch | the second run creates nothing |
+
+**The rig gets tested on Thursday, where it will actually run** — heat, dust, cold, dark, distance. A rig that only worked in a lab is a prototype with a story attached.
+
+**Done when:** a before/after count exists, one part has been deleted, and the task takes less time than it did on Tuesday — or the week says in writing why it does not.
+
+---
+
+## Friday — the sticky, the unpleasant, and one fewer thing
+
+**Holy Hour, then the work you would rather not touch:** drains, repairs, the thing avoided for three weeks, the conversation postponed, the bill unopened. Friday is the day the system's honesty gets tested, because the avoided thing is always the thing that will break the week after next.
+
+**Then Friday subtracts.** One thing leaves the system, on purpose, in writing: a subscription, a tool, a pane, a column in the ledger, a habit that costs a block a week. **The week should be smaller at the end than it was at the start** — that is the difference between a system and an accumulation.
+
+| Friday's subtraction | Where it goes |
+|---|---|
+| a tool I pay for and never open | cancelled, with the receipt |
+| a pane or tab I have not used in a month | closed, count recorded |
+| a field in the ledger nobody reads | deleted |
+| a repair that keeps recurring | fixed properly, or priced and refused |
+| a promise I cannot keep | withdrawn, in writing, today |
+
+**Done when:** a thing is fixed by hand, photographed and priced, and one thing has left the system with a line saying what it was costing.
+
+---
+
+## Saturday — the audit, and the machines
+
+**Holy Hour. The morning finishes or honestly carries whatever Thursday and Friday left — polish, not new work. 13:00, the afternoon scores the week against the SMART rows, not against memory. Then the machines get their hour.**
 
 | The audit question | The artefact it must produce |
 |---|---|

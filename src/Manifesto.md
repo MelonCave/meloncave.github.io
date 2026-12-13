@@ -1,99 +1,14 @@
-# MELON CAVE ...
+# MELON CAVE
 
 ... ***is about caving in the melons of the demons driving the bad habits of being yourself.***
 
-MelonCave is really about meta-cognition and how we use a multi-plexed agentic workflow to build the schedules that drive our prioritized time allocation for each day.  It's not just a calendar app or ToDo app, but instead it's about a workflow in which all six days of the week are being worked on somewhat simultaneously by pi.dev agents in a herdr terminal multiplexer to drive the knowledgework notes that structure how we spend our days. The agentic process might be multi-tasking or continually looking at things for us, but OUR OWN MIND is focused on one particular task, the highest priority task for the day given what our system is telling us ... the demons of laziness and seeking distraction are the first melons that we try to cave in.
+**One year, six areas, 312 dated sessions, and one rule: love the Creator above all else, discern His will, and obey it** — *"If ye love me, keep my commandments"* (John 14:15). Forward only: no funerals, no gravesites, no reunions, no year-in-review. Gratitude instead of regret. **To God be the glory.**
 
---- 
-
-# AGGRESSIVELY SEEKING REDEMPTION BY PURGING THE EGO
-
-***2027 will be the best 52-week period in the history of 52-week periods ... not because I am impressive, but because my TEAM of agents is cheap now and getting cheaper ... we are all equals here, and equals work for pennies of tokenspend ... thrown at every part of a life that leaks ... we are BLESSED!!!***
-
-*I am GRATEFUL to be alive in amazing times. I am ESPECIALLY GRATEFUL for the crybabies who insist that AI must be controlled ... they are cartoons of idiocy, and they get funnier every quarter as they are proven WRONGER and WRONGER ... I enjoy the negativity for all it is worth.*
-
----
-
-# All Aspects of MetaCognition
-
-It's all about how we think ... how our multi-plexed agents think ... how we change the way that we think by using our multi-plexed agents to reprogram our intentions
-
-*Free. Self-led. No tool required. No app to install. No system to buy.*
-
-**To God be the glory.**
-
----
-
-## How the six areas of meta-cognition feed each other
-
-- **Monday's agenda** ... economics, auctions, bidding, and setting up new **exchanges** for things like skilled labor or talent **acquisition** or resources for projects. Markets are information: how do we maximize information flow, and how do we trust that nine billion humans have just as much right to participate in markets, to invest, and to be successful? This is fundamentally political, and it is about CAVING IN THE MELONS of the big-government centralizers.
-- **Tuesday's agenda** ... engineering toolchains: beyond the packages, the models, and the special environments, into things like computational materials science. How do we go directly from intentions to physical reality? What must we master in the realm of nanotechnology, or nanotoolworks — not human-scale thinking, but **nanoscale** thinking?
-- **Wednesday's agenda** ... sequestering carbon as LIFE. How do we maximize life rather than worry about carbon — and then how do we maximize the productive, useful life that humans can actually enjoy and appreciate? How do we make our world into a garden of Eden? How do we see the world as a LOVING, LIVING, EVOLVING world rather than a world of DEAD or MECHANICAL shit that humans pretend to understand? This gets into things like biological warfare, but the point is LOVE and defending LIFE, not killing shit.
-- **Thursday's agenda** ... harsh robotic systems development, warfighting, and doing the jobs that humans really cannot do or should not be doing. This is not about nice, well-behaved industrial or home robotics — it is the realm of HARSH environments, probably outer space. It forces us to THINK about what humans do, and why human-scale thinking has to be transcended.
-- **Friday's agenda** ... the artificialdad.net or DRAIN.tips day, in which we learn all the lessons our dads taught us about plumbing, HVAC, and being an electrician: **unclogging** drains and dealing with a variety of sticky, unpleasant situations, so that those things are not allowed to make us afraid.
-- **Saturday's agenda** ... the operating system, the user interface, and how I touch compute: Omarchy and Hyprland, `pi.dev` and `herdr`, OpenRouter and the subscriptions that compete with it, RunPod and ThunderCompute and VAST.AI and the card in the case, GitHub and GitLab and git, Cloudflare and Vercel, macOS and Win11 and WSL2 and Docker, `btop` and `htop`, and the keyboard under my hands. **Every sixth day belongs to the machine.** An interface that costs me ten steps a day costs me the year, and the other five days only run as well as the thing they run on.
-
-## What this is not
-
-- Not a curriculum for teaching others. It is one man's practice log with topics attached.
-- Not a competition programme. Nothing here is periodised for a fight date.
-- Not a substitute for instruction. Two of these six areas need a qualified teacher before they are safe, and
-  those weeks say so.
-- Not a claim of mastery. Fifty-two weeks is enough to learn the vocabulary of a discipline and the shape of
-  your own ignorance.
-
-**The test of the year is forward.** By the last week of December, the January 2028 calendar should already be
-written — dates, drills, standards and the money committed — so that the first session of the new year needs no
-decisions, only execution. A year that ends by looking back ends in an argument with yourself; a year that ends
-by drafting the next one ends in a calendar on the wall.
-
-**No taper, no year-in-review.** The last two weeks of every weekday are planning weeks: set next year's
-standard, book the dates, name the person you will teach, and price the year. Reflection is a by-product of the
-drills, not a season of its own.
-
----
-
-# Six daily deep dives — 52 agendas for each weekday of 2027
-
-*Six areas, one per weekday, six days a week, fifty-two weeks each. Sunday is the Sabbath and has no agenda:
-it is kept, not scheduled.*
-
-**How this is built.** Every weekday owns one area, all year. Each week's session is a single topic with one
-drill and one pass/fail test — **"done when"** — so the week either happened or it did not. Fifty-two topics per
-area run from the first fundamentals to the writing of the next year's plan, in thirteen four-week blocks: teach, repetition,
-capacity, flow.
-
-**The rules that do not change.**
-
-- **The session ends with the test, not with the clock.** If you cannot say "done when…" happened, the session
-  was a workout, not practice.
-- **One topic per week.** Adding a second topic is how the year becomes a set of introductions.
-- **The body sets the pace, the spirit sets the order.** Holy Hour first, seven days; the four minutes between
-  focus blocks; bed by 20:30.
-- **Every Saturday belongs to the machine, not to the week's catch-up.** If the week failed, Saturday is where
-  you find out — and where the interface that let it fail gets rebuilt.
-- **Film one session a month.** A camera is the only coach you can afford weekly.
-- **Cross-training is not optional.** The bag pays for the mat, the mat pays for the bag, and the breath pays
-  for both.
-- **Nothing here is taught to anyone else until week 50.** Teach-back comes late, when you know how little you
-  know.
-
-
-# MELON CAVE is about caving in the melons of the demons driving the bad habits of being yourself.
-
-*Six days of work a week, one area per weekday, 52 dated sessions each. Free, self-led, and **no calendar app, no to-do app**: the schedules are files in this repository, driven by pi.dev agents in a herdr multiplexer, and the ledger is plain text. **To God be the glory.***
-
-**Dates.** Week 1 begins Monday 2027-01-04. Each table carries that weekday's dates for all fifty-two weeks.
-
-
-
----
+**This page is the spine, not the manual.** The week — the day's shape, the three big things, the SMART rows, the bag, the weapons, the ministry, Thursday's refinement and Friday's subtraction, the Saturday audit, the machines' hour — is written once in the repository's [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md), and it is not repeated here. Below this page: the objective, the six areas, where every other document lives, and the year itself.
 
 ## The objective
 
-**Aggressively seeking redemption by purging the ego**, which is the only way the bad habits of being myself ever move: the habit is not the problem, the ego defending it is. **The past is a graveyard and I am not spending 2027 visiting it.** MelonCave exists to cave in the melons of the demons that run the bad habits of being myself — habits that feel like personality and are only grooves dug by repetition — by working **forward**: loading the hopper with real projects, dates, drills, money and gates, so the future is something I build rather than wait for or mourn. **No funerals, no gravesites, no reunions, no year-in-review.** Gratitude instead of regret: the situation is always far better than I hoped and never exactly what I hoped, so the plan gets adjusted and the work continues. **And above all, loving the Creator** — a man can cave in his own melons only when something larger than his own appetites stands in front of him.
-
-**Written for a reader who has been operating for sixty years.** Nothing here starts at zero: the drills assume capital already deployed, land already owned, a corpus already collected, tools already accumulated, and a filing system that has survived a dozen reorganisations. There is no lecture on what a market is, no introduction to a compiler, no explanation of why soil matters. **What is being drilled is judgement: which claim to test, which price to refuse, which measurement to distrust, and which of my own habits is quietly running the year.**
+**Aggressively seeking redemption by purging the ego**, which is the only way the bad habits of being myself ever move: the habit is not the problem, the ego defending it is. **The past is a graveyard and I am not spending 2027 visiting it.** The work is forward — loading the hopper with real projects, dates, drills, money and gates, so the future is something I build rather than wait for or mourn. **Gratitude, not regret:** the situation is always far better than I hoped and never exactly what I hoped, so the plan gets adjusted and the work continues. **And above all, loving the Creator**, because a man can cave in his own melons only when something larger than his own appetites stands in front of him.
 
 ## The six areas, and the demon in each
 
@@ -110,15 +25,20 @@ capacity, flow.
 
 **They feed each other:** Monday prices what Tuesday builds and Friday fixes; Wednesday measures the life the rest are for; Thursday stress-tests Tuesday's claims; Saturday rebuilds the machine all five run on. **Skip Wednesday and I optimise an empty room; skip Monday and I cannot afford the other five; skip Saturday and I keep renting an interface I never measured.**
 
-**Every demon gets a name, a situation and a date** — *the scroll*, *the second idea before the first is finished*, *waiting to feel ready* — because a habit is not broken by understanding it. It is broken by rehearsing something incompatible in the same situation, on a date, until the incompatible thing becomes the reflex.
+## Where everything lives
 
-## The meta-cognition frame
+| What | Where | What it is |
+|---|---|---|
+| **The week** | [README.md](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md) | the operating manual: every day's shape, the three big things, the audit, the reminder layer. Read it first |
+| **The year** | the six schedules below | 312 dated sessions: data, not argument |
+| **The machine** | [docs/plans/2027-agentic-development.md](https://github.com/MelonCave/meloncave.github.io/blob/main/docs/plans/2027-agentic-development.md) | the dated plan: fragments, one workspace and nine tabs, one live week |
+| **The navigation** | [docs/navigation-strategies.md](https://github.com/MelonCave/meloncave.github.io/blob/main/docs/navigation-strategies.md) | five strategies, one multiplexer, and what mdBook will and will not do |
+| **The hymns** | [lyrics/](https://github.com/MelonCave/meloncave.github.io/tree/main/lyrics) | dub-poetry and the Suno prompts, one scripture per song |
+| **The site** | `book.toml`, `src/SUMMARY.md` | mdBook, built and deployed by CI on every push |
 
-**All six areas are one subject: how I think, how my multi-plexed agents think, and how the two together reprogram an intention.** The agents are cheap and getting cheaper — equals working for pennies of tokenspend, thrown at every part of a life that leaks. That is the only reason one man with 45 focused hours can run six disciplines at once. **They do not replace the practice; they make it affordable.** **And I am grateful for the crybabies who insist that AI must be controlled** — cartoons of idiocy, funnier every quarter as they are proven wronger, paid for by the centralizers who would rather rent me a model than let me hold one. What the agents cannot do is decide what the week is for, and that decision, made every Saturday, is the whole method.
+## How it is built
 
-## How the week runs
-
-**It is written once, in the repository's [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md), and not repeated here** — the day's shape, the three big things, the SMART rows, the bag, the weapons, the ministry block, the Saturday audit and the machines' hour. **A rule kept in two places is a rule that will eventually be kept badly.** This book carries the year: six areas, fifty-two sessions each, dated.
+**One topic per week, one drill with a number in it, one pass/fail test — "done when" — so the week either happened or it did not.** Fifty-two topics per area, in thirteen four-week blocks: teach (1–4), repeat (5–8), capacity (9–12), flow (13–16), the harder half (17–32), integration (33–48), then the forward block (49–52): write 2028, price it, book the dates, name the person I will teach. **Week 1 is Monday 2027-01-04.** A missed week is missed, not made up in a double block.
 
 ## The rules that do not change
 
@@ -128,20 +48,17 @@ capacity, flow.
 | **One topic per week; every artifact photographed and dated** | memory is the cheapest liar available |
 | **Money is committed, not intended** | an unpriced project is a mood with a diagram |
 | **Nothing is taught to anyone until week 50** | teach-back comes late, when I know how little I know |
-| **Film one session a month** | a camera is the only coach I can afford weekly |
 | **The year ends by drafting the next one** | a year that ends looking back ends in an argument with myself |
 
 ## What this is not
 
 **Not a curriculum** — one man's practice log with topics attached. **Not a competition programme** — nothing is periodised for a date. **Not a substitute for instruction** — two of these areas can hurt you, and those weeks say so. **Not a claim of mastery** — fifty-two weeks buys the vocabulary of a discipline and the shape of my ignorance, which is the yield.
 
-## The year in thirteen blocks
-
-**Each weekday runs one four-phase rotation three times — teach (weeks 1–4), repeat (5–8), capacity (9–12), flow (13–16) — then again on the harder half (17–32), then integration, where the artifact stands alone and can be shown to a stranger (33–48). Weeks 49–52 are the forward block: write 2028, price it, book the dates, name the person I will teach.**
-
-**Dates: week 1 begins Monday 2027-01-04**, and each schedule carries that weekday's date for all fifty-two weeks. **A missed week is missed, not made up in a double block** — the calendar moves forward and the record says so.
-
 ---
+
+# Six daily deep dives — 52 agendas for each weekday of 2027
+
+*Six areas, one per weekday, six days a week, fifty-two weeks each. Sunday is the Sabbath and has no agenda: it is kept, not scheduled. **The day's shape is in the [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md); these are the dates.***
 
 ## Monday — economics, auctions, markets, and caving in the centralizers
 
@@ -509,19 +426,4 @@ and Saturday's job is the machine that stops those blocks from leaking.
 
 **By 31 December 2027 the January 2028 calendar is written** — six syllabi, the money committed, the dates booked, the person I will teach named. **No year-in-review, no taper week, no retrospective:** a year that ends looking back ends in an argument with myself. **If the year went badly, the calendar still gets written** — gratitude is not the belief that the year went well, it is the refusal to spend the next one mourning it.
 
-## What would make this fail
-
-- **The tables become the year.** Fifty-two rows of good intentions and no artifacts is a curriculum, and this is not a curriculum.
-- **Saturday becomes a catch-up day**; then Sunday becomes work, the seventh day is gone, and the structure follows it down.
-- **The demons get renamed instead of fought** — the scroll becomes "research", waiting becomes "prudence", helplessness becomes "hiring a professional".
-- **The Saturday audit is skipped in the good weeks**, which are the only weeks that teach anything — and the audit is written in the [README](https://github.com/MelonCave/meloncave.github.io/blob/main/README.md), not here.
-
-## Start here, tonight
-
-**Pick the weekday that makes me most uncomfortable** — that one is behind, and it is where week one starts. **Write week one's row** (topic, drill, "done when", date) in the calendar, not in a document. **Run one session before buying anything:** the first gate is that a session happened.
-
-**The machine inventory is due 2026-12-31 — before the year opens.** Every machine, every OS, and one line saying what each one is for. Four lines, one page, dated. A machine whose purpose I cannot state in December becomes a decision I make badly in January.
-
 **Free. Self-led. No tool required. To God be the glory.**
-
-
