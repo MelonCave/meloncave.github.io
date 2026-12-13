@@ -64,3 +64,6 @@ target/
 # IDE and editor specific files
 *.swp
 *.bak
+
+# built site: generated in CI, never committed
+book/

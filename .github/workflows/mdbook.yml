@@ -29,19 +29,34 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      MDBOOK_VERSION: 0.4.36
+      # Pinned to the version Omarchy packages locally (pacman mdbook 0.5.4-1).
+      # Bump this line when /usr/bin/mdbook moves, or the site and the screen drift apart.
+      MDBOOK_VERSION: 0.5.4
+      MDBOOK_TARGET: x86_64-unknown-linux-gnu
     steps:
       - uses: actions/checkout@v4
-      - name: Install mdBook
+      - name: Install mdBook (prebuilt release, pinned)
         run: |
-          curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf -y | sh
-          rustup update
-          cargo install --version ${MDBOOK_VERSION} mdbook
+          mkdir -p "$HOME/.local/bin"
+          curl -fsSL \
+            "https://github.com/rust-lang/mdBook/releases/download/v${MDBOOK_VERSION}/mdbook-v${MDBOOK_VERSION}-${MDBOOK_TARGET}.tar.gz" \
+            -o /tmp/mdbook.tar.gz
+          tar -xzf /tmp/mdbook.tar.gz -C "$HOME/.local/bin"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Assert the pinned version
+        run: |
+          installed="$(mdbook --version)"
+          expected="mdbook v${MDBOOK_VERSION}"
+          echo "installed: $installed"
+          echo "expected:  $expected"
+          test "$installed" = "$expected"
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
       - name: Build with mdBook
         run: mdbook build
+      # A build is a build: the tracked book/ directory is gone, so a serve artefact
+      # can never reach the repository again. The site is built here, on every push.
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
