@@ -12,7 +12,7 @@ Forward only: no funerals, no gravesites, no reunions, no year-in-review. Gratit
 
 - **[The spine](src/Manifesto.md)** — what this is for, and why. [Read the book](https://meloncave.github.io/).
 - **[The machine](docs/plans/2027-agentic-development.md)** — pi, herdr, one workspace, nine tabs.
-- **[The hymns](lyrics/)** — dub-poetry and the Suno prompts.
+- **[The hymns](lyrics/)** — dub-poetry and style prompts to riff on.
 
 ## Build
 
