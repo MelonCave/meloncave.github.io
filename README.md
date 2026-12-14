@@ -8,9 +8,8 @@ Forward only: no funerals, no gravesites, no reunions, no year-in-review. Gratit
 
 **To God be the glory.**
 
-## Four doors
+## Three doors
 
-- **[The week](docs/week.md)** — how a day, a week and a Saturday actually run.
 - **[The spine](src/Manifesto.md)** — what this is for, and why. [Read the book](https://meloncave.github.io/).
 - **[The machine](docs/plans/2027-agentic-development.md)** — pi, herdr, one workspace, nine tabs.
 - **[The hymns](lyrics/)** — dub-poetry and the Suno prompts.
