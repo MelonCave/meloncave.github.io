@@ -4,7 +4,7 @@
 
 *"If ye love me, keep my commandments."* — John 14:15
 
-The six areas and their fifty-two dated sessions for each weekday live in the book: **[src/Manifesto.md](../src/Manifesto.md)** · [read the book](https://meloncave.github.io/). This file is the operating manual for the week that carries them.
+The six areas live in the spine: **[src/Manifesto.md](../src/Manifesto.md)** · [read the book](https://meloncave.github.io/). This file is the operating manual for the week.
 
 ---
 
@@ -23,7 +23,6 @@ The six areas and their fifty-two dated sessions for each weekday live in the bo
 - [The rhythms and tricks that make this survivable](#the-rhythms-and-tricks-that-make-this-survivable)
 - [The machine that holds the week](#the-machine-that-holds-the-week)
 - [What would make this fail](#what-would-make-this-fail)
-- [The six 52-week schedules](#the-six-52-week-schedules)
 - [Repository layout](#repository-layout) · [Building the book](#building-the-book) · [Licence](#licence)
 
 ---
@@ -376,20 +375,11 @@ The daily journal entry carries the shutdown line; `weeks/2027-Wnn.md` carries t
 
 ---
 
-## The six 52-week schedules
+## The six areas
 
-The week above is the chassis. The year is in the book: six areas, one per weekday, one topic per week, fifty-two dated sessions each, in thirteen four-week blocks — teach, repeat, capacity, flow, then integration, then the forward block that writes 2028.
+Six areas, one per weekday: auctions and markets · engineering toolchains · soil as life · harsh robotics · the sticky and unpleasant · the operating system and the interface.
 
-| Day | The area | Where it is written |
-|---|---|---|
-| Mon | economics, auctions, markets, information flow | [src/Manifesto.md](../src/Manifesto.md) |
-| Tue | engineering toolchains, computational materials, nanotoolworks | [src/Manifesto.md](../src/Manifesto.md) |
-| Wed | sequestering carbon as **LIFE** | [src/Manifesto.md](../src/Manifesto.md) |
-| Thu | harsh robotics, warfighting, work humans should not do | [src/Manifesto.md](../src/Manifesto.md) |
-| Fri | ArtificialDad.net, DRAIN.tips, the sticky and unpleasant | [src/Manifesto.md](../src/Manifesto.md) |
-| Sat | the operating system, the interface, and how I touch compute | [src/Manifesto.md](../src/Manifesto.md) |
-
-Week 1 begins **Monday 2027-01-04**. Each table carries that weekday's date for all fifty-two weeks. **A missed week is missed, not made up in a double block** — the calendar moves forward and the record says so.
+**The dated sessions for 2027 are not written.** The schedule architecture is being simplified; nothing here pretends to a calendar that does not exist.
 
 ---
 
@@ -401,7 +391,7 @@ Week 1 begins **Monday 2027-01-04**. Each table carries that weekday's date for 
 ├── book.toml                  mdBook configuration
 ├── src/
 │   ├── SUMMARY.md             the book's table of contents
-│   └── Manifesto.md           the long form: objective, six areas, 312 dated sessions
+│   └── Manifesto.md           the spine: what this is for, and why
 ├── docs/
 │   ├── week.md                this file: the week.s operating manual
 │   └── plans/                 the dated build plan
