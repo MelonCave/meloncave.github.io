@@ -43,6 +43,7 @@ Rules for Part 1:
 - **Real nouns, real numbers, real process** — construction, materials, sequence, failure modes.
 - **Dreams are more realistic than Reality is.** Every technical claim must be correct and checkable against a real reference: a manual, a standard, a report, a supplier catalogue. Close the story with a **Sources** line naming them. No hand-waving, no plausible-sounding parts names.
 - **No wink.** Do not foreshadow the dream. The preoccupation does not know it is in a story.
+- **If the engineering outgrows the story, move it to an Appendix** and link it from the intro in bold (see Dream 0). The intro keeps the genealogy, the question, the styles, and the store; the appendix keeps the manuals.
 
 ---
 
