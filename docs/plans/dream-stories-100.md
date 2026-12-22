@@ -2,7 +2,7 @@
 
 ***TBD ... eventually, maybe ... probably not in sequential order***
 
-This work-in-progress list is a companion to [the work-in-progess template, which isn't actually a real template yet](https://github.com/MelonCave/meloncave.github.io/blob/main/docs/plans/dream-stories-template.md) and [Dream 0 (a template) -- The Shoe](https://github.com/MelonCave/meloncave.github.io/blob/main/dreams/2026-12-22-the-shoe.md). 
+This work-in-progress list is a companion to [the work-in-progress template, which isn't actually a real template yet](https://github.com/MelonCave/meloncave.github.io/blob/main/docs/plans/dream-stories-template.md) and [Dream 0 (a template) -- The Shoe](https://github.com/MelonCave/meloncave.github.io/blob/main/dreams/2026-12-22-the-shoe.md). 
 
 *FWIW, my pi.dev agent spent a little less than 10c on [DeepSeek v4.1-flash-1214 thru OpenRouter](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) developing both the template story AND the full list of 100 candidate stories.*
 
@@ -11,10 +11,10 @@ Each entry on this list is based on the initial Dream 0 architecture and is expl
 1) what I was thinking about as I fell asleep; 
 2) the dream; 
 3) the question or riddle I cannot answer; 
-4) the decoding, a fountainhead of ideas/expandions, the morals of the stories and perhaps the demons named, ie who get's his melon caved in; 
-5) the detailed engineering appendix for the dream — the real math, physics, standards and hard numbers. The appendix might be the whole point of this exercise since demonstrates practical implications of different knowledge has been in the public domain since basically forever.
+4) the decoding, a fountainhead of ideas/expansions, the morals of the stories and perhaps the demons named, ie who gets his melon caved in; 
+5) the detailed engineering appendix for the dream — the real math, physics, standards and hard numbers. The appendix might be the whole point of this exercise since it demonstrates the practical implications of knowledge that has been in the public domain since basically forever.
 
-The list comes from my interactions with my agent and prompts overtime, based on whatever the agent has learned about me and my lifetime of work in intelligence, DOD contracting, invention, patents and IP, FMEA, what-ifs, and the whole topic of manufacturability or how would we something like pull that offl.
+The list comes from my interactions with my agent and prompts over time, based on whatever the agent has learned about me and my lifetime of work in intelligence, DOD contracting, invention, patents and IP, FMEA, what-ifs, and the whole topic of manufacturability or how would we pull something like that off.
 
 
 ---
