@@ -2,13 +2,14 @@
 
 [MELON CAVE](Manifesto.md)
 
+# Writing Process [Under Development]
+
+  - [A List of Candidate Dreams](dreams/dream-stories-100.md)
+
+  - [Dream 0 (the work-in-progress template) -- The Shoe](dreams/2026-12-22-the-shoe.md)
+    - [Appendix: shoe construction](dreams/2026-12-22-the-shoe-appendix.md)
 
 # Dreams
-
-- [Stories Under Development — A List of 100 Possibilities](dream-stories-100.md)
-
-- [Dream 0 (a work-in-progress template) -- The Shoe](dreams/2026-12-22-the-shoe.md)
-  - [Appendix: shoe construction](dreams/2026-12-22-the-shoe-appendix.md)
 
 - [Dream 1 -- The Overdue Estimate](dreams/2026-12-23-the-overdue-estimate.md)
   - [Appendix: the full annotated bibliography](dreams/2026-12-23-the-overdue-estimate-appendix.md)
