@@ -4,12 +4,12 @@
 
 # Writing Process [Under Development]
 
-  - [A List of Candidate Dreams](dreams/dream-stories-100.md)
+  - [A List of Candidate Narratives](dreams/dream-stories-100.md)
 
-  - [Dream 0 (the work-in-progress template) -- The Shoe](dreams/2026-12-22-the-shoe.md)
+  - [Dream 0 (the work-in-progress template for two-part narratives) -- The Shoe](dreams/2026-12-22-the-shoe.md)
     - [Appendix: shoe construction](dreams/2026-12-22-the-shoe-appendix.md)
 
-# Dreams
+# Narratives
 
 - [Dream 1 -- The Overdue Estimate](dreams/2026-12-23-the-overdue-estimate.md)
   - [Appendix: the full annotated bibliography](dreams/2026-12-23-the-overdue-estimate-appendix.md)
