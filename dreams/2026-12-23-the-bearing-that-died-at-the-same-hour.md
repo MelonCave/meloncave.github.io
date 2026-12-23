@@ -1,6 +1,6 @@
 # Chapter 44. The Bearing That Died at the Same Hour
 
-Pull up a chair, and pour yourself another cup if you need it, because the oil-and-steel smell of a gear shop at two in the morning gets into a man's sleep and stays there.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the oil-and-steel smell of a gear shop at two in the morning gets into a man's sleep and stays there. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps the unfinished case and works it after hours — the bearing that failed, the report that said everything was fine, the hour on the clock that does not make sense. What I had not settled was a row of identical bearings and a failure time that repeated. It mattered because a failure time is a distribution before it is a story, and the shape of the distribution is the name of the mechanism; if all of them die at the same hour, the question is not "why did this one fail" but "what repeated."
 
@@ -16,7 +16,7 @@ I checked the log. Every entry said 2:14 a.m., different dates, same hour, and t
 
 I picked up the last bearing and it was warm, and it said its name was 2:14.
 
-I woke up with a snort, my coffee cold, the real bearing on the desk and the graph paper beside it still blank.
+I woke up with a snort, my water untouched, the real bearing on the desk and the graph paper beside it still blank.
 
 I sat there for a long minute with the one question the dream left behind: what repeats when nothing should?
 

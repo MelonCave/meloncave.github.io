@@ -1,12 +1,12 @@
 # Chapter 54. The Pre-Mortem That Came True
 
-Pull up a chair, and pour yourself another cup if you need it, because a conference room at the end of a proposal cycle has a way of making the whiteboard look like a wall you are about to hit.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because a conference room at the end of a proposal cycle has a way of making the whiteboard look like a wall you are about to hit. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind takes the thing you did not finish and runs it after hours — the meeting where everyone knew how the project would fail and nobody wrote a single date on the wall. What I had left unresolved was a pre-mortem that produced a long list of causes and no owner for any of them. It mattered because a risk that is named and not dated is a compliment paid to caution; the project fails on the calendar the same way whether or not the list was beautiful.
 
 And then, right there next to my guns, with the proposal binder open on the arm of the chair and a red marker in my shirt pocket, I must have drifted off.
 
-In the dream, I was back in the small conference room at the plant, the one with the green board and the table that wobbled. The program manager stood at the wall with a red marker, and the team sat around the table with their coffee cups and their tired faces.
+In the dream, I was back in the small conference room at the plant, the one with the green board and the table that wobbled. The program manager stood at the wall with a red marker, and the team sat around the table with their water glasses and their tired faces.
 
 I stood up and called the meeting. I said: the project has already failed. It is eighteen months from now and the thing is dead — tell me why.
 
@@ -20,7 +20,7 @@ I asked the program manager who owned the top three. He smiled and said, "They'r
 
 The wall began to laugh. It sounded like the team, and the team was gone by then.
 
-I woke up with a snort, my coffee cold, the red marker in my hand and the real whiteboard blank in the dark.
+I woke up with a snort, my water untouched, the red marker in my hand and the real whiteboard blank in the dark.
 
 I sat there for a long minute with the one question the dream left behind: how did they see it and do nothing?
 

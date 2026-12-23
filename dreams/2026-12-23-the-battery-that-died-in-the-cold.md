@@ -1,6 +1,6 @@
 # Chapter 79. The Battery That Died in the Cold
 
-Pull up a chair, and pour yourself another cup if you need it, because an unheated garage in January has a way of making a battery on the bench look like a small dead animal.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because an unheated garage in January has a way of making a battery on the bench look like a small dead animal. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps the unfinished question and works it after hours — and the question I had left open was what a full battery means when the cold takes away part of the capacity and the load takes the rest. It mattered because a fuel gauge is a promise about a stored quantity, and a battery is a thing whose capacity is a function of rate and temperature, not a number stamped on the case.
 
@@ -20,7 +20,7 @@ I asked old man Petrie what a full battery was in the cold. He smiled and said, 
 
 I put the load on the battery and the voltage sagged like a horse lying down. The needle on the tester went into a red zone that had no numbers.
 
-I woke up with a snort, my coffee cold, the real load tester on the shelf and the battery still on the bench.
+I woke up with a snort, my water untouched, the real load tester on the shelf and the battery still on the bench.
 
 I sat there for a long minute with the one question the dream left behind: what is a full battery in the cold?
 

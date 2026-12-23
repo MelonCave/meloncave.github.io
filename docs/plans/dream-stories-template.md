@@ -148,6 +148,17 @@ Part 1 is where the story starts and it runs as long as it runs.
 
 ---
 
+## Two-part narrator conventions (2026-12-23)
+
+The newer narrations are written as two files per dream: `dreams/YYYY-MM-DD-slug.md` (narrative plus the short "Part One" field-math appendix, ending in a bold link) and `dreams/YYYY-MM-DD-slug-appendix.md` (the full annotated bibliography and deep dive). The pattern for the narrator's opening:
+
+1. **Breathwork first, never coffee.** Open with an invitation to a round of 4-7-8 or box breathing — 4 in, 7 held, 8 out, or four-square box breathing — because the listener should get oxygen for the brain, not a stimulant. No coffee, tea, or other stimulant props in the opening or the waking paragraph; use water or plain air. This is the standing rule going forward.
+2. **A sleepy philosophical paragraph on where dreams come from** — the mind borrowing the unfinished material of the day and working it after hours — tied directly to this dream's unresolved subject and why it still matters.
+3. **Present frame, then drift off** on a concrete personal detail ("right there next to my guns, with ..."), then **the dream as a flashback** into a specific remembered time and place with named people and physical staging; the one wrong object or rule arrives inside that memory.
+4. **Wake, the unanswerable question, the demon and the fountainhead**, the bold stress on the appendix as the point of the exercise, then the minor appendix and the link to the full appendix.
+
+---
+
 ## Never
 
 | Failure | Fix |

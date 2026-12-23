@@ -1,10 +1,10 @@
 # Chapter 4. The Map with No Scale
 
-Pull up a chair, and pour yourself another cup if you need it, because the desk lamp on an old map has a way of making the paper look deeper than it is.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the desk lamp on an old map has a way of making the paper look deeper than it is. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind takes the unfinished thing — the number nobody checked, the map nobody measured — and keeps working it after the lights go out, trying to make the case close. Nobody can say where the material comes from, only that it is borrowed from the day and returned at night with the labels changed. What I had been turning over was a map of a town I know, a sheet with every street in the right place and no scale bar in the margin, and I could not tell how far anything was. It matters because a number without units is not a number, and a map without a scale is not a map; it is a drawing with confidence.
 
-And then, right there next to my guns, with a folded road atlas open on my knees and the coffee going cold on the shelf, I must have drifted off.
+And then, right there next to my guns, with a folded road atlas open on my knees and the water glass untouched on the shelf, I must have drifted off.
 
 In the dream, I was back in the second-floor lab of the old engineering building on a Friday afternoon, the light table humming, a 1:50,000 quadrangle sheet spread flat under the glass. The old cartographer — I have lost his name, but not the pencil behind his ear — was tapping the corner of the sheet and saying nothing.
 
@@ -16,7 +16,7 @@ I found the legend box where the scale should have been, and the box had one wor
 
 I looked at the sheet again and the town had grown a second bridge, and then a third, all of them the right shape and none of them any distance away. The light table hummed. The old man sharpened his pencil and did not look up.
 
-I woke up with a snort, my coffee cold, the real road atlas still folded on my knees and a grease pencil mark on the corner where I had tried to measure something without thinking.
+I woke up with a snort, my water untouched, the real road atlas still folded on my knees and a grease pencil mark on the corner where I had tried to measure something without thinking.
 
 I sat there for a long minute with the one question the dream left behind: how far is it to the bridge when the map has no scale?
 

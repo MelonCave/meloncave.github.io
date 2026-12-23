@@ -1,6 +1,6 @@
 # Chapter 29. The Pugh Matrix That Chose the Wrong One
 
-Pull up a chair, and pour yourself another cup if you need it, because the marker fumes in an engineering meeting room have a way of making a whiteboard look like scripture.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the marker fumes in an engineering meeting room have a way of making a whiteboard look like scripture. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind takes what was left unresolved and keeps turning it after the lights go out — and the thing I had left unresolved was a decision matrix with five designs on the board and a weight column that had changed every time the answer got uncomfortable. It mattered because a ranking that can be made to say anything has not decided anything at all; the only thing a scoring matrix can do is make the trade-offs visible before the choice is made, and only if the weights are fixed before the scores.
 
@@ -20,7 +20,7 @@ The numbering on the rows shifted while I watched: 1, 3, 5, 2, 4. Design 3 slid 
 
 I asked the board which design was the right one. The board said the weights were not final yet.
 
-I woke up with a snort, my coffee cold, a marker in my fist and the real product notebook open to a blank matrix on the page.
+I woke up with a snort, my water untouched, a marker in my fist and the real product notebook open to a blank matrix on the page.
 
 I sat there for a long minute with the one question the dream left behind: what does a ranking mean when it can be made to say anything?
 

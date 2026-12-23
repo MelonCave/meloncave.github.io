@@ -1,10 +1,10 @@
 # Chapter 94. The Queue That Never Moved
 
-Pull up a chair, and pour yourself another cup if you need it, because the number dispenser at a county office ticks like a small clock that has decided not to help you.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the number dispenser at a county office ticks like a small clock that has decided not to help you. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps the unresolved thing and works it after hours — and the thing I had left unresolved was a line of people at a window that served nobody, moving only when I turned my back. It mattered because a queue is not a line; it is a rate, and the wait in a system at high utilisation does not grow politely, it goes over a cliff as the utilisation approaches one.
 
-And then, right there next to my guns, with a pile of old service tickets on the table and the coffee cold in the cup, I must have drifted off.
+And then, right there next to my guns, with a pile of old service tickets on the table and the water untouched in the cup, I must have drifted off.
 
 In the dream, I was back at the county office in town, the one with the folding chairs and the paper number dispenser by the door. A line of people waited at a counter window, and the clerk behind the glass was a woman I could not quite see.
 
@@ -20,7 +20,7 @@ The number dispenser clicked and printed a number, and the number was 1, and the
 
 The clock over the counter said 100%, and the line did not move at all.
 
-I woke up with a snort, my coffee cold, the real stack of tickets in front of me and a service counter somewhere in the building humming in the dark.
+I woke up with a snort, my water untouched, the real stack of tickets in front of me and a service counter somewhere in the building humming in the dark.
 
 I sat there for a long minute with the one question the dream left behind: what is the wait when the server is fully busy?
 

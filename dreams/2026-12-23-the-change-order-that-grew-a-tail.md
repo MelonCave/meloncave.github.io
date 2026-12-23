@@ -1,6 +1,6 @@
 # Chapter 12. The Change Order That Grew a Tail
 
-Pull up a chair, and pour yourself another cup if you need it, because the fluorescent lights over a contracting office make every carbon copy look like a confession.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the fluorescent lights over a contracting office make every carbon copy look like a confession. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps what was left unresolved and works it after hours, and a man who has spent years watching small modifications turn into new contracts has left a great deal unresolved. What was open with me was a changes clause and an envelope slot, and the question of when a minor change stops being minor. It mattered because the money does not grow slowly and quietly; it grows through the door you left open, one small envelope at a time, and the price is always set on the day you price it.
 
@@ -20,7 +20,7 @@ I asked Ruth where the new contract was. She smiled and stamped the envelope and
 
 The slot in the envelope was small and the envelope was the size of a refrigerator.
 
-I woke up with a snort, my coffee cold on the desk and the real contract binder open to the changes clause.
+I woke up with a snort, my water untouched on the desk and the real contract binder open to the changes clause.
 
 I sat there for a long minute with the one question the dream left behind: which point in the growth should have been a new contract?
 

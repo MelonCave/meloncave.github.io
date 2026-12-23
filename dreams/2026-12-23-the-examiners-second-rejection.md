@@ -1,6 +1,6 @@
 # Chapter 31. The Examiner's Second Rejection
 
-Pull up a chair, and pour yourself another cup if you need it, because a stack of office actions under a desk lamp has a way of making the paper feel heavier than the mail.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because a stack of office actions under a desk lamp has a way of making the paper feel heavier than the mail. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps what was left unresolved — the claim that was rejected twice, the reference the examiner found, the file history nobody read — and works it after hours. What I had not settled was an office action and the question of whose prior art was really being cited. It mattered because a man who writes claims for a living will, sooner or later, meet his own earlier filing in the prior art column, and the meeting is a mirror with a filing date.
 
@@ -18,7 +18,7 @@ The three-month shortened statutory period was written in the corner of the lett
 
 I looked for the response — the remarks, the amendment, the affidavit, the exception under 102(b)(2)(C) I thought I had filed. The file wrapper was thick and every page was blank.
 
-I woke up with a snort, my coffee cold, the real office action open on the table and the red pen still in my hand.
+I woke up with a snort, my water untouched, the real office action open on the table and the red pen still in my hand.
 
 I sat there for a long minute with the one question the dream left behind: what happens when the obvious prior art is me?
 

@@ -1,6 +1,6 @@
 # Chapter 65. The Tolerance That Ate the Assembly
 
-Pull up a chair, and pour yourself another cup if you need it, because a granite surface plate under a shop light has a way of making a micrometer look like a judge.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because a granite surface plate under a shop light has a way of making a micrometer look like a judge. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind keeps what was left unresolved and keeps turning it after the lights go out — and the thing I had left unresolved was a stack of five plates, every plate in tolerance and the stack wrong. It mattered because a tolerance is a promise made part by part, and the promise is only kept by the sum; the datum reference frame is decided before the first dimension, and a stack that was never computed before the print was released is a gate that opens onto a wall.
 
@@ -18,7 +18,7 @@ I asked Walt whose tolerance the stack was. He said, "Every plate is good."
 
 The stack kept growing — six plates, seven — every one of them in tolerance and the assembly further out of it, and the pile ate the bench and then the aisle.
 
-I woke up with a snort, my coffee cold, the real surface plate in the dark beside me and a stack of prints on my knees.
+I woke up with a snort, my water untouched, the real surface plate in the dark beside me and a stack of prints on my knees.
 
 I sat there for a long minute with the one question the dream left behind: whose tolerance the stack is?
 

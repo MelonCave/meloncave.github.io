@@ -1,6 +1,6 @@
 # Chapter 84. The Roof That Held the Snow
 
-Pull up a chair, and pour yourself another cup if you need it, because the attic of an old house in February has a way of making every creak sound like a decision.
+Pull up a chair, and take a slow breath with me before we start — four counts in, seven held, eight out, or four-square box breathing if that suits you better — because the attic of an old house in February has a way of making every creak sound like a decision. No coffee for this one — just oxygen for the brain.
 
 Before the dream, a word about where dreams come from. The mind takes the thing you left unresolved and keeps turning it after the lights go out — and the thing I had left unresolved was a roof holding a white weight and a truss with one triangle missing. It mattered because a truss is a shape made of triangles and every member is doing a job; the member you cut because it was in the way is the one the snow was counting on.
 
@@ -18,7 +18,7 @@ I looked at Joe. Joe looked at the cut end of the web and said, "That one was ho
 
 The roof became a roof of cards. Each chord was a playing card and the gusset plates were flattened bottle caps, and the white weight came down through the cards one triangle at a time.
 
-I woke up with a snort, my coffee cold, a flashlight in my hand and the real attic hatch above the hallway.
+I woke up with a snort, my water untouched, a flashlight in my hand and the real attic hatch above the hallway.
 
 I sat there for a long minute with the one question the dream left behind: which member is the one you cannot cut?
 
