@@ -1,4 +1,4 @@
-# Ten estimates of what was wasted
+# Ten songs based on the Christmas story, an Estimate Of What Was Wasted
 
 *Post-Christmas dub poetry, 50s Beat register, western swing or LKJ one-drop underneath. Ten songs, ten titles, one bookkeeping habit.*
 

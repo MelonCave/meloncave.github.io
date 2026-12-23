@@ -12,6 +12,7 @@
 
 # Lyrics
 
-- [One hundred post-Christmas songs — the bill for covetousness](2026-12-22-100-post-christmas-songs-against-gift-covetousness.md)
+- [Ten songs based on the Christmas story, an Estimate Of What Was Wasted](2026-12-22-ten-estimates-of-what-was-wasted.md)
 
-- [Ten estimates of what was wasted](2026-12-22-ten-estimates-of-what-was-wasted.md)
+- [One hundred post-Christmas stories — different themes on the topic of paying the bill that is due for enabling entitlement and covetousness](2026-12-22-100-post-christmas-songs-against-gift-covetousness.md)
+

@@ -1,4 +1,4 @@
-# One hundred post-Christmas songs — the bill for the covetousness of gift-giving
+# One hundred post-Christmas stories — different themes on the topic of paying the bill that is due for enabling entitlement and covetousness
 
 *Take the decorations down. Tell the relatives to get home before the weather turns. Then sing the receipt.*
 
