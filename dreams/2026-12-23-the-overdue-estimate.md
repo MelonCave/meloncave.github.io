@@ -4,19 +4,21 @@ Pull up a chair, and pour yourself another cup if you need it, because the night
 
 Before the dream, a word about where dreams come from — not the whole science of it, just the part a tired man can hold on to. Nobody has ever caught a dream at the source, but every account agrees on the raw material: the mind borrows from the day, takes what was left unfinished, and keeps working the case after hours. A dream is not a message from nowhere; it is the subconscious trying to make sense of something it could not close while the lights were on. The thing you did not settle is the thing that follows you down the stairs. What I had not settled was an estimate — overdue, one page, a number in the middle and a stamp at the bottom and no source line anywhere — and I had been turning it over for a week. It mattered because a man makes these calls all day: whether the part will hold, whether the market will move, whether the man will call back, and each one gets a number and a confidence and a decision hanging off it. The ones with a confidence level and no source are the ones that cost.
 
-And then, right there over my binders, I must have drifted off.
+And then, right there next to my guns, looking over some old used books from my library, I must have drifted off.
 
-In the dream, I was standing in a briefing room with a long table and one chair, and a briefer in a clean white shirt and a tie too neatly knotted was sliding a folder across the table toward me. The folder held one page. The page was blank except for a single line at the bottom, stamped in bold black ink: HIGH CONFIDENCE.
+In the dream, I was back in the Ph.D. program giving a seminar one afternoon to a mostly empty room, except for Dr. Faden, standing in front of the chalkboard and not really planning to use chalk in a stale, humid classroom in East Hall. In front of me was a long table and one chair, and a candidate I was supposed to be showing around was sitting up front in a clean white shirt and a tie too neatly knotted, sliding a folder across the table toward me.
 
-I asked for the source line. He smiled and said it was on the back. The back was blank.
+The folder held one page. The page was blank except for a single line at the bottom, stamped in bold black ink: HIGH CONFIDENCE.
+
+I asked for the source line. Dr. Faden smiled and said, "Look at the back!" The back was blank.
 
 I asked for the base rate. He said it was already factored in. There were no numbers on the page.
 
 I looked at the clock on the wall. It had one hand, and the hand pointed to a single word: OVERDUE.
 
-Every time I looked at the source tab, the tab was empty and the page was blank. Every time I looked away at the clock, the page filled itself in — tidy columns, little arrows, a confident summary — and the briefer nodded as if we had agreed on something. I asked him his name. He said we were all very confident. The stack of folders grew taller while we talked, each one a single page, each one stamped at the bottom.
+Every time I looked at the source tab, the tab was empty and the page was blank. Every time I looked away at the clock, the page filled itself in — tidy columns, little arrows, a confident summary — and Dr. Faden nodded as if we had agreed on something. I asked the candidate his name. He said we were all very confident. The stack of folders grew taller while we talked, each one a single page, each one stamped at the bottom.
 
-The cycle timer on the wall chimed, the briefer closed the folder, and the printer beside him chattered to life and spat out one clean sheet stamped at the bottom in bold black ink: PASSED.
+The cycle timer on the wall chimed, Dr. Faden closed the folder, and the printer beside him chattered to life and spat out one clean sheet stamped at the bottom in bold black ink: PASSED.
 
 I woke up with a snort, my coffee cold on the desk and the screen blinking in the dark with one line: AWAITING SOURCE.
 
@@ -24,7 +26,7 @@ I sat there for a long minute, staring at the real stack of estimates beside the
 
 You see, the real demon in our line of work isn't the blank page, and it isn't the missing number. The demon is the confident folder — a conclusion dressed in a clean shirt, the ego laundering an unexamined prior into a verdict. You can write a hundred estimates, but if the source line is blank, if the base rate was never named, if the prior was never dragged into the light and made to testify, then that HIGH CONFIDENCE stamp at the bottom of the report isn't analysis. It's a mood.
 
-That's the fountainhead of everything we do: confidence without a source is a mood. If you want facts instead of moods, you don't trust the briefer's tie — you write the source line first, you name the base rate, you date the estimate, and you score the number against what actually happened.
+That's the fountainhead of everything we do: confidence without a source is a mood. If you want facts instead of moods, you don't trust a clean shirt and a neat tie — you write the source line first, you name the base rate, you date the estimate, and you score the number against what actually happened.
 
 Now, before you flip past it — do not flip past it. The appendix is not the back matter you skip on the way to the footnotes. **The appendix is the point of this whole exercise**, the serious engineering and scientific core the dream was only the door to. A compelling story gets you into the room; the appendix is the library inside it, and the library is where a reader can spend radically more time than the story ever cost. So the appendix comes in two parts. **Part One**, below, is the field math — the eight tools that keep a man from fooling himself when the lights go out. **Part Two** is the real thing, a full independent file: the expansive introduction to the topic plus the fully annotated bibliography, current arXiv included, for the reader who wants to go deep. It is linked at the end of Part One and it is the main event.
 
