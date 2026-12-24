@@ -1,6 +1,6 @@
 # The Appendix Listening Cookbook
 
-*Melon Cave · 2026-12-24 · ElevenReader for the 33 two-part dream appendices today; herdr + pi for the room behind the library next.*
+*Melon Cave · 2026-12-24 · [ElevenReader](https://elevenreader.io/) for the 33 two-part dream appendices today; [herdr](https://herdr.dev/) + [pi](https://pi.dev/) for the room behind the library next.*
 
 **Start here at 04:30.** From the repo root:
 
@@ -10,7 +10,7 @@ python3 tools/appendix_to_listening.py dreams/2026-12-23-the-overdue-estimate-ap
 # Open elevenreader.io → + → Upload a file → choose the .txt → pick a voice → Play.
 ```
 
-Done when the first minute says “Appendix: The Overdue Estimate: Deep Dive and Annotated Bibliography” and never says “dollar”, “backslash”, “pipe” or a URL. That is the whole cookbook in one command. The rest is the why, the variations, and how the same files feed pi.
+Upload it in [ElevenReader](https://elevenreader.io/) — plans and prices are at [elevenreader.io/pricing](https://elevenreader.io/pricing) — then **+ → Upload a file** → the `.txt` → voice → Play. Done when the first minute says “Appendix: The Overdue Estimate: Deep Dive and Annotated Bibliography” and never says “dollar”, “backslash”, “pipe” or a URL. That is the whole cookbook in one command. The rest is the why, the variations, and how the same files feed pi.
 
 ---
 
@@ -18,10 +18,10 @@ Done when the first minute says “Appendix: The Overdue Estimate: Deep Dive and
 
 | # | Recipe | Command or move | Done when |
 |---|---|---|---|
-| 1 | **Listen to one appendix** | `python3 tools/appendix_to_listening.py dreams/<file>-appendix.md`; upload the `.txt` | First 60 seconds clean; title, heading and numbers sound right |
+| 1 | **Listen to one appendix** | `python3 tools/appendix_to_listening.py dreams/<file>-appendix.md`; [upload the `.txt`](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-i-add-content-to-elevenreader) | First 60 seconds clean; title, heading and numbers sound right |
 | 2 | **Listen section by section** | Add `--split`; upload `00-…` … `NN-…` | Each file stands alone; you can jump to §7 or §8 Part G |
 | 3 | **Fix a mispronounced term** | Add it to a JSON lexicon; rerun with `--lexicon` | Term is right on the first pass, not after five hours |
-| 4 | **Take it offline** | ElevenReader Ultra: Download for offline listening | 20 h/day, 150 h/month, stored 60 days |
+| 4 | **Take it offline** | [ElevenReader Ultra](https://elevenreader.io/pricing): [Download for offline listening](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-offline-downloads-work) | 20 h/day, 150 h/month, stored 60 days |
 | 5 | **Explain one bibliography entry** | In pi: `/explain-appendix dreams/<file>-appendix.md <question>` | Brief written under `dreams/companions/<slug>/`, cites §/Part |
 | 6 | **Work the math** | Ask pi to redo a worked example with your own numbers | Numbers on paper match the formula in §2 |
 | 7 | **Diagram a mechanism** | Ask for `.mmd` + `.svg` + alt text under `diagrams/` | SVG opens in mdBook; every number traced to a section |
@@ -33,20 +33,20 @@ Done when the first minute says “Appendix: The Overdue Estimate: Deep Dive and
 
 ## 1. What ElevenReader is and what it costs
 
-ElevenReader is ElevenLabs’ text-to-speech reading app: iPhone, iPad, Android, web at elevenreader.io, plus a Chrome extension. It is powered by Eleven v4, has 1,000+ voices and 90+ languages, syncs web and mobile, and plays up to 4.0x with bookmarks and a sleep timer. It is **not** an ebook store only — its job here is reading your own uploaded files.
+[ElevenReader](https://elevenreader.io/) is [ElevenLabs’ text-to-speech reading app](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/what-is-elevenreader): iPhone, iPad, Android, web at [elevenreader.io](https://elevenreader.io/), plus a [Chrome extension](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-does-the-elevenreader-chrome-extension-work). It is powered by [Eleven v4](https://elevenlabs.io/text-to-speech-api), has 1,000+ voices and 90+ languages, syncs web and mobile, and plays up to 4.0x with bookmarks and a sleep timer. It is **not** an ebook store only — its job here is reading your own uploaded files.
 
-### Facts that decide the workflow (checked 2026-12-24)
+### Facts that decide the workflow (checked 2026-12-24; [plans and pricing](https://elevenreader.io/pricing))
 
 | Fact | What it means for an appendix |
 |---|---|
-| Upload formats: `.epub`, `.pdf`, `.txt`, `.html`, `.docx` (help center); up to 500 pages | Use `.txt` from the converter. Do not rely on `.md`: the marketing page mentions Markdown, the help-center upload list does not. |
-| Importing or opening a document costs nothing; hours are spent on the **first Play** that generates audio | Edit and regenerate all you want before Play. Once generated, re-listening the same audio costs no hours. |
-| Free plan: 10 hours/month, 1,000+ voices, 4x speed, sync, bookmarks, sleep timer | The whole 33-appendix set is ~5.2 h at 1.0x — it fits free once, with ~4.8 h to spare. |
+| Upload formats: `.epub`, `.pdf`, `.txt`, `.html`, `.docx` ([help center](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-i-add-content-to-elevenreader)); [up to 500 pages](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/what-is-the-maximum-file-length-supported-in-elevenreader) | Use `.txt` from the converter. Do not rely on `.md`: the [marketing page](https://elevenreader.io/) mentions Markdown, the help-center upload list does not. |
+| [Importing or opening a document costs nothing](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-elevenreader-hours-work); hours are spent on the **first Play** that generates audio | Edit and regenerate all you want before Play. Once generated, re-listening the same audio costs no hours. |
+| [Free plan](https://elevenreader.io/pricing): 10 hours/month, 1,000+ voices, 4x speed, sync, bookmarks, sleep timer | The whole 33-appendix set is ~5.2 h at 1.0x — it fits free once, with ~4.8 h to spare. |
 | Hours are stated at 1.0x; faster playback consumes hours faster | Treat 2x as roughly double the hour cost. Listen at 1.0–1.25x when you care about the math; save 1.5–2x for prose passes. |
-| Ultra: $11/month or $99/year ($8.25/month annual), 3-day trial; 24 h/day cap at 1.0x; offline downloads 20 h/day and 150 h/month; custom voices; Character Voices; smarter imports that skip headers/footers | Buy only for offline walking, a custom narrator, or cleaner DOCX/HTML imports. Not needed to start. |
-| Ultra and free hours: purchased/plan hours expire after 12 months; free 10 h reset monthly; soonest-expiring used first | Don’t hoard hour packs. |
-| ElevenReader cannot export audio; audio stays in the app. Offline downloads last 60 days and are removed on sign-out | If you need MP3 files you own, that is ElevenLabs web/API, not Reader. |
-| ElevenReader plans are **separate** from ElevenLabs API plans | An ElevenLabs API subscription does not grant ElevenReader Ultra hours. |
+| [Ultra](https://elevenreader.io/pricing): $11/month or $99/year ($8.25/month annual), 3-day trial; 24 h/day cap at 1.0x; [offline downloads](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-offline-downloads-work) 20 h/day and 150 h/month; [custom voices](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-can-i-create-my-own-voices-in-elevenreader); [Character Voices](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-to-use-character-voices-in-elevenreader); smarter imports that skip headers/footers | Buy only for offline walking, a custom narrator, or cleaner DOCX/HTML imports. Not needed to start. |
+| [Ultra and free hours](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-elevenreader-hours-work): purchased/plan hours expire after 12 months; free 10 h reset monthly; soonest-expiring used first | Don’t hoard hour packs. |
+| [ElevenReader cannot export audio](https://elevenreader.io/pricing); audio stays in the app. [Offline downloads](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-offline-downloads-work) last 60 days and are removed on sign-out | If you need MP3 files you own, that is ElevenLabs web/API, not Reader. |
+| ElevenReader plans are **separate** from [ElevenLabs API plans](https://elevenlabs.io/pricing/api) | An ElevenLabs API subscription does not grant ElevenReader Ultra hours. |
 | ElevenReader Ultra cannot be shared across accounts | One listener, one account. |
 
 ### Cost for this corpus
@@ -59,11 +59,11 @@ Measured by running the converter over all 33 `dreams/*-appendix.md` files on 20
 | Spoken words after conversion | 46,941 | 4,650 |
 | Characters (what an API bills) | 300,363 | 30,593 |
 | Audio at 150 wpm, 1.0x | 5.2 h | 31.0 min |
-| ElevenReader Free (10 h/mo) | fits once at 1.0x | fits ~19 times |
-| ElevenLabs API, Eleven v4 at $0.08/1k chars | ~$24.03 | ~$2.45 |
+| [ElevenReader Free](https://elevenreader.io/pricing) (10 h/mo) | fits once at 1.0x | fits ~19 times |
+| [ElevenLabs API](https://elevenlabs.io/pricing/api), Eleven v4 at $0.08/1k chars | ~$24.03 | ~$2.45 |
 | ElevenLabs API, v4 Turbo at $0.04/1k chars | ~$12.01 | ~$1.22 |
 
-API prices read 2026-12-24, excluding tax; request limits are 10,000 characters for v4 and 40,000 for Flash/Turbo. ElevenReader is the cheap default; the API is only for exportable files or a non-Reader pipeline.
+API prices read 2026-12-24 on the [ElevenLabs API pricing page](https://elevenlabs.io/pricing/api), excluding tax; request limits are 10,000 characters for v4 and 40,000 for Flash/Turbo. ElevenReader is the cheap default; the API is only for exportable files or a non-Reader pipeline.
 
 ### Why not upload the raw `.md`?
 
@@ -73,16 +73,16 @@ Because it reads the markup out loud: “hash hash Section”, “asterisk aster
 
 | Tool | Fit for an appendix | Catch |
 |---|---|---|
-| **ElevenReader** | primary: faithful TTS of your converted script; sync, bookmarks, offline on Ultra | no export; hours; needs clean `.txt` for math/tables |
-| **ElevenLabs web/API** | MP3 you own and can play anywhere; same voices | per-character cost; separate plan; you manage chunks/char limits |
-| **NotebookLM Audio Overview** | two-host discussion for an overview of sources | generative, omits and paraphrases; never use it as the authoritative reading of the math |
-| **Local TTS (Piper, Kokoro, etc.)** | later, offline, fully owned | install and tune; a new loop; not needed now |
+| **[ElevenReader](https://elevenreader.io/)** | primary: faithful TTS of your converted script; sync, bookmarks, offline on Ultra | no export; hours; needs clean `.txt` for math/tables |
+| **[ElevenLabs web/API](https://elevenlabs.io/)** | MP3 you own and can play anywhere; same voices | per-character cost; separate plan; you manage chunks/char limits |
+| **[NotebookLM Audio Overview](https://notebooklm.google.com/)** | two-host discussion for an overview of sources | generative, omits and paraphrases; never use it as the authoritative reading of the math |
+| **Local TTS ([Piper](https://github.com/rhasspy/piper), [Kokoro](https://github.com/hexgrad/kokoro), etc.)** | later, offline, fully owned | install and tune; a new loop; not needed now |
 
 ---
 
 ## 2. Recipe: `Appendix.md` → speakable `.txt`
 
-The converter is `tools/appendix_to_listening.py`, Python 3 stdlib only, no installs. It was run against all 33 current appendices: zero residual raw LaTeX, dollar signs, pipes, Markdown bold markers or URLs.
+The converter is [`tools/appendix_to_listening.py`](https://github.com/MelonCave/meloncave.github.io/blob/main/tools/appendix_to_listening.py), Python 3 stdlib only, no installs. It was run against all 33 current appendices: zero residual raw LaTeX, dollar signs, pipes, Markdown bold markers or URLs.
 
 ```bash
 # one file (default)
@@ -148,11 +148,11 @@ Save as `tools/listening-lexicon.json`, rerun with `--lexicon`. Change one entry
 
 ### Upload and player settings
 
-1. Open elevenreader.io (or the iOS/Android app), sign in, tap **+**.
-2. **Upload a file** → choose the `.txt`. (Chrome extension: click the icon on a web page to import; useful for arXiv abstracts and the written appendix on GitHub.)
-3. Pick one narrator voice and keep it for the whole series. 1,000+ voices is a menu, not a decision to revisit weekly.
+1. Open [elevenreader.io](https://elevenreader.io/) (or the [iOS/Android app](https://elevenreader.io/)), sign in, tap **+**.
+2. [**Upload a file**](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-i-add-content-to-elevenreader) → choose the `.txt`. ([Chrome extension](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-does-the-elevenreader-chrome-extension-work): click the icon on a web page to import; useful for arXiv abstracts and the written appendix on GitHub.)
+3. Pick one narrator voice and keep it for the whole series. [1,000+ voices](https://elevenreader.io/) is a menu, not a decision to revisit weekly.
 4. Speed: 1.0–1.25x for math and worked examples; 1.5–2x only for narrative or bibliography sweeps.
-5. Bookmark before you pause; use the sleep timer for bedtime; Ultra users can download a section for a walk.
+5. Bookmark before you pause; use the sleep timer for bedtime; [Ultra](https://elevenreader.io/pricing) users can [download a section for a walk](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-offline-downloads-work).
 6. Never upload the same text again if you only want to re-listen — re-listening is free.
 
 ### Troubleshooting
@@ -161,10 +161,10 @@ Save as `tools/listening-lexicon.json`, rerun with `--lexicon`. Change one entry
 |---|---|---|
 | Reads “hash”, “asterisk”, “pipe”, “dollar” or a URL | Uploaded `.md` or missed math | Use the converter; run the `grep` gate; regenerate |
 | Reads “backslash frac” or “lambda” as letters | LaTeX not converted (new command) | Add it to the script’s tables or ask pi to patch `tools/appendix_to_listening.py` and rerun |
-| Upload rejected | Unsupported format, password, or over 500 pages | Export to `.txt`/`.docx`; remove password; split by section |
+| Upload rejected | Unsupported format, password, or [over 500 pages](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/what-is-the-maximum-file-length-supported-in-elevenreader) | Export to `.txt`/`.docx`; remove password; split by section |
 | Hours vanished fast | Listening at 2x+ or regenerating edited files | Check speed; edit the source once; keep the free 10 h at 1.0x for first passes |
-| No audio file to download | ElevenReader does not export audio | Use ElevenLabs web/API if you need MP3s |
-| Offline download expired | 60-day storage window | Renew before it expires; Ultra required |
+| No audio file to download | [ElevenReader does not export audio](https://elevenreader.io/pricing) | Use [ElevenLabs web/API](https://elevenlabs.io/) if you need MP3s |
+| Offline download expired | [60-day storage window](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-offline-downloads-work) | Renew before it expires; Ultra required |
 | Scanned PDF reads strangely | No selectable text / OCR | Not an issue for generated appendices; use text export |
 
 ---
@@ -184,7 +184,7 @@ One rule keeps this honest: if a sentence took two listens to understand, it is 
 
 ---
 
-## 4. The agentic explanation system: herdr + pi, DIY
+## 4. The agentic explanation system: [herdr](https://herdr.dev/) + [pi](https://pi.dev/), DIY
 
 The appendix is a library; the listener gets the tour; the agent is the librarian who can pull one book, work the sums, draw the diagram and check the citation. There is no app to build. It is the repo, pi sessions, herdr tabs and plain files.
 
@@ -224,7 +224,7 @@ In the pi session, the project templates are already there:
 /listen-appendix dreams/2026-12-23-the-overdue-estimate-appendix.md --split
 ```
 
-Project templates live in `.pi/prompts/` (load after project trust is granted; `/reload` after editing in a live session).
+Project templates live in [`.pi/prompts/`](https://github.com/MelonCave/meloncave.github.io/tree/main/.pi/prompts) — [`explain-appendix.md`](https://github.com/MelonCave/meloncave.github.io/blob/main/.pi/prompts/explain-appendix.md) and [`listen-appendix.md`](https://github.com/MelonCave/meloncave.github.io/blob/main/.pi/prompts/listen-appendix.md) (load after project trust is granted; `/reload` after editing in a live session).
 
 ### Diagram rules for this machine
 
@@ -232,15 +232,15 @@ Checked 2026-12-24: `graphviz` (`dot`/`neato`), `mmdc` (Mermaid CLI) and `matplo
 
 | Need | Write | Where it renders | Rule |
 |---|---|---|---|
-| Flow, fault tree, causal loop, ACH matrix | **SVG** generated by pi with Python stdlib or hand-written, plus alt text | mdBook, GitHub, browser, anywhere | Default for the book; every number labeled with its section |
-| Quick web diagram | **Mermaid** fenced block (`.mmd` source kept) | GitHub renders it; the current mdBook build has no Mermaid renderer | Keep source and SVG side by side if it must appear in the book |
+| Flow, fault tree, causal loop, ACH matrix | **SVG** generated by pi with Python stdlib or hand-written, plus alt text | [mdBook](https://rust-lang.github.io/mdBook/), GitHub, browser, anywhere | Default for the book; every number labeled with its section |
+| Quick web diagram | **[Mermaid](https://mermaid.js.org/)** fenced block (`.mmd` source kept) | GitHub renders it; the current mdBook build has no Mermaid renderer | Keep source and SVG side by side if it must appear in the book |
 | Terminal sketch | ASCII/Unicode code block | terminal, mdBook, GitHub | Fastest; good for a 5-node sketch before a real diagram |
 
 A diagram that has no numbers, labels or cited source is decoration. Reject it.
 
 ### Two worked prompts
 
-**Explain one bibliography entry** (target: `dreams/companions/2026-12-23-the-overdue-estimate-appendix/paleka-2025-pitfalls.md`):
+**Explain one bibliography entry** ([Paleka et al. (2025) on arXiv](https://arxiv.org/abs/2506.00723); target: `dreams/companions/2026-12-23-the-overdue-estimate-appendix/paleka-2025-pitfalls.md`):
 
 ```text
 /explain-appendix dreams/2026-12-23-the-overdue-estimate-appendix.md
@@ -299,7 +299,7 @@ A skeleton to paste at the end of a new appendix:
 **Verify:** re-check every URL and arXiv ID as of YYYY-MM-DD; write `verification-YYYY-MM-DD.md`.
 ```
 
-This convention is now in `src/dream-stories-template.md` for the next appendix.
+This convention is now in [src/dream-stories-template.md](dream-stories-template.md) for the next appendix.
 
 ---
 
@@ -317,9 +317,9 @@ Sabbath is Sabbath. Do not build the whole system in one sitting; build the loop
 
 ## 7. Limits and open questions
 
-- **What was run:** converter tested on all 33 `dreams/*-appendix.md` files on 2026-12-24; zero residual checks; word/character/hour/cost numbers above measured from those outputs. `mdbook`, `herdr`, `pi`, Python 3.14 present; `dot`, `mmdc`, `matplotlib` absent.
-- **What was read:** ElevenReader help-center pages and pricing (elevenreader.io/pricing, elevenlabs.io/docs/help-center/.../elevenreader), ElevenLabs API pricing page, all read 2026-12-24. Prices, limits and voice catalogs change; re-check before buying or quoting a number.
-- **Open:** whether the web uploader accepts `.md` directly (marketing says Markdown, help center lists five formats) — use `.txt` and don’t depend on it. Whether a per-document pronunciation lexicon appears in ElevenReader — none documented; our lexicon lives in the converter.
+- **What was run:** converter tested on all 33 `dreams/*-appendix.md` files on 2026-12-24; zero residual checks; word/character/hour/cost numbers above measured from those outputs. [mdBook](https://rust-lang.github.io/mdBook/), [herdr](https://herdr.dev/), [pi](https://pi.dev/), Python 3.14 present; `dot`, `mmdc`, `matplotlib` absent.
+- **What was read:** [ElevenReader help-center pages](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader) and [pricing](https://elevenreader.io/pricing), [ElevenLabs API pricing](https://elevenlabs.io/pricing/api), all read 2026-12-24. Prices, limits and voice catalogs change; re-check before buying or quoting a number.
+- **Open:** whether the web uploader accepts `.md` directly ([marketing page](https://elevenreader.io/) says Markdown, [help center](https://elevenlabs.io/docs/help-center/product/mobile-apps/elevenreader/how-to-guides-for-elevenreader/how-do-i-add-content-to-elevenreader) lists five formats) — use `.txt` and don’t depend on it. Whether a per-document pronunciation lexicon appears in ElevenReader — none documented; our lexicon lives in the [converter](https://github.com/MelonCave/meloncave.github.io/blob/main/tools/appendix_to_listening.py).
 - **The library is written:** the 33 appendices are source-of-truth Markdown; audio and companion briefs are derived. If an agent learns something that belongs in the appendix, patch the appendix and regenerate; do not leave the lesson in a chat log.
 
 **Sources (read 2026-12-24):**

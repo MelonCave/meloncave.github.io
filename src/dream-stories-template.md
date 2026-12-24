@@ -161,7 +161,7 @@ The newer narrations are written as two files per dream: `dreams/YYYY-MM-DD-slug
 
 ## Appendix listening and agent-companion conventions (2026-12-24)
 
-Full cookbook: [`src/appendix-listening-cookbook.md`](appendix-listening-cookbook.md). Every appendix is both a written library and a source for ElevenReader audio plus a pi explanation session. Keep these conventions so one converter and one agent serve all of them:
+Full cookbook: [`src/appendix-listening-cookbook.md`](appendix-listening-cookbook.md). Every appendix is both a written library and a source for [ElevenReader](https://elevenreader.io/) audio plus a [pi](https://pi.dev/) explanation session. Keep these conventions so one converter and one agent serve all of them:
 
 | Element | Rule |
 |---|---|
@@ -190,7 +190,7 @@ Skeleton to append to a new appendix:
 **Verify:** re-check every URL and arXiv ID as of YYYY-MM-DD; write `verification-YYYY-MM-DD.md`.
 ```
 
-Convert and listen with `python3 tools/appendix_to_listening.py dreams/<date>-<slug>-appendix.md [--split]`; do not hand-edit the derived `.txt`.
+Convert and listen with [`tools/appendix_to_listening.py`](https://github.com/MelonCave/meloncave.github.io/blob/main/tools/appendix_to_listening.py) — `python3 tools/appendix_to_listening.py dreams/<date>-<slug>-appendix.md [--split]`; do not hand-edit the derived `.txt`.
 
 ---
 
