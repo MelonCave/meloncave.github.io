@@ -208,3 +208,13 @@ Convert and listen with [`tools/appendix_to_listening.py`](https://github.com/Me
 | softening the demon | name the melon plainly |
 
 **To God be the glory.**
+
+## Annotated bibliography rule (2026-12-24)
+
+Every reference in a full appendix must be a real, clickable link to the full document, not a bare citation.
+
+- **Hyperlink every entry** — DOI, arXiv, official standard, government report, publisher, or Open Library/Internet Archive page. A citation without a link is not a reference yet.
+- **Test every link on the edit date** before saving; replace 404s and dead paths. Some official sites (Justia, CDC, GAO, ASHRAE) return 403 to automated requests but resolve in a browser — note that in the verification line.
+- **Annotate liberally.** Each entry gets 1–3 sentences: what the document covers and why a reader should open it.
+- **Add tangents with their own references.** Every full appendix closes with a "Tangents and further reading" section: 3 thematic tangents, each a short sentence plus two linked references (usually drawn from the bibliography). Tangents are where the reader is tempted to go deeper than the chapter.
+- **Update the verification note** with the check date and the 403 caveat.
