@@ -115,6 +115,66 @@
 - [Dream 96 -- The Feedback Loop That Sang](dreams/2026-12-23-the-feedback-loop-that-sang.md)
   - [Appendix: the full annotated bibliography](dreams/2026-12-23-the-feedback-loop-that-sang-appendix.md)
 
+- [Dream 3 -- The Analyst Who Kept the Hypothesis](dreams/2026-12-24-the-analyst-who-kept-the-hypothesis.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-analyst-who-kept-the-hypothesis-appendix.md)
+
+- [Dream 5 -- The Calendar of the Coup](dreams/2026-12-24-the-calendar-of-the-coup.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-calendar-of-the-coup-appendix.md)
+
+- [Dream 14 -- The Orphan Part](dreams/2026-12-24-the-orphan-part.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-orphan-part-appendix.md)
+
+- [Dream 17 -- The Requirement that Was a Preference](dreams/2026-12-24-the-requirement-that-was-a-preference.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-requirement-that-was-a-preference-appendix.md)
+
+- [Dream 21 -- The Meeting That Invented Nothing](dreams/2026-12-24-the-meeting-that-invented-nothing.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-meeting-that-invented-nothing-appendix.md)
+
+- [Dream 25 -- The Infringer in the Supply Chain](dreams/2026-12-24-the-infringer-in-the-supply-chain.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-infringer-in-the-supply-chain-appendix.md)
+
+- [Dream 35 -- The Patent That Covered the Math](dreams/2026-12-24-the-patent-that-covered-the-math.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-patent-that-covered-the-math-appendix.md)
+
+- [Dream 40 -- The Patent Portfolio Nobody Found](dreams/2026-12-24-the-patent-portfolio-nobody-found.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-patent-portfolio-nobody-found-appendix.md)
+
+- [Dream 41 -- The Failure That Had No Mode](dreams/2026-12-24-the-failure-that-had-no-mode.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-failure-that-had-no-mode-appendix.md)
+
+- [Dream 48 -- The Test That Passed Because It Was Wrong](dreams/2026-12-24-the-test-that-passed-because-it-was-wrong.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-test-that-passed-because-it-was-wrong-appendix.md)
+
+- [Dream 52 -- The What-If That Had No Number](dreams/2026-12-24-the-what-if-that-had-no-number.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-what-if-that-had-no-number-appendix.md)
+
+- [Dream 55 -- The Experiment That Proved What It Assumed](dreams/2026-12-24-the-experiment-that-proved-what-it-assumed.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-experiment-that-proved-what-it-assumed-appendix.md)
+
+- [Dream 63 -- The Mold That Cost a Draft](dreams/2026-12-24-the-mold-that-cost-a-draft.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-mold-that-cost-a-draft-appendix.md)
+
+- [Dream 66 -- The Surface That Was Too Smooth](dreams/2026-12-24-the-surface-that-was-too-smooth.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-surface-that-was-too-smooth-appendix.md)
+
+- [Dream 72 -- The Circuit That Grounded Itself](dreams/2026-12-24-the-circuit-that-grounded-itself.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-circuit-that-grounded-itself-appendix.md)
+
+- [Dream 76 -- The Gear That Was in a Hurry](dreams/2026-12-24-the-gear-that-was-in-a-hurry.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-gear-that-was-in-a-hurry-appendix.md)
+
+- [Dream 82 -- The Footing That Sat on Fill](dreams/2026-12-24-the-footing-that-sat-on-fill.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-footing-that-sat-on-fill-appendix.md)
+
+- [Dream 85 -- The Drain That Ran Uphill](dreams/2026-12-24-the-drain-that-ran-uphill.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-drain-that-ran-uphill-appendix.md)
+
+- [Dream 95 -- The Diminishing Returns That Looked Like Growth](dreams/2026-12-24-the-diminishing-returns-that-looked-like-growth.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-diminishing-returns-that-looked-like-growth-appendix.md)
+
+- [Dream 100 -- The Probability That Was a Story](dreams/2026-12-24-the-probability-that-was-a-story.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-probability-that-was-a-story-appendix.md)
+
 # Lyrics
 
 - [Ten songs based on the Christmas story, an Estimate Of What Was Wasted](2026-12-22-ten-estimates-of-what-was-wasted.md)
