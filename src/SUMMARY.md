@@ -175,6 +175,153 @@
 - [Dream 100 -- The Probability That Was a Story](dreams/2026-12-24-the-probability-that-was-a-story.md)
   - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-probability-that-was-a-story-appendix.md)
 
+- [Dream 6 -- The Interpreter's Three Words](dreams/2026-12-24-the-interpreter-s-three-words.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-interpreter-s-three-words-appendix.md)
+
+- [Dream 8 -- The Dossier and the Man](dreams/2026-12-24-the-dossier-and-the-man.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-dossier-and-the-man-appendix.md)
+
+- [Dream 9 -- The Unaudited Ledger](dreams/2026-12-24-the-unaudited-ledger.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-unaudited-ledger-appendix.md)
+
+- [Dream 10 -- The Room Where the Answer Was Already Decided](dreams/2026-12-24-the-room-where-the-answer-was-already-decided.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-room-where-the-answer-was-already-decided-appendix.md)
+
+- [Dream 15 -- The Evaluator's Pen](dreams/2026-12-24-the-evaluator-s-pen.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-evaluator-s-pen-appendix.md)
+
+- [Dream 16 -- The Audit That Came with a Calculator](dreams/2026-12-24-the-audit-that-came-with-a-calculator.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-audit-that-came-with-a-calculator-appendix.md)
+
+- [Dream 18 -- The Invoice from the Future](dreams/2026-12-24-the-invoice-from-the-future.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-invoice-from-the-future-appendix.md)
+
+- [Dream 19 -- The Small Business Set-Aside](dreams/2026-12-24-the-small-business-set-aside.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-small-business-set-aside-appendix.md)
+
+- [Dream 20 -- The Depo and the Data Rights](dreams/2026-12-24-the-depo-and-the-data-rights.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-depo-and-the-data-rights-appendix.md)
+
+- [Dream 22 -- The Patent That Was Obvious](dreams/2026-12-24-the-patent-that-was-obvious.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-patent-that-was-obvious-appendix.md)
+
+- [Dream 23 -- The Claim With No Anchor](dreams/2026-12-24-the-claim-with-no-anchor.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-claim-with-no-anchor-appendix.md)
+
+- [Dream 24 -- The Prior Art In the Drawer](dreams/2026-12-24-the-prior-art-in-the-drawer.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-prior-art-in-the-drawer-appendix.md)
+
+- [Dream 26 -- The Trade Secret in the Weight](dreams/2026-12-24-the-trade-secret-in-the-weight.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-trade-secret-in-the-weight-appendix.md)
+
+- [Dream 27 -- The Obvious Next Step](dreams/2026-12-24-the-obvious-next-step.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-obvious-next-step-appendix.md)
+
+- [Dream 32 -- The Design Patent on a Spoon](dreams/2026-12-24-the-design-patent-on-a-spoon.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-design-patent-on-a-spoon-appendix.md)
+
+- [Dream 34 -- The Copyright on the Spec Sheet](dreams/2026-12-24-the-copyright-on-the-spec-sheet.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-copyright-on-the-spec-sheet-appendix.md)
+
+- [Dream 36 -- The Provisional That Was Too Provisional](dreams/2026-12-24-the-provisional-that-was-too-provisional.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-provisional-that-was-too-provisional-appendix.md)
+
+- [Dream 37 -- The Infringement Chart with One Row](dreams/2026-12-24-the-infringement-chart-with-one-row.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-infringement-chart-with-one-row-appendix.md)
+
+- [Dream 38 -- The License That Wrote Its Own Terms](dreams/2026-12-24-the-license-that-wrote-its-own-terms.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-license-that-wrote-its-own-terms-appendix.md)
+
+- [Dream 43 -- The Halt Without a Hass](dreams/2026-12-24-the-halt-without-a-hass.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-halt-without-a-hass-appendix.md)
+
+- [Dream 46 -- The Redundancy That Added a Failure](dreams/2026-12-24-the-redundancy-that-added-a-failure.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-redundancy-that-added-a-failure-appendix.md)
+
+- [Dream 47 -- The Vendor's FMEA Was a Brochure](dreams/2026-12-24-the-vendor-s-fmea-was-a-brochure.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-vendor-s-fmea-was-a-brochure-appendix.md)
+
+- [Dream 49 -- The FMEA That Nobody Reopened](dreams/2026-12-24-the-fmea-that-nobody-reopened.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-fmea-that-nobody-reopened-appendix.md)
+
+- [Dream 50 -- The Two Failures That Were One](dreams/2026-12-24-the-two-failures-that-were-one.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-two-failures-that-were-one-appendix.md)
+
+- [Dream 53 -- The Scenario That Had a Wrong Map](dreams/2026-12-24-the-scenario-that-had-a-wrong-map.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-scenario-that-had-a-wrong-map-appendix.md)
+
+- [Dream 56 -- The Map Room with No Adversary](dreams/2026-12-24-the-map-room-with-no-adversary.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-map-room-with-no-adversary-appendix.md)
+
+- [Dream 57 -- The Second-Order What-If](dreams/2026-12-24-the-second-order-what-if.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-second-order-what-if-appendix.md)
+
+- [Dream 58 -- The Tabletop with No Dice](dreams/2026-12-24-the-tabletop-with-no-dice.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-tabletop-with-no-dice-appendix.md)
+
+- [Dream 59 -- The Honest Broker's Question](dreams/2026-12-24-the-honest-broker-s-question.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-honest-broker-s-question-appendix.md)
+
+- [Dream 61 -- The Part That Could Not Be Machined](dreams/2026-12-24-the-part-that-could-not-be-machined.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-part-that-could-not-be-machined-appendix.md)
+
+- [Dream 62 -- The Weld That Pulled](dreams/2026-12-24-the-weld-that-pulled.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-weld-that-pulled-appendix.md)
+
+- [Dream 67 -- The Line That Ran Out of Parts](dreams/2026-12-24-the-line-that-ran-out-of-parts.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-line-that-ran-out-of-parts-appendix.md)
+
+- [Dream 69 -- The Drawing That Had No Revision](dreams/2026-12-24-the-drawing-that-had-no-revision.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-drawing-that-had-no-revision-appendix.md)
+
+- [Dream 70 -- The Supplier Who Was the Only One](dreams/2026-12-24-the-supplier-who-was-the-only-one.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-supplier-who-was-the-only-one-appendix.md)
+
+- [Dream 71 -- The Motor That Was Too Small](dreams/2026-12-24-the-motor-that-was-too-small.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-motor-that-was-too-small-appendix.md)
+
+- [Dream 73 -- The Valve That Would Not Open](dreams/2026-12-24-the-valve-that-would-not-open.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-valve-that-would-not-open-appendix.md)
+
+- [Dream 75 -- The Truck That Would Not Brake](dreams/2026-12-24-the-truck-that-would-not-brake.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-truck-that-would-not-brake-appendix.md)
+
+- [Dream 77 -- The Wire That Glowed in the Wrong Place](dreams/2026-12-24-the-wire-that-glowed-in-the-wrong-place.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-wire-that-glowed-in-the-wrong-place-appendix.md)
+
+- [Dream 78 -- The Foam That Held the Heat](dreams/2026-12-24-the-foam-that-held-the-heat.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-foam-that-held-the-heat-appendix.md)
+
+- [Dream 86 -- The Septic That Smelled in August](dreams/2026-12-24-the-septic-that-smelled-in-august.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-septic-that-smelled-in-august-appendix.md)
+
+- [Dream 87 -- The Ladder That Had One More Rung](dreams/2026-12-24-the-ladder-that-had-one-more-rung.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-ladder-that-had-one-more-rung-appendix.md)
+
+- [Dream 88 -- The Window That Leaked in a Wind](dreams/2026-12-24-the-window-that-leaked-in-a-wind.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-window-that-leaked-in-a-wind-appendix.md)
+
+- [Dream 89 -- The Trench That Collapsed](dreams/2026-12-24-the-trench-that-collapsed.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-trench-that-collapsed-appendix.md)
+
+- [Dream 90 -- The Bearing That Was Not on the Drawing](dreams/2026-12-24-the-bearing-that-was-not-on-the-drawing.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-bearing-that-was-not-on-the-drawing-appendix.md)
+
+- [Dream 91 -- The Estimate That Started with a Guess](dreams/2026-12-24-the-estimate-that-started-with-a-guess.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-estimate-that-started-with-a-guess-appendix.md)
+
+- [Dream 93 -- The Measurement That Measured the Meter](dreams/2026-12-24-the-measurement-that-measured-the-meter.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-measurement-that-measured-the-meter-appendix.md)
+
+- [Dream 97 -- The Model That Fit the Data and Nothing Else](dreams/2026-12-24-the-model-that-fit-the-data-and-nothing-else.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-model-that-fit-the-data-and-nothing-else-appendix.md)
+
+- [Dream 98 -- The Load That Shared Itself](dreams/2026-12-24-the-load-that-shared-itself.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-load-that-shared-itself-appendix.md)
+
+- [Dream 99 -- The Signal That Was Only the Medium](dreams/2026-12-24-the-signal-that-was-only-the-medium.md)
+  - [Appendix: the full annotated bibliography](dreams/2026-12-24-the-signal-that-was-only-the-medium-appendix.md)
+
 # Lyrics
 
 - [Ten songs based on the Christmas story, an Estimate Of What Was Wasted](2026-12-22-ten-estimates-of-what-was-wasted.md)
