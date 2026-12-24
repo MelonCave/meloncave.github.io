@@ -1,6 +1,6 @@
 # MELON CAVE
 
-**NEWSFLASH — START BY UNDERSTANDING HOW TO READ OR LISTEN TO THIS MATERIAL.** The written page is one view; the same Markdown becomes an ElevenReader narration for the walk and a companion brief or diagram for pi to explain at the desk. Before anything else, open [The Appendix Listening Cookbook](docs/plans/appendix-listening-cookbook.md): the converter, the ElevenReader recipe, the costs, and the herdr + pi loop that turns an annotated bibliography into an explanation session. **THINK about better ways to READ or LISTEN to this material — possibly agentic ways** — because the method is part of the material, and the library is bigger than the page.
+**NEWSFLASH — START BY UNDERSTANDING HOW TO READ OR LISTEN TO THIS MATERIAL.** The written page is one view; the same Markdown becomes an ElevenReader narration for the walk and a companion brief or diagram for pi to explain at the desk. Before anything else, open [The Appendix Listening Cookbook](src/appendix-listening-cookbook.md): the converter, the ElevenReader recipe, the costs, and the herdr + pi loop that turns an annotated bibliography into an explanation session. **THINK about better ways to READ or LISTEN to this material — possibly agentic ways** — because the method is part of the material, and the library is bigger than the page.
 
 ... *caving in the melons of the demons driving the bad habits of being yourself.*
 
@@ -13,7 +13,7 @@ Forward only: no funerals, no gravesites, no reunions, no year-in-review. Gratit
 ## Three doors
 
 - **[The spine](src/Manifesto.md)** — what this is for, and why. [Read the book](https://meloncave.github.io/).
-- **[The machine](docs/plans/2027-agentic-development.md)** — pi, herdr, one workspace, nine tabs.
+- **[The machine](src/navigation-strategies.md)** — pi, herdr, one workspace, nine tabs.
 - **[The hymns](lyrics/)** — dub-poetry and style prompts to riff on.
 
 ## Build

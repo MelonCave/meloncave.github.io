@@ -1,1 +1,1 @@
-../docs/plans/dream-stories-100.md
+../src/dream-stories-100.md

@@ -1,6 +1,6 @@
 # Melon Cave dream stories
 
-*Template: [docs/plans/dream-stories-template.md](../docs/plans/dream-stories-template.md). One story = one dream = one fountainhead.*
+*Template: [src/dream-stories-template.md](../src/dream-stories-template.md). One story = one dream = one fountainhead.*
 
 | # | Date | Title | Demon named | Fountainhead | Proof |
 |---|---|---|---|---|---|

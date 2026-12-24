@@ -161,7 +161,7 @@ The newer narrations are written as two files per dream: `dreams/YYYY-MM-DD-slug
 
 ## Appendix listening and agent-companion conventions (2026-12-24)
 
-Full cookbook: [`docs/plans/appendix-listening-cookbook.md`](appendix-listening-cookbook.md). Every appendix is both a written library and a source for ElevenReader audio plus a pi explanation session. Keep these conventions so one converter and one agent serve all of them:
+Full cookbook: [`src/appendix-listening-cookbook.md`](appendix-listening-cookbook.md). Every appendix is both a written library and a source for ElevenReader audio plus a pi explanation session. Keep these conventions so one converter and one agent serve all of them:
 
 | Element | Rule |
 |---|---|

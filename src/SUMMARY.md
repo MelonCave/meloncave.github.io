@@ -10,8 +10,15 @@
 
   - [A List of Candidate Narratives](dreams/dream-stories-100.md)
 
+  - [Melon Cave dream stories — the template](dream-stories-template.md)
+
   - [Dream 0 (the work-in-progress template for two-part narratives) -- The Shoe](dreams/2026-12-22-the-shoe.md)
     - [Appendix: shoe construction](dreams/2026-12-22-the-shoe-appendix.md)
+
+# The Machine
+
+- [Navigating this content: five strategies and one multiplexer](navigation-strategies.md)
+- [Agentic management lessons learned](agentic-mgmt-lessons-learnedv2.md)
 
 # Narratives
 

@@ -25,7 +25,7 @@ Tested on this machine, not remembered.
 | Fact | Result |
 |---|---|
 | Chapters must resolve **inside** the source directory | a summary pointing at `../README.md` is **accepted, exits 0, and silently builds a book with no first chapter** |
-| `{{#include ../file.md}}` from **outside** the source directory | **works**, including line ranges (`:1:3`) |
+| `\{{#include ../file.md}}` from **outside** the source directory | **works**, including line ranges (`:1:3`) |
 | A file **symlink** inside `src/` | works |
 | A **directory** symlink inside `src/` | works |
 | `src = "."` to make the repo root the source | copies `.git`, `book/` and `lyrics/` into the output — **337 MB of book** |
@@ -51,7 +51,7 @@ Move each day's 52 rows to `data/mon.md` … and have every view **include** the
 ```markdown
 ## Monday — economics, auctions, markets
 
-{{#include ../data/mon.md}}
+\{{#include ../data/mon.md}}
 ```
 
 - **Fixes:** the duplication, completely. One table, six views: public book, ops book, day page, README, and the pane's own header.
