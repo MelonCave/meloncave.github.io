@@ -67,3 +67,6 @@ target/
 
 # built site: generated in CI, never committed
 book/
+
+# derived listening scripts (regenerate from the appendix; source of truth is dreams/*.md)
+listening/

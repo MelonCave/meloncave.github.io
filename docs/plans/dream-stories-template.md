@@ -159,6 +159,41 @@ The newer narrations are written as two files per dream: `dreams/YYYY-MM-DD-slug
 
 ---
 
+## Appendix listening and agent-companion conventions (2026-12-24)
+
+Full cookbook: [`docs/plans/appendix-listening-cookbook.md`](appendix-listening-cookbook.md). Every appendix is both a written library and a source for ElevenReader audio plus a pi explanation session. Keep these conventions so one converter and one agent serve all of them:
+
+| Element | Rule |
+|---|---|
+| Stable numbering | Keep `## 1.` … and bibliography `### A.` … stable; refer to “§2”, “§8 Part G” |
+| Listening card | One bold line under the title: `**Listen first:** §N and §M; ~N min; the habit is …` |
+| Notation table | `| Symbol | Say | Meaning |` for every symbol used (σ, λ, ρ, $\bar o$, …) |
+| Bibliography schema | One bullet per entry: `**Authors, *Title* (Year).** [link]. One or two sentences: claim, why it matters, what to check.` No nested bullets |
+| Agent companion block | Closing section: 5–10 questions to ask the agent, 3 diagram specs, 1 verification task with a date |
+| Plain Markdown | Inline `$…$` math, 3–4 column tables, links in `[label](url)` form, no raw HTML, no display-math blocks |
+| Links dated | Keep the `checked on YYYY-MM-DD` line and the live-list section |
+| No baked audio | Audio `.txt`, SVGs and companion briefs are derived; live in `listening/` (gitignored) or `dreams/companions/<stem>/`, never inside the appendix |
+
+Skeleton to append to a new appendix:
+
+```markdown
+## 12. Agent companion
+
+**Ask the agent:**
+1. Redo the worked example in §2 with <new numbers>; show every line.
+2. Explain <key paper> in §8 Part X at three levels; what would change your mind?
+3. Draw <mechanism> as an SVG with the numbers from §N.
+4. Quiz me on §N: ten questions, answers, pass mark 8/10.
+
+**Diagram specs:** <three one-line specs, each naming the section and the numbers>.
+
+**Verify:** re-check every URL and arXiv ID as of YYYY-MM-DD; write `verification-YYYY-MM-DD.md`.
+```
+
+Convert and listen with `python3 tools/appendix_to_listening.py dreams/<date>-<slug>-appendix.md [--split]`; do not hand-edit the derived `.txt`.
+
+---
+
 ## Never
 
 | Failure | Fix |
