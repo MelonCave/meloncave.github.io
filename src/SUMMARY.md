@@ -2,6 +2,10 @@
 
 [MELON CAVE](Manifesto.md)
 
+# Read or Listen [START HERE]
+
+- [The Appendix Listening Cookbook](appendix-listening-cookbook.md)
+
 # Writing Process [Under Development]
 
   - [A List of Candidate Narratives](dreams/dream-stories-100.md)
