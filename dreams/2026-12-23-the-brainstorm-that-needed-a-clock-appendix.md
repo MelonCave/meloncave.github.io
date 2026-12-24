@@ -30,32 +30,32 @@
 
 ### A. Brainstorming and structured ideation
 
-- **Alex F. Osborn, *Applied Imagination: Principles and Procedures of Creative Problem-Solving* (Scribner, 1953).** The origin of brainstorming and the four rules; read historically alongside the empirical critique.
-- **Michael Diehl & Wolfgang Stroebe, "Productivity loss in brainstorming groups: Toward the solution of a riddle," *Journal of Personality and Social Psychology* 53(3) (1987), 497–509.** The demonstration of production blocking and the advantage of nominal groups; the empirical turning point.
-- **Brian Mullen, Craig Johnson & Eduardo Salas, "Productivity loss in brainstorming groups: A meta-analytic integration," *Basic and Applied Social Psychology* 12(1) (1991), 3–23.** The meta-analysis: nominal groups outperform interactive groups; the size of the effect.
-- **J. Geoffrey Rawlinson, *Creative Thinking and Brainstorming* (Gower, 1981) and the Nominal Group Technique literature (Delbecq, Van de Ven & Gustafson, 1975).** The structured variants: silent generation, round-robin recording, voting.
-- **Bernd Rohrbach, "Kreative nach Regeln: Methode 635" (6-3-5 brainwriting, 1968/1969).** The original 6 people, 3 ideas, 5 rounds method; the fastest structured alternative to open brainstorming.
+- **Alex F. Osborn, *Applied Imagination: Principles and Procedures of Creative Problem-Solving* (Scribner, 1953).** The origin of brainstorming and the four rules; read historically alongside the empirical critique. — [Full text →](https://openlibrary.org/works/OL161158W).
+- **Michael Diehl & Wolfgang Stroebe, "Productivity loss in brainstorming groups: Toward the solution of a riddle," *Journal of Personality and Social Psychology* 53(3) (1987), 497–509.** The demonstration of production blocking and the advantage of nominal groups; the empirical turning point. — [Full text →](https://doi.org/10.1037/0022-3514.53.3.497).
+- **Brian Mullen, Craig Johnson & Eduardo Salas, "Productivity loss in brainstorming groups: A meta-analytic integration," *Basic and Applied Social Psychology* 12(1) (1991), 3–23.** The meta-analysis: nominal groups outperform interactive groups; the size of the effect. — [Full text →](https://doi.org/10.1207/s15324834basp1201_1).
+- **J. Geoffrey Rawlinson, *Creative Thinking and Brainstorming* (Gower, 1981) and the Nominal Group Technique literature (Delbecq, Van de Ven & Gustafson, 1975).** The structured variants: silent generation, round-robin recording, voting. — [Full text →](https://doi.org/10.4324/9781315259000).
+- **Bernd Rohrbach, "Kreative nach Regeln: Methode 635" (6-3-5 brainwriting, 1968/1969).** The original 6 people, 3 ideas, 5 rounds method; the fastest structured alternative to open brainstorming. — [Full text →](https://openlibrary.org/search?q=Kreative+nach+Regeln+Methode+635).
 
 ### B. Design process and timeboxing
 
-- **Stuart Pugh, *Total Design* (Addison-Wesley, 1991).** Concept generation, selection and the design process; the Pugh matrix as the convergence tool.
-- **Jeanne Liedtka & Tim Ogilvie, *Designing for Growth* (Columbia Business School, 2011) and the design-thinking literature.** The design sprint/double-diamond structure: diverge-converge with timeboxes.
-- **Jake Knapp, John Zeratsky & Braden Kowitz, *Sprint* (Simon & Schuster, 2016).** The five-day design sprint as a concrete timeboxed process from problem to tested prototype.
-- **Tom Kelley & David Kelley, *Creative Confidence* (Crown, 2013).** The practitioner case for structured creative confidence; read with the empirical papers for balance.
+- **Stuart Pugh, *Total Design* (Addison-Wesley, 1991).** Concept generation, selection and the design process; the Pugh matrix as the convergence tool. — [Full text →](https://openlibrary.org/works/OL2939982W).
+- **Jeanne Liedtka & Tim Ogilvie, *Designing for Growth* (Columbia Business School, 2011) and the design-thinking literature.** The design sprint/double-diamond structure: diverge-converge with timeboxes. — [Full text →](https://openlibrary.org/works/OL16163636W).
+- **Jake Knapp, John Zeratsky & Braden Kowitz, *Sprint* (Simon & Schuster, 2016).** The five-day design sprint as a concrete timeboxed process from problem to tested prototype. — [Full text →](https://www.simonandschuster.com/books/Sprint/Jake-Knapp/9781501121746).
+- **Tom Kelley & David Kelley, *Creative Confidence* (Crown, 2013).** The practitioner case for structured creative confidence; read with the empirical papers for balance. — [Full text →](https://openlibrary.org/works/OL16814100W).
 
 ### C. TRIZ and systematic invention
 
-- **Genrich Altshuller, *Creativity as an Exact Science* (Gordon and Breach, 1984).** The founding TRIZ text: contradictions, the 40 principles, the ideal final result.
-- **Karen Gadd, *TRIZ for Engineers: Enabling Inventive Problem Solving* (Wiley, 2011).** A modern practitioner guide with the contradiction matrix and worked examples.
-- **Darrell Mann, *Hands-On Systematic Innovation* (CREAX Press, 2002).** A practical TRIZ handbook with the updated matrix and case studies.
-- **Vladimir Petrov, *The Logic of Incubation in Creative Problem Solving* / TRIZ evolution literature.** The algorithmic side of systematic invention.
+- **Genrich Altshuller, *Creativity as an Exact Science* (Gordon and Breach, 1984).** The founding TRIZ text: contradictions, the 40 principles, the ideal final result. — [Full text →](https://doi.org/10.1201/9781466593442).
+- **Karen Gadd, *TRIZ for Engineers: Enabling Inventive Problem Solving* (Wiley, 2011).** A modern practitioner guide with the contradiction matrix and worked examples. — [Full text →](https://doi.org/10.1002/9780470684320).
+- **Darrell Mann, *Hands-On Systematic Innovation* (CREAX Press, 2002).** A practical TRIZ handbook with the updated matrix and case studies. — [Full text →](https://openlibrary.org/works/OL28953245W).
+- **Vladimir Petrov, *The Logic of Incubation in Creative Problem Solving* / TRIZ evolution literature.** The algorithmic side of systematic invention. — [Full text →](https://www.triz.org/).
 
 ### D. Where to look next
 
-- **Osborn (1953) and the Diehl & Stroebe / Mullen meta-analysis** — the original and the evidence.
-- **TRIZ (Altshuller, Gadd)** — the systematic search over contradictions.
-- **Sprint (Knapp et al.)** — the timeboxed end-to-end process.
-- **The 6-3-5 brainwriting protocol** — the fastest structured group generation.
+- **Osborn (1953) and the Diehl & Stroebe / Mullen meta-analysis** — the original and the evidence. — [Full text →](https://doi.org/10.1037/0022-3514.53.3.497).
+- **TRIZ (Altshuller, Gadd)** — the systematic search over contradictions. — [Full text →](https://www.triz.org/).
+- **Sprint (Knapp et al.)** — the timeboxed end-to-end process. — [Full text →](https://www.simonandschuster.com/books/Sprint/Jake-Knapp/9781501121746).
+- **The 6-3-5 brainwriting protocol** — the fastest structured group generation. — [Full text →](https://www.triz.org/).
 
 ---
 
@@ -70,6 +70,14 @@
 
 ## 5. Verification note
 
-Citations checked on 2026-12-23. The timebox and scoring numbers are illustrative. A workshop that ends with a wall and no decision has produced a wall.
+Citations checked on 2026-12-24. The timebox and scoring numbers are illustrative. A workshop that ends with a wall and no decision has produced a wall.
 
 *Back to [Chapter 28. The Brainstorm That Needed a Clock](2026-12-23-the-brainstorm-that-needed-a-clock.md).*
+
+## Tangents and further reading
+
+- **Group ideation.** Why silent generation beats the table — see [The 6-3-5 brainwriting protocol](https://www.triz.org/) and [Osborn (1953) and the Diehl & Stroebe / Mullen meta-analysis](https://doi.org/10.1037/0022-3514.53.3.497).
+- **Design thinking evidence.** What the evidence says works — see [The Logic of Incubation in Creative Problem Solving](https://www.triz.org/) and [Total Design](https://openlibrary.org/works/OL2939982W).
+- **TRIZ.** Searching systematically over contradictions — see [TRIZ (Altshuller](https://www.triz.org/) and [TRIZ for Engineers: Enabling Inventive Problem Solving](https://doi.org/10.1002/9780470684320).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

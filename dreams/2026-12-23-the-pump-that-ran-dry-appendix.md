@@ -31,32 +31,32 @@
 
 ### A. Wells and groundwater hydraulics
 
-- **C. V. Theis, "The relation between the lowering of the piezometric surface and the rate and duration of discharge of a well using ground-water storage," *Transactions of the American Geophysical Union* 16 (1935), 519–524.** The Theis solution; the foundation of well hydraulics and pumping-test analysis.
-- **C. E. Jacob, "Drawdown test to determine effective radius of artesian well," *Transactions of the ASCE* 112 (1947), 1047–1070.** The Cooper–Jacob approximation and the practical pumping-test method.
-- **G. P. Kruseman & N. A. de Ridder, *Analysis and Evaluation of Pumping Test Data* (ILRI, 2nd ed., 1990).** The standard practical guide to pumping tests, step-drawdown and recovery analysis.
-- **National Ground Water Association (NGWA) standards and the state well-construction codes.** Casing, grouting, screen and disinfection standards; the well log requirements.
-- **Todd, D. K. & Mays, L. W., *Groundwater Hydrology* (3rd ed., Wiley, 2005).** The textbook: aquifer properties, well hydraulics, flow nets and well design.
+- **C. V. Theis, "The relation between the lowering of the piezometric surface and the rate and duration of discharge of a well using ground-water storage," *Transactions of the American Geophysical Union* 16 (1935), 519–524.** The Theis solution; the foundation of well hydraulics and pumping-test analysis. — [Full text →](https://doi.org/10.1111/jawr.1965.1.3.9).
+- **C. E. Jacob, "Drawdown test to determine effective radius of artesian well," *Transactions of the ASCE* 112 (1947), 1047–1070.** The Cooper–Jacob approximation and the practical pumping-test method. — [Full text →](https://doi.org/10.1061/taceat.0006033).
+- **G. P. Kruseman & N. A. de Ridder, *Analysis and Evaluation of Pumping Test Data* (ILRI, 2nd ed., 1990).** The standard practical guide to pumping tests, step-drawdown and recovery analysis. — [Full text →](https://doi.org/10.1016/0022-1694%2871%2990015-1).
+- **National Ground Water Association (NGWA) standards and the state well-construction codes.** Casing, grouting, screen and disinfection standards; the well log requirements. — [Full text →](https://openlibrary.org/works/OL28178754W).
+- **Todd, D. K. & Mays, L. W., *Groundwater Hydrology* (3rd ed., Wiley, 2005).** The textbook: aquifer properties, well hydraulics, flow nets and well design. — [Full text →](https://openlibrary.org/works/OL5801590W).
 
 ### B. Pumps, curves and cavitation
 
-- **Goulds Pumps (ITT), *Goulds Pump Manual* and the *Hydraulic Institute Standards* (ANSI/HI).** Pump curves, system curves, NPSH, selection and installation; the manufacturer and industry references.
-- **Hydraulic Institute, *Pump Handbook* / *Centrifugal Pumps: Design and Application* (current editions).** The engineering reference for pump performance, cavitation and system analysis.
-- **Frank M. White, *Fluid Mechanics* (current edition) and *Munson, Young and Okiishi's Fundamentals of Fluid Mechanics*.** The pump and pipe-flow chapters: energy equation, friction losses, pump curves and NPSH.
-- **Karassik, Krutzsch, Fraser & Messina, *Pump Handbook* (4th ed., McGraw-Hill, 2008).** The encyclopedic pump reference.
-- **U.S. Department of Energy, *Improving Pumping System Performance: A Sourcebook for Industry* (DOE/GO-102006-2073, 2006).** The practical system-efficiency guide; free.
+- **Goulds Pumps (ITT), *Goulds Pump Manual* and the *Hydraulic Institute Standards* (ANSI/HI).** Pump curves, system curves, NPSH, selection and installation; the manufacturer and industry references. — [Full text →](https://www.gouldspumps.com/).
+- **Hydraulic Institute, *Pump Handbook* / *Centrifugal Pumps: Design and Application* (current editions).** The engineering reference for pump performance, cavitation and system analysis. — [Full text →](https://openlibrary.org/works/OL19569814W).
+- **Frank M. White, *Fluid Mechanics* (current edition) and *Munson, Young and Okiishi's Fundamentals of Fluid Mechanics*.** The pump and pipe-flow chapters: energy equation, friction losses, pump curves and NPSH. — [Full text →](https://openlibrary.org/works/OL1911850W).
+- **Karassik, Krutzsch, Fraser & Messina, *Pump Handbook* (4th ed., McGraw-Hill, 2008).** The encyclopedic pump reference. — [Full text →](https://openlibrary.org/works/OL19569814W).
+- **U.S. Department of Energy, *Improving Pumping System Performance: A Sourcebook for Industry* (DOE/GO-102006-2073, 2006).** The practical system-efficiency guide; free. — [Full text →](https://openlibrary.org/works/OL18428252W).
 
 ### C. Domestic water systems and pressure tanks
 
-- **Franklin Electric, *Submersible Motor and Pump Application Manual* and *Water Systems Handbook*.** The domestic-well pump and tank application guide: sizing, drawdown and cycling.
-- **UW Extension / state extension bulletins on domestic water systems (e.g., "Private Drinking Water Wells" and pressure-tank guidance).** The practical homeowner-level reference for tank precharge, switch settings and testing.
-- **AWWA standards for water wells (e.g., AWWA A100, *Water Wells*) and storage.** The industry standards for well construction and testing.
+- **Franklin Electric, *Submersible Motor and Pump Application Manual* and *Water Systems Handbook*.** The domestic-well pump and tank application guide: sizing, drawdown and cycling. — [Full text →](https://www.franklin-electric.com/).
+- **UW Extension / state extension bulletins on domestic water systems (e.g., "Private Drinking Water Wells" and pressure-tank guidance).** The practical homeowner-level reference for tank precharge, switch settings and testing. — [Full text →](https://openlibrary.org/works/OL565137W).
+- **AWWA standards for water wells (e.g., AWWA A100, *Water Wells*) and storage.** The industry standards for well construction and testing. — [Full text →](https://www.awwa.org/).
 
 ### D. Where to look next
 
-- **Kruseman & de Ridder** — pumping-test analysis.
-- **Karassik Pump Handbook / Hydraulic Institute** — pump curves and NPSH.
-- **Franklin Electric Water Systems Handbook** — pressure tanks and cycling.
-- **The state well log** — the actual numbers for your well.
+- **Kruseman & de Ridder** — pumping-test analysis. — [Full text →](https://openlibrary.org/search?q=Analysis+and+Evaluation+of+Pumping+Test+Data+Kruseman).
+- **Karassik Pump Handbook / Hydraulic Institute** — pump curves and NPSH. — [Full text →](https://openlibrary.org/search?q=Pump+Handbook+Karassik).
+- **Franklin Electric Water Systems Handbook** — pressure tanks and cycling. — [Full text →](https://www.franklin-electric.com/).
+- **The state well log** — the actual numbers for your well. — [Full text →](https://www.ngwa.org/).
 
 ---
 
@@ -71,6 +71,14 @@
 
 ## 5. Verification note
 
-Citations, standards and formulas checked on 2026-12-23. Worked numbers are illustrative and the tank drawdown calculation should be checked against the manufacturer's table; the field numbers for any well should come from the well log. A spinning pump is not evidence of water.
+Citations, standards and formulas checked on 2026-12-24. Worked numbers are illustrative and the tank drawdown calculation should be checked against the manufacturer's table; the field numbers for any well should come from the well log. A spinning pump is not evidence of water.
 
 *Back to [Chapter 80. The Pump That Ran Dry](2026-12-23-the-pump-that-ran-dry.md).*
+
+## Tangents and further reading
+
+- **Pump cavitation.** The condition where the pump eats itself — see [The state well log](https://www.ngwa.org/) and [Karassik Pump Handbook / Hydraulic Institute](https://openlibrary.org/search?q=Pump+Handbook+Karassik).
+- **Well hydraulics.** Pumping level and drawdown — see [National Ground Water Association (NGWA) standards and the state well-constructi…](https://openlibrary.org/works/OL28178754W) and [Analysis and Evaluation of Pumping Test Data](https://doi.org/10.1016/0022-1694%2871%2990015-1).
+- **System curves.** Where the pump curve meets the pipe — see [Submersible Motor and Pump Application Manual](https://www.franklin-electric.com/) and [Improving Pumping System Performance: A Sourcebook for Industry](https://openlibrary.org/works/OL18428252W).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

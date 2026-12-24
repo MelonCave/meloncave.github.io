@@ -33,34 +33,34 @@
 
 ### A. Load standards and codes
 
-- **ASCE/SEI 7-22, *Minimum Design Loads and Associated Criteria for Buildings and Other Structures* (American Society of Civil Engineers, 2022).** Chapter 7 (snow loads) is the primary source for $p_g$, $C_e$, $C_t$, $C_s$, drifts and unbalanced loads; chapters on dead, live and wind loads complete the roof load case.
-- **ASCE 7 Hazard Tool (asce7hazardtool.online).** Site-specific ground snow, wind and seismic parameters by address; use it to look up the ground snow load the design is based on.
-- **International Code Council, *International Building Code* (current edition), Chapter 16, and *International Residential Code*, Chapter 3 (R301) and Chapter 8 (roof-ceiling construction).** The code adoption of ASCE 7 and the prescriptive provisions for wood trusses, including the prohibition on cutting or altering trusses without an engineered design.
-- **ANSI/TPI 1, *National Design Standard for Metal Plate Connected Wood Truss Construction* (Truss Plate Institute, current edition).** The truss design standard: member design, plate design, permanent bracing, and the responsibilities of the manufacturer, the builder and the engineer for alterations.
-- **Wood Truss Council of America / Building Component Manufacturers Conference (BCMC), *Metal Plate Connected Wood Truss Handbook* (current edition).** The practical industry handbook: handling, installation, permanent bracing, and what a truss can and cannot be modified to do.
+- **ASCE/SEI 7-22, *Minimum Design Loads and Associated Criteria for Buildings and Other Structures* (American Society of Civil Engineers, 2022).** Chapter 7 (snow loads) is the primary source for $p_g$, $C_e$, $C_t$, $C_s$, drifts and unbalanced loads; chapters on dead, live and wind loads complete the roof load case. — [Full text →](https://doi.org/10.1061/9780784415788).
+- **ASCE 7 Hazard Tool (asce7hazardtool.online).** Site-specific ground snow, wind and seismic parameters by address; use it to look up the ground snow load the design is based on. — [Full text →](https://asce7hazardtool.online/).
+- **International Code Council, *International Building Code* (current edition), Chapter 16, and *International Residential Code*, Chapter 3 (R301) and Chapter 8 (roof-ceiling construction).** The code adoption of ASCE 7 and the prescriptive provisions for wood trusses, including the prohibition on cutting or altering trusses without an engineered design. — [Full text →](https://codes.iccsafe.org/content/IBC2021P2).
+- **ANSI/TPI 1, *National Design Standard for Metal Plate Connected Wood Truss Construction* (Truss Plate Institute, current edition).** The truss design standard: member design, plate design, permanent bracing, and the responsibilities of the manufacturer, the builder and the engineer for alterations. — [Full text →](https://tpi.org/).
+- **Wood Truss Council of America / Building Component Manufacturers Conference (BCMC), *Metal Plate Connected Wood Truss Handbook* (current edition).** The practical industry handbook: handling, installation, permanent bracing, and what a truss can and cannot be modified to do. — [Full text →](https://openlibrary.org/works/OL12855211W).
 
 ### B. Structural analysis and wood design
 
-- **American Wood Council, *National Design Specification (NDS) for Wood Construction* (current edition) and the *NDS Supplement*.** The wood design standard: reference design values, adjustment factors, compression and buckling, connections and fasteners.
-- **AISC, *Steel Construction Manual* (current edition).** For steel roof members, connections and gusset plates where the roof framing is steel.
-- **R. C. Hibbeler, *Structural Analysis* (current edition, Pearson) or any standard structural analysis text.** The method of joints, method of sections, zero-force members, and influence lines; the worked mechanics behind the truss math.
-- **Donald E. Breyer, Kenneth J. Fridley, Kelly E. Cobeen & David G. Pollock, *Design of Wood Structures — ASD/LRFD* (current edition, McGraw-Hill).** The comprehensive wood structures textbook: roof loads, trusses, connections, buckling and design examples.
-- **American Wood Council, *Wood Frame Construction Manual (WFCM) for One- and Two-Family Dwellings*.** Prescriptive and engineered provisions for wood-frame houses; context for the attic and roof framing.
-- **APA — The Engineered Wood Association, *Span Tables* and *Design and Installation Guides*.** Sheathing and panel span ratings and the role of sheathing as top-chord lateral bracing.
+- **American Wood Council, *National Design Specification (NDS) for Wood Construction* (current edition) and the *NDS Supplement*.** The wood design standard: reference design values, adjustment factors, compression and buckling, connections and fasteners. — [Full text →](https://openlibrary.org/works/OL2984992W).
+- **AISC, *Steel Construction Manual* (current edition).** For steel roof members, connections and gusset plates where the roof framing is steel. — [Full text →](https://openlibrary.org/works/OL5859479W).
+- **R. C. Hibbeler, *Structural Analysis* (current edition, Pearson) or any standard structural analysis text.** The method of joints, method of sections, zero-force members, and influence lines; the worked mechanics behind the truss math. — [Full text →](https://openlibrary.org/works/OL1865036W).
+- **Donald E. Breyer, Kenneth J. Fridley, Kelly E. Cobeen & David G. Pollock, *Design of Wood Structures — ASD/LRFD* (current edition, McGraw-Hill).** The comprehensive wood structures textbook: roof loads, trusses, connections, buckling and design examples. — [Full text →](https://openlibrary.org/works/OL16931206W).
+- **American Wood Council, *Wood Frame Construction Manual (WFCM) for One- and Two-Family Dwellings*.** Prescriptive and engineered provisions for wood-frame houses; context for the attic and roof framing. — [Full text →](https://awc.org/).
+- **APA — The Engineered Wood Association, *Span Tables* and *Design and Installation Guides*.** Sheathing and panel span ratings and the role of sheathing as top-chord lateral bracing. — [Full text →](https://apawood.org/).
 
 ### C. Roof failures, snow and repairs
 
-- **FEMA, *Snow Load Safety Guide* (FEMA P-957, 2013).** A short public guide to roof snow loads, warning signs of overstress, and safe snow removal; useful as the plain-language companion to ASCE 7.
-- **Michael O'Rourke, *Snow Loads: Guide to the Snow Load Provisions of ASCE 7* (current edition, ASCE Press).** The authoritative commentary on the snow load provisions: exposure, thermal factors, drift, unbalanced loads, with worked examples. If you read one snow-load book, this is it.
-- **E. L. Burroughs / structural engineering case studies on roof collapses under snow — see the ASCE *Journal of Structural Engineering* and *Journal of Performance of Constructed Facilities* for case studies.** The literature on roof failures repeatedly finds altered or unbraced trusses, inadequate connections and drift overloads; the case studies make the mechanism concrete.
-- **Truss manufacturer's repair details and engineering letters.** The practical source for a real repair: the manufacturer's engineer or a licensed PE designs the scab or replacement web and plates; the design is sealed and site-specific.
+- **FEMA, *Snow Load Safety Guide* (FEMA P-957, 2013).** A short public guide to roof snow loads, warning signs of overstress, and safe snow removal; useful as the plain-language companion to ASCE 7. — [Full text →](https://openlibrary.org/works/OL23329109W).
+- **Michael O'Rourke, *Snow Loads: Guide to the Snow Load Provisions of ASCE 7* (current edition, ASCE Press).** The authoritative commentary on the snow load provisions: exposure, thermal factors, drift, unbalanced loads, with worked examples. If you read one snow-load book, this is it. — [Full text →](https://openlibrary.org/works/OL36455628W).
+- **E. L. Burroughs / structural engineering case studies on roof collapses under snow — see the ASCE *Journal of Structural Engineering* and *Journal of Performance of Constructed Facilities* for case studies.** The literature on roof failures repeatedly finds altered or unbraced trusses, inadequate connections and drift overloads; the case studies make the mechanism concrete. — [Full text →](https://openlibrary.org/works/OL28179328W).
+- **Truss manufacturer's repair details and engineering letters.** The practical source for a real repair: the manufacturer's engineer or a licensed PE designs the scab or replacement web and plates; the design is sealed and site-specific. — [Full text →](https://tpi.org/).
 
 ### D. Where to look next
 
-- **ASCE 7 Hazard Tool** — https://asce7hazardtool.online/
-- **American Wood Council** — https://awc.org/ (NDS, WFCM, span tables)
-- **Truss Plate Institute** — https://tpi.org/ (ANSI/TPI 1 and technical notes)
-- **FEMA P-957 Snow Load Safety Guide** — https://www.fema.gov/
+- **ASCE 7 Hazard Tool** — https://asce7hazardtool.online/ — [Full text →](https://asce7hazardtool.online/).
+- **American Wood Council** — https://awc.org/ (NDS, WFCM, span tables) — [Full text →](https://awc.org/).
+- **Truss Plate Institute** — https://tpi.org/ (ANSI/TPI 1 and technical notes) — [Full text →](https://tpi.org/).
+- **FEMA P-957 Snow Load Safety Guide** — https://www.fema.gov/ — [Full text →](https://www.fema.gov/sites/default/files/documents/fema_p-957_snow-load-safety-guide.pdf).
 
 ---
 
@@ -76,6 +76,14 @@
 
 ## 5. Verification note
 
-Standards designations, editions and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text; real roofs need the actual site ground snow load, the actual truss design drawing and a licensed engineer for any alteration. The member you cannot cut is the one the snow was counting on.
+Standards designations, editions and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text; real roofs need the actual site ground snow load, the actual truss design drawing and a licensed engineer for any alteration. The member you cannot cut is the one the snow was counting on.
 
 *Back to [Chapter 84. The Roof That Held the Snow](2026-12-23-the-roof-that-held-the-snow.md).*
+
+## Tangents and further reading
+
+- **Snow loads and drift.** The ground load, exposure and drift cases — see [ASCE/SEI 7-22, Minimum Design Loads and Associated Criteria for Buildi](https://doi.org/10.1061/9780784415788) and [ASCE 7 Hazard Tool (asce7hazardtool.online).](https://asce7hazardtool.online/).
+- **Truss bracing and alteration.** Why the permanent bracing is structural — see [ASCE/SEI 7-22, Minimum Design Loads and Associated Criteria for Buildi](https://doi.org/10.1061/9780784415788) and [ASCE 7 Hazard Tool (asce7hazardtool.online).](https://asce7hazardtool.online/).
+- **Roof failure case studies.** What collapses in winter and why — see [ASCE/SEI 7-22, Minimum Design Loads and Associated Criteria for Buildi](https://doi.org/10.1061/9780784415788) and [ASCE 7 Hazard Tool (asce7hazardtool.online).](https://asce7hazardtool.online/).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

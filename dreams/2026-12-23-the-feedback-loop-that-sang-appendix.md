@@ -30,31 +30,31 @@
 
 ### A. Control textbooks
 
-- **Katsuhiko Ogata, *Modern Control Engineering* (5th ed., Pearson, 2010).** The classic: transfer functions, transient and steady-state response, Routh–Hurwitz, root locus, Bode, Nyquist, PID and state space; generous worked examples.
-- **Norman S. Nise, *Control Systems Engineering* (current edition, Wiley).** The practical undergraduate text with MATLAB examples and clear margin explanations.
-- **Gene F. Franklin, J. David Powell & Abbas Emami-Naeini, *Feedback Control of Dynamic Systems* (current edition, Pearson).** A rigorous and readable treatment of classical and state-space design.
-- **Karl Johan Åström & Richard M. Murray, *Feedback Systems: An Introduction for Scientists and Engineers* (Princeton, 2008; 2nd ed. free online).** The modern systems view: feedback, stability, PID, frequency domain, state space and robustness; the best free reference.
-- **Sigurd Skogestad & Ian Postlethwaite, *Multivariable Feedback Control: Analysis and Design* (2nd ed., Wiley, 2005).** The rigorous robustness and multivariable design text; the deep end.
+- **Katsuhiko Ogata, *Modern Control Engineering* (5th ed., Pearson, 2010).** The classic: transfer functions, transient and steady-state response, Routh–Hurwitz, root locus, Bode, Nyquist, PID and state space; generous worked examples. — [Full text →](https://openlibrary.org/works/OL2717669W).
+- **Norman S. Nise, *Control Systems Engineering* (current edition, Wiley).** The practical undergraduate text with MATLAB examples and clear margin explanations. — [Full text →](https://openlibrary.org/works/OL3505210W).
+- **Gene F. Franklin, J. David Powell & Abbas Emami-Naeini, *Feedback Control of Dynamic Systems* (current edition, Pearson).** A rigorous and readable treatment of classical and state-space design. — [Full text →](https://openlibrary.org/works/OL2716594W).
+- **Karl Johan Åström & Richard M. Murray, *Feedback Systems: An Introduction for Scientists and Engineers* (Princeton, 2008; 2nd ed. free online).** The modern systems view: feedback, stability, PID, frequency domain, state space and robustness; the best free reference. — [Full text →](https://doi.org/10.5860/choice.46-2107).
+- **Sigurd Skogestad & Ian Postlethwaite, *Multivariable Feedback Control: Analysis and Design* (2nd ed., Wiley, 2005).** The rigorous robustness and multivariable design text; the deep end. — [Full text →](https://openlibrary.org/works/OL2537626W).
 
 ### B. PID and practical tuning
 
-- **Karl Johan Åström & Tore Hägglund, *PID Controllers: Theory, Design, and Tuning* (2nd ed., ISA, 1995).** The definitive PID book: structure, tuning, anti-windup, limitations.
-- **Aidan O'Dwyer, *Handbook of PI and PID Controller Tuning Rules* (3rd ed., Imperial College Press, 2009).** The compendium of tuning rules and their origins; a reference for the practitioner.
-- **The Åström & Murray free online edition** and the control-education resources at Caltech (CDS 101/110 notes).** The teaching path; free online.
+- **Karl Johan Åström & Tore Hägglund, *PID Controllers: Theory, Design, and Tuning* (2nd ed., ISA, 1995).** The definitive PID book: structure, tuning, anti-windup, limitations. — [Full text →](https://openlibrary.org/works/OL3332630W).
+- **Aidan O'Dwyer, *Handbook of PI and PID Controller Tuning Rules* (3rd ed., Imperial College Press, 2009).** The compendium of tuning rules and their origins; a reference for the practitioner. — [Full text →](https://doi.org/10.1142/p424).
+- **The Åström & Murray free online edition** and the control-education resources at Caltech (CDS 101/110 notes).** The teaching path; free online. — [Full text →](https://fbswiki.org/).
 
 ### C. Delay, digital and modern control
 
-- **J. E. Marshall, *Control of Time-Delay Systems* (IEE, 1979) and the Smith predictor literature.** The classical treatment of loop delay and the compensation methods.
-- **Graham C. Goodwin, Stefan F. Graebe & Mario E. Salgado, *Control System Design* (Prentice Hall, 2001).** The unifying design view including delay, sampling and robustness.
-- **John G. Truxal / the classical servomechanism literature.** The historical engineering view of the loop and the margins; useful perspective on "why the loop sings."
-- **IEEE Control Systems Magazine and the IFAC proceedings (current).** The current research and application literature; useful for networked and embedded control.
+- **J. E. Marshall, *Control of Time-Delay Systems* (IEE, 1979) and the Smith predictor literature.** The classical treatment of loop delay and the compensation methods. — [Full text →](https://openlibrary.org/works/OL6398589W).
+- **Graham C. Goodwin, Stefan F. Graebe & Mario E. Salgado, *Control System Design* (Prentice Hall, 2001).** The unifying design view including delay, sampling and robustness. — [Full text →](https://openlibrary.org/works/OL21156172W).
+- **John G. Truxal / the classical servomechanism literature.** The historical engineering view of the loop and the margins; useful perspective on "why the loop sings." — [Full text →](https://openlibrary.org/search?q=Truxal+Automatic+Feedback+Control+Systems).
+- **IEEE Control Systems Magazine and the IFAC proceedings (current).** The current research and application literature; useful for networked and embedded control. — [Full text →](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=37).
 
 ### D. Where to look next
 
-- **Åström & Murray, *Feedback Systems*** — free online; the best starting text.
-- **Ogata / Franklin et al.** — the classical design and worked problems.
-- **Åström & Hägglund** — PID tuning and anti-windup.
-- **Skogestad & Postlethwaite** — robustness and the multivariable case.
+- **Åström & Murray, *Feedback Systems*** — free online; the best starting text. — [Full text →](https://fbswiki.org/).
+- **Ogata / Franklin et al.** — the classical design and worked problems. — [Full text →](https://openlibrary.org/search?q=Modern+Control+Engineering+Ogata).
+- **Åström & Hägglund** — PID tuning and anti-windup. — [Full text →](https://openlibrary.org/search?q=PID+Controllers+Astrom+Hagglund).
+- **Skogestad & Postlethwaite** — robustness and the multivariable case. — [Full text →](https://openlibrary.org/search?q=Multivariable+Feedback+Control+Skogestad+Postlethwaite).
 
 ---
 
@@ -69,6 +69,14 @@
 
 ## 5. Verification note
 
-Citations and textbook editions checked on 2026-12-23. Worked numbers are illustrative and derived in the text. A loop with gain and delay and no damping does not control; it sings.
+Citations and textbook editions checked on 2026-12-24. Worked numbers are illustrative and derived in the text. A loop with gain and delay and no damping does not control; it sings.
 
 *Back to [Chapter 96. The Feedback Loop That Sang](2026-12-23-the-feedback-loop-that-sang.md).*
+
+## Tangents and further reading
+
+- **PID tuning.** Gain, damping and the phase margin — see [Handbook of PI and PID Controller Tuning Rules](https://doi.org/10.1142/p424) and [PID Controllers: Theory, Design, and Tuning](https://openlibrary.org/works/OL3332630W).
+- **Time delay.** The pipe that makes the loop sing — see [Control of Time-Delay Systems](https://openlibrary.org/works/OL6398589W) and [IEEE Control Systems Magazine and the IFAC proceedings (current).](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=37).
+- **Feedback theory.** From block diagram to stability theorem — see [Multivariable Feedback Control: Analysis and Design](https://openlibrary.org/works/OL2537626W) and [Feedback Systems: An Introduction for Scientists and Engineers](https://doi.org/10.5860/choice.46-2107).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

@@ -31,33 +31,33 @@
 
 ### A. Acceptance sampling and quality standards
 
-- **ANSI/ASQ Z1.4, *Sampling Procedures and Tables for Inspection by Attributes* (current edition; formerly MIL-STD-105E).** The attribute sampling plans by AQL and lot size, with the code letters, the normal/tightened/reduced switching rules and the OC curves.
-- **ANSI/ASQ Z1.9, *Sampling Procedures and Tables for Inspection by Variables for Percent Nonconforming* (current edition).** Variables sampling plans; the smaller-sample counterpart.
-- **ISO 2859-1, *Sampling procedures for inspection by attributes* (current).** The international equivalent of Z1.4.
-- **ISO 9001:2015, *Quality management systems — Requirements*.** The process-approach quality management standard; risk-based thinking and the inspection/verification clauses.
+- **ANSI/ASQ Z1.4, *Sampling Procedures and Tables for Inspection by Attributes* (current edition; formerly MIL-STD-105E).** The attribute sampling plans by AQL and lot size, with the code letters, the normal/tightened/reduced switching rules and the OC curves. — [Full text →](https://openlibrary.org/works/OL2851400W).
+- **ANSI/ASQ Z1.9, *Sampling Procedures and Tables for Inspection by Variables for Percent Nonconforming* (current edition).** Variables sampling plans; the smaller-sample counterpart. — [Full text →](https://asq.org/quality-resources/acceptance-sampling).
+- **ISO 2859-1, *Sampling procedures for inspection by attributes* (current).** The international equivalent of Z1.4. — [Full text →](https://doi.org/10.3403/02649437u).
+- **ISO 9001:2015, *Quality management systems — Requirements*.** The process-approach quality management standard; risk-based thinking and the inspection/verification clauses. — [Full text →](https://openlibrary.org/works/OL1144388W).
 
 ### B. Statistical process control and capability
 
-- **Walter A. Shewhart, *Economic Control of Quality of Manufactured Product* (Van Nostrand, 1931; ASQ reissue).** The origin of the control chart and the distinction between common and special causes.
-- **W. Edwards Deming, *Out of the Crisis* (MIT CAES, 1986).** The case against dependence on inspection and for process quality; the 14 points and the funnel experiment.
-- **Douglas C. Montgomery, *Introduction to Statistical Quality Control* (current edition, Wiley).** The standard textbook: SPC charts, capability, acceptance sampling, MSA and process improvement; the single best reference.
-- **Mikel J. Harry & Richard Schroeder, *Six Sigma* (Doubleday, 2000) and the Six Sigma DMAIC literature.** The capability and variation-reduction methodology; read with Montgomery for the statistics.
-- **John S. Oakland, *Statistical Process Control* (current edition, Routledge).** The practical management and charting guide.
+- **Walter A. Shewhart, *Economic Control of Quality of Manufactured Product* (Van Nostrand, 1931; ASQ reissue).** The origin of the control chart and the distinction between common and special causes. — [Full text →](https://doi.org/10.2307/2277676).
+- **W. Edwards Deming, *Out of the Crisis* (MIT CAES, 1986).** The case against dependence on inspection and for process quality; the 14 points and the funnel experiment. — [Full text →](https://openlibrary.org/works/OL3190937W).
+- **Douglas C. Montgomery, *Introduction to Statistical Quality Control* (current edition, Wiley).** The standard textbook: SPC charts, capability, acceptance sampling, MSA and process improvement; the single best reference. — [Full text →](https://doi.org/10.2307/2289508).
+- **Mikel J. Harry & Richard Schroeder, *Six Sigma* (Doubleday, 2000) and the Six Sigma DMAIC literature.** The capability and variation-reduction methodology; read with Montgomery for the statistics. — [Full text →](https://openlibrary.org/works/OL17317192W).
+- **John S. Oakland, *Statistical Process Control* (current edition, Routledge).** The practical management and charting guide. — [Full text →](https://openlibrary.org/works/OL550279W).
 
 ### C. Measurement, inspection and human factors
 
-- **AIAG, *Measurement Systems Analysis (MSA) Reference Manual* (4th ed., 2010).** The Gage R&R method, bias, linearity and stability studies; the automotive-industry standard.
-- **Colin J. P. Drury & the human factors literature on visual inspection.** Empirical detection rates, vigilance and inspection errors; the evidence against "100% inspection catches 100%".
-- **ISO/IEC 17025, *General Requirements for the Competence of Testing and Calibration Laboratories*.** Calibration traceability and laboratory competence; the provenance of the gauge.
-- **NIST, *Measurement Assurance* and calibration resources (nist.gov).** Traceability, uncertainty and the reference standards.
-- **Shigeo Shingo, *Zero Quality Control: Source Inspection and the Poka-yoke System* (Productivity Press, 1986).** Error-proofing at the source; the alternative to sorting the output.
+- **AIAG, *Measurement Systems Analysis (MSA) Reference Manual* (4th ed., 2010).** The Gage R&R method, bias, linearity and stability studies; the automotive-industry standard. — [Full text →](https://openlibrary.org/works/OL20982281W).
+- **Colin J. P. Drury & the human factors literature on visual inspection.** Empirical detection rates, vigilance and inspection errors; the evidence against "100% inspection catches 100%". — [Full text →](https://doi.org/10.1016/0003-6870%2894%2990004-3).
+- **ISO/IEC 17025, *General Requirements for the Competence of Testing and Calibration Laboratories*.** Calibration traceability and laboratory competence; the provenance of the gauge. — [Full text →](https://doi.org/10.3403/30315165).
+- **NIST, *Measurement Assurance* and calibration resources (nist.gov).** Traceability, uncertainty and the reference standards. — [Full text →](https://www.nist.gov/pml/weights-and-measures).
+- **Shigeo Shingo, *Zero Quality Control: Source Inspection and the Poka-yoke System* (Productivity Press, 1986).** Error-proofing at the source; the alternative to sorting the output. — [Full text →](https://openlibrary.org/works/OL4111564W).
 
 ### D. Where to look next
 
-- **Montgomery** — the textbook and the worked examples.
-- **ANSI/ASQ Z1.4** — the sampling plans and OC curves.
-- **AIAG MSA** — the gauge study method.
-- **Shingo** — poka-yoke.
+- **Montgomery** — the textbook and the worked examples. — [Full text →](https://openlibrary.org/search?q=Introduction+to+Statistical+Quality+Control+Montgomery).
+- **ANSI/ASQ Z1.4** — the sampling plans and OC curves. — [Full text →](https://asq.org/quality-resources/acceptance-sampling).
+- **AIAG MSA** — the gauge study method. — [Full text →](https://www.aiag.org/quality/automotive-core-tools/msa).
+- **Shingo** — poka-yoke. — [Full text →](https://openlibrary.org/search?q=Zero+Quality+Control+Shingo).
 
 ---
 
@@ -72,6 +72,14 @@
 
 ## 5. Verification note
 
-Standards, editions and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text. A lens sees what it is pointed at; the process makes what the customer receives.
+Standards, editions and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text. A lens sees what it is pointed at; the process makes what the customer receives.
 
 *Back to [Chapter 68. The Inspection That Missed the Part](2026-12-23-the-inspection-that-missed-the-part.md).*
+
+## Tangents and further reading
+
+- **Acceptance sampling.** The plan, the risks and the OC curve — see [Zero Quality Control: Source Inspection and the Poka-yoke System](https://openlibrary.org/works/OL4111564W) and [General Requirements for the Competence of Testing and Calibration Laboratories](https://doi.org/10.3403/30315165).
+- **Measurement systems.** Gauge R&R and the measurement that measures — see [Measurement Systems Analysis (MSA) Reference Manual](https://openlibrary.org/works/OL20982281W) and [Measurement Assurance](https://www.nist.gov/pml/weights-and-measures).
+- **Human inspection.** Why looking is not seeing — see [Colin J. P. Drury & the human factors literature on visual inspection.](https://doi.org/10.1016/0003-6870%2894%2990004-3) and [Sampling procedures for inspection by attributes](https://doi.org/10.3403/02649437u).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

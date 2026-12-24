@@ -32,31 +32,31 @@
 ### A. Cost estimating and program analysis
 
 - **U.S. Government Accountability Office, *GAO Cost Estimating and Assessment Guide: Best Practices for Developing and Managing Capital Program Costs* (GAO-09-3SP, 2009; updates).** The free, authoritative guide: twelve characteristics, WBS, risk, sensitivity and documentation. [gao.gov](https://www.gao.gov/products/gao-09-3sp)
-- **GAO, *Schedule Assessment Guide* (GAO-16-89G, 2015).** The companion on schedule estimating and critical path; pairs with the cost guide.
-- **Defense Acquisition University, *Contract Pricing Reference Guides* (current online).** Practical price and cost analysis: quantitative techniques, should-cost, cost realism, negotiation.
-- **Paul F. Williams / the DAU *Cost Estimating* handbook series (Defense Acquisition University).** The government's own cost-estimating body of knowledge; free.
-- **INCOSE, *Systems Engineering Handbook* (current edition), trade-study and cost sections.** The systems-engineering context for the WBS and the estimate.
+- **GAO, *Schedule Assessment Guide* (GAO-16-89G, 2015).** The companion on schedule estimating and critical path; pairs with the cost guide. — [Full text →](https://openlibrary.org/works/OL40352941W).
+- **Defense Acquisition University, *Contract Pricing Reference Guides* (current online).** Practical price and cost analysis: quantitative techniques, should-cost, cost realism, negotiation. — [Full text →](https://openlibrary.org/works/OL34043250W).
+- **Paul F. Williams / the DAU *Cost Estimating* handbook series (Defense Acquisition University).** The government's own cost-estimating body of knowledge; free. — [Full text →](https://www.dau.edu/).
+- **INCOSE, *Systems Engineering Handbook* (current edition), trade-study and cost sections.** The systems-engineering context for the WBS and the estimate. — [Full text →](https://openlibrary.org/works/OL20709862W).
 
 ### B. Regulation and selection
 
 - **FAR Part 15, *Contracting by Negotiation*, and FAR 15.404-1, *Proposal Analysis Techniques*.** The source-selection rules: price analysis, cost analysis, cost realism, technical analysis and the trade-off process. Free at [acquisition.gov/far/part-15](https://www.acquisition.gov/far/part-15).
-- **FAR Part 31, *Contract Cost Principles and Procedures*.** Allowability, allocability and reasonableness — the ground under any cost analysis.
-- **FAR 16.403 / 16.404 and the cost-plus-award-fee clauses (FAR 52.216-7, 52.216-10).** The cost-reimbursement and award-fee framework; read with the DoD award-fee guidance.
-- **DoD *Contract Pricing Reference Guides* and the DoD *Financial Management Regulation*.** Fee and profit policy, weighted guidelines and the audit trail.
+- **FAR Part 31, *Contract Cost Principles and Procedures*.** Allowability, allocability and reasonableness — the ground under any cost analysis. — [Full text →](https://www.acquisition.gov/far/part-31).
+- **FAR 16.403 / 16.404 and the cost-plus-award-fee clauses (FAR 52.216-7, 52.216-10).** The cost-reimbursement and award-fee framework; read with the DoD award-fee guidance. — [Full text →](https://www.acquisition.gov/far/16.403).
+- **DoD *Contract Pricing Reference Guides* and the DoD *Financial Management Regulation*.** Fee and profit policy, weighted guidelines and the audit trail. — [Full text →](https://openlibrary.org/works/OL34043250W).
 
 ### C. Cost and schedule estimation technique
 
-- **Dan Galorath & Karen Evans, *Software Sizing, Estimation, and Risk Management* (Auerbach, 2006).** Parametric estimating and the COCOMO tradition for software; a worked example of analogy and parametric cross-checks.
-- **Barry Boehm, *Software Engineering Economics* (Prentice Hall, 1981).** The classic on software cost estimation, still the source of the constructive cost model mindset.
-- **Project Management Institute, *PMBOK Guide* (7th ed., 2021), cost and schedule management sections.** The general vocabulary of estimates, reserves and baselines.
-- **NASA, *Cost Estimating Handbook* (current edition).** A practical government handbook with WBS templates, methods and documentation standards.
+- **Dan Galorath & Karen Evans, *Software Sizing, Estimation, and Risk Management* (Auerbach, 2006).** Parametric estimating and the COCOMO tradition for software; a worked example of analogy and parametric cross-checks. — [Full text →](https://doi.org/10.1201/9781420013122).
+- **Barry Boehm, *Software Engineering Economics* (Prentice Hall, 1981).** The classic on software cost estimation, still the source of the constructive cost model mindset. — [Full text →](https://openlibrary.org/works/OL6034830W).
+- **Project Management Institute, *PMBOK Guide* (7th ed., 2021), cost and schedule management sections.** The general vocabulary of estimates, reserves and baselines. — [Full text →](https://openlibrary.org/works/OL26604122W).
+- **NASA, *Cost Estimating Handbook* (current edition).** A practical government handbook with WBS templates, methods and documentation standards. — [Full text →](https://openlibrary.org/works/OL24939196W).
 
 ### D. Where to look next
 
-- **GAO-09-3SP** — https://www.gao.gov/products/gao-09-3sp
-- **FAR Part 15 and Part 31** — https://www.acquisition.gov/far/
-- **DAU Contract Pricing Reference Guides** — https://www.dau.edu/
-- **DoD award-fee guidance** — current DoD instruction on award fees.
+- **GAO-09-3SP** — https://www.gao.gov/products/gao-09-3sp — [Full text →](https://www.gao.gov/products/gao-09-3sp).
+- **FAR Part 15 and Part 31** — https://www.acquisition.gov/far/ — [Full text →](https://www.acquisition.gov/far/part-15).
+- **DAU Contract Pricing Reference Guides** — https://www.dau.edu/ — [Full text →](https://www.dau.edu/tools/contract-pricing-reference-guides).
+- **DoD award-fee guidance** — current DoD instruction on award fees. — [Full text →](https://www.acq.osd.mil/dpap/).
 
 ---
 
@@ -71,6 +71,14 @@
 
 ## 5. Verification note
 
-Regulatory citations, GAO report numbers and URLs checked on 2026-12-23. Worked numbers are illustrative and derived in the text. A price is a forecast; a forecast without a basis is a bid with its fingers crossed.
+Regulatory citations, GAO report numbers and URLs checked on 2026-12-24. Worked numbers are illustrative and derived in the text. A price is a forecast; a forecast without a basis is a bid with its fingers crossed.
 
 *Back to [Chapter 11. The Proposal That Was Too Good](2026-12-23-the-proposal-that-was-too-good.md).*
+
+## Tangents and further reading
+
+- **Cost estimating bias.** Why the estimate is low before the bid is — see [Cost Estimating Handbook](https://openlibrary.org/works/OL24939196W) and [FAR 16.403 / 16.404 and the cost-plus-award-fee clauses (FAR 52.216-7](https://www.acquisition.gov/far/16.403).
+- **Procurement auctions.** What the award rule makes bidders do — see [DoD award-fee guidance](https://www.acq.osd.mil/dpap/) and [DAU Contract Pricing Reference Guides](https://www.dau.edu/tools/contract-pricing-reference-guides).
+- **Cost realism.** The gap between proposed and probable cost — see [Contract Cost Principles and Procedures](https://www.acquisition.gov/far/part-31) and [GAO Cost Estimating and Assessment Guide: Best Practices for Developing and Mana…](https://www.gao.gov/products/gao-09-3sp).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

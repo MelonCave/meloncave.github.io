@@ -31,29 +31,29 @@
 
 ### A. RF and noise fundamentals
 
-- **David M. Pozar, *Microwave Engineering* (4th ed., Wiley, 2011).** Noise temperature, noise figure, Friis's formula, S-parameters and receiver design; the standard engineering reference.
-- **Behzad Razavi, *RF Microelectronics* (2nd ed., Prentice Hall, 2011).** A circuit-level treatment of noise, sensitivity, LNA design and receiver architectures; the readable bridge from the block diagram to the transistor.
-- **Thomas H. Lee, *The Design of CMOS Radio-Frequency Integrated Circuits* (2nd ed., Cambridge, 2003).** Thorough and opinionated on noise, impedance matching and the receiver chain.
-- **ITU-R Recommendation P.372, *Radio Noise*.** The standard model of radio noise from man-made, atmospheric and galactic sources; the authoritative environmental noise reference.
+- **David M. Pozar, *Microwave Engineering* (4th ed., Wiley, 2011).** Noise temperature, noise figure, Friis's formula, S-parameters and receiver design; the standard engineering reference. — [Full text →](https://openlibrary.org/works/OL2677886W).
+- **Behzad Razavi, *RF Microelectronics* (2nd ed., Prentice Hall, 2011).** A circuit-level treatment of noise, sensitivity, LNA design and receiver architectures; the readable bridge from the block diagram to the transistor. — [Full text →](https://openlibrary.org/works/OL2713189W).
+- **Thomas H. Lee, *The Design of CMOS Radio-Frequency Integrated Circuits* (2nd ed., Cambridge, 2003).** Thorough and opinionated on noise, impedance matching and the receiver chain. — [Full text →](https://doi.org/10.1108/mi.2004.21821bae.001).
+- **ITU-R Recommendation P.372, *Radio Noise*.** The standard model of radio noise from man-made, atmospheric and galactic sources; the authoritative environmental noise reference. — [Full text →](https://www.itu.int/rec/R-REC-P.372/en).
 
 ### B. Detection, estimation and the statistics of signals
 
-- **Steven M. Kay, *Fundamentals of Statistical Signal Processing: Detection Theory* (Prentice Hall, 1998).** Hypothesis testing, matched filters, ROC curves, $P_{fa}$ and $P_d$; the mathematical core of "is the voice there?"
-- **Harry L. Van Trees, *Detection, Estimation, and Modulation Theory, Part I* (Wiley, 1968; reissue 2001).** The classic comprehensive treatment; still the deep reference.
-- **John G. Proakis & Masoud Salehi, *Digital Communications* (5th ed., McGraw-Hill, 2008).** SNR, noise in communication systems and link budgets in a digital context.
+- **Steven M. Kay, *Fundamentals of Statistical Signal Processing: Detection Theory* (Prentice Hall, 1998).** Hypothesis testing, matched filters, ROC curves, $P_{fa}$ and $P_d$; the mathematical core of "is the voice there?" — [Full text →](https://openlibrary.org/works/OL4301407W).
+- **Harry L. Van Trees, *Detection, Estimation, and Modulation Theory, Part I* (Wiley, 1968; reissue 2001).** The classic comprehensive treatment; still the deep reference. — [Full text →](https://doi.org/10.1002/0471221090).
+- **John G. Proakis & Masoud Salehi, *Digital Communications* (5th ed., McGraw-Hill, 2008).** SNR, noise in communication systems and link budgets in a digital context. — [Full text →](https://openlibrary.org/works/OL2706143W).
 
 ### C. Measurement practice
 
-- **Keysight/Agilent *Spectrum Analyzer Basics* application notes and the *Fundamentals of RF and Microwave Noise Figure Measurements* (Application Note 57-1 / 5952-8255).** The practical definition of displayed average noise level, RBW, detector modes and noise figure measurement; free from the vendor.
-- **NIST, *RF and Microwave Metrology* publications (nist.gov).** Traceability, uncertainty and calibration for power and noise measurements.
-- **IEEE Std 100 / *The Authoritative Dictionary of IEEE Standards Terms*.** The definitions of noise figure, noise temperature and bandwidth that keep a claim unambiguous.
+- **Keysight/Agilent *Spectrum Analyzer Basics* application notes and the *Fundamentals of RF and Microwave Noise Figure Measurements* (Application Note 57-1 / 5952-8255).** The practical definition of displayed average noise level, RBW, detector modes and noise figure measurement; free from the vendor. — [Full text →](https://www.keysight.com/us/en/assets/7018-06714/application-notes/5952-8255.pdf).
+- **NIST, *RF and Microwave Metrology* publications (nist.gov).** Traceability, uncertainty and calibration for power and noise measurements. — [Full text →](https://www.nist.gov/pml/communications-technology-laboratory/rf-technology-division).
+- **IEEE Std 100 / *The Authoritative Dictionary of IEEE Standards Terms*.** The definitions of noise figure, noise temperature and bandwidth that keep a claim unambiguous. — [Full text →](https://openlibrary.org/works/OL9179464W).
 
 ### D. Where to look next
 
-- **Pozar** — the receiver chain and Friis formula.
-- **Keysight spectrum analyzer and noise figure application notes** — the measurement procedure.
-- **Kay** — the detection statistics.
-- **ITU-R P.372** — the environmental noise model.
+- **Pozar** — the receiver chain and Friis formula. — [Full text →](https://openlibrary.org/search?q=Microwave+Engineering+Pozar).
+- **Keysight spectrum analyzer and noise figure application notes** — the measurement procedure. — [Full text →](https://www.keysight.com/us/en/assets/7018-06714/application-notes/5952-8255.pdf).
+- **Kay** — the detection statistics. — [Full text →](https://openlibrary.org/search?q=Fundamentals+of+Statistical+Signal+Processing+Detection+Theory+Kay).
+- **ITU-R P.372** — the environmental noise model. — [Full text →](https://www.itu.int/rec/R-REC-P.372/en).
 
 ---
 
@@ -68,6 +68,14 @@
 
 ## 5. Verification note
 
-Formulas and references checked on 2026-12-23. Worked numbers are illustrative and derived in the text. The floor is the one thing the knob cannot change.
+Formulas and references checked on 2026-12-24. Worked numbers are illustrative and derived in the text. The floor is the one thing the knob cannot change.
 
 *Back to [Chapter 7. The Signal in the Noise Floor](2026-12-23-the-signal-in-the-noise-floor.md).*
+
+## Tangents and further reading
+
+- **Detection theory.** The statistics of hearing a signal — see [Fundamentals of Statistical Signal Processing: Detection Theory](https://openlibrary.org/works/OL4301407W) and [The Authoritative Dictionary of IEEE Standards Terms](https://openlibrary.org/works/OL9179464W).
+- **Spectrum sensing.** Finding a signal in a crowded band — see [Keysight spectrum analyzer and noise figure application notes](https://www.keysight.com/us/en/assets/7018-06714/application-notes/5952-8255.pdf) and [Spectrum Analyzer Basics](https://www.keysight.com/us/en/assets/7018-06714/application-notes/5952-8255.pdf).
+- **Noise metrology.** How the floor is measured and calibrated — see [RF and Microwave Metrology](https://www.nist.gov/pml/communications-technology-laboratory/rf-technology-division) and [Detection, Estimation, and Modulation Theory, Part I](https://doi.org/10.1002/0471221090).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

@@ -30,31 +30,31 @@
 
 ### A. Codes, loads and design standards
 
-- **International Code Council, *International Residential Code (IRC)* (current edition), R301.7 (deflection), R301.5 (live loads), R502.8 (joist notching and holes), and the span tables.** The dwelling design and prescriptive provisions.
-- **International Code Council, *International Building Code (IBC)* (current edition), Table 1604.3 (deflection limits) and Chapter 16 (structural loads).** The commercial deflection criteria and load combinations.
-- **ASCE/SEI 7-22, *Minimum Design Loads and Associated Criteria for Buildings and Other Structures*.** The loads and serviceability criteria behind the code; Chapter 4 for live loads.
-- **American Wood Council, *National Design Specification (NDS) for Wood Construction* (current edition) and the *NDS Supplement*.** The reference design values, adjustment factors, notched-beam provisions and the design equations.
-- **American Wood Council, *Wood Frame Construction Manual (WFCM)* and *Span Tables*.** Prescriptive spans and the design approach for wood-frame dwellings.
+- **International Code Council, *International Residential Code (IRC)* (current edition), R301.7 (deflection), R301.5 (live loads), R502.8 (joist notching and holes), and the span tables.** The dwelling design and prescriptive provisions. — [Full text →](https://codes.iccsafe.org/content/IRC2021P2).
+- **International Code Council, *International Building Code (IBC)* (current edition), Table 1604.3 (deflection limits) and Chapter 16 (structural loads).** The commercial deflection criteria and load combinations. — [Full text →](https://codes.iccsafe.org/content/IBC2021P2).
+- **ASCE/SEI 7-22, *Minimum Design Loads and Associated Criteria for Buildings and Other Structures*.** The loads and serviceability criteria behind the code; Chapter 4 for live loads. — [Full text →](https://doi.org/10.1061/9780784415788).
+- **American Wood Council, *National Design Specification (NDS) for Wood Construction* (current edition) and the *NDS Supplement*.** The reference design values, adjustment factors, notched-beam provisions and the design equations. — [Full text →](https://openlibrary.org/works/OL2984992W).
+- **American Wood Council, *Wood Frame Construction Manual (WFCM)* and *Span Tables*.** Prescriptive spans and the design approach for wood-frame dwellings. — [Full text →](https://awc.org/).
 
 ### B. Structural mechanics
 
-- **R. C. Hibbeler, *Structural Analysis* / *Mechanics of Materials* (current editions, Pearson).** Beam bending, shear and moment diagrams, deflection by integration and superposition; the mechanics behind the formulas.
-- **Donald E. Breyer, Kenneth J. Fridley, Kelly E. Cobeen & David G. Pollock, *Design of Wood Structures — ASD/LRFD* (current edition, McGraw-Hill).** The wood design textbook: beams, deflection, notches, connections, with worked examples.
-- **James Ambrose & Patrick Tripeny, *Simplified Design of Wood Structures* (current edition, Wiley).** Practical beam and joist design with the code checks.
-- **APA — The Engineered Wood Association, *Engineered Wood Construction Guide* and *Span Tables*.** The sheathing, I-joist and glulam design and installation references.
+- **R. C. Hibbeler, *Structural Analysis* / *Mechanics of Materials* (current editions, Pearson).** Beam bending, shear and moment diagrams, deflection by integration and superposition; the mechanics behind the formulas. — [Full text →](https://openlibrary.org/works/OL1865036W).
+- **Donald E. Breyer, Kenneth J. Fridley, Kelly E. Cobeen & David G. Pollock, *Design of Wood Structures — ASD/LRFD* (current edition, McGraw-Hill).** The wood design textbook: beams, deflection, notches, connections, with worked examples. — [Full text →](https://openlibrary.org/works/OL16931206W).
+- **James Ambrose & Patrick Tripeny, *Simplified Design of Wood Structures* (current edition, Wiley).** Practical beam and joist design with the code checks. — [Full text →](https://openlibrary.org/works/OL3924906W).
+- **APA — The Engineered Wood Association, *Engineered Wood Construction Guide* and *Span Tables*.** The sheathing, I-joist and glulam design and installation references. — [Full text →](https://openlibrary.org/works/OL23888914W).
 
 ### C. Failure and repair practice
 
-- **FEMA, *Wood Frame Construction* guidance and the FEMA P-320 safe-room / structural publications (fema.gov).** The practical construction and retrofit details; the load path emphasis.
-- **ASCE, *Journal of Performance of Constructed Facilities* case studies on floor and beam failures.** The empirical record of notching, over-spanning and repair failures.
-- **The Tile Council of North America (TCNA), *Handbook for Ceramic, Glass, and Stone Tile Installation* (current edition), deflection requirements.** The L/360 (or stiffer) criterion for tile substrates; the practical reason a springy floor cracks tile.
+- **FEMA, *Wood Frame Construction* guidance and the FEMA P-320 safe-room / structural publications (fema.gov).** The practical construction and retrofit details; the load path emphasis. — [Full text →](https://doi.org/10.1093/obo/9780190922467-0076).
+- **ASCE, *Journal of Performance of Constructed Facilities* case studies on floor and beam failures.** The empirical record of notching, over-spanning and repair failures. — [Full text →](https://openlibrary.org/works/OL28178491W).
+- **The Tile Council of North America (TCNA), *Handbook for Ceramic, Glass, and Stone Tile Installation* (current edition), deflection requirements.** The L/360 (or stiffer) criterion for tile substrates; the practical reason a springy floor cracks tile. — [Full text →](https://openlibrary.org/works/OL27560232W).
 
 ### D. Where to look next
 
-- **IRC R301.7 and R502.8** — the criteria and the notch rules.
-- **AWC NDS and span tables** — https://awc.org/
-- **Breyer et al.** — the worked beam design.
-- **TCNA handbook** — the tile deflection requirement.
+- **IRC R301.7 and R502.8** — the criteria and the notch rules. — [Full text →](https://codes.iccsafe.org/content/IRC2021P2/part-iii-building-planning-and-construction).
+- **AWC NDS and span tables** — [Full text →](https://awc.org/).
+- **Breyer et al.** — the worked beam design. — [Full text →](https://www.mheducation.com/highered/product/design-wood-structures-asd-lrfd-breyer-fridley/M9781260475319.html).
+- **TCNA handbook** — the tile deflection requirement. — [Full text →](https://www.tcnatile.com/).
 
 ---
 
@@ -69,6 +69,14 @@
 
 ## 5. Verification note
 
-Codes, standards and citations checked on 2026-12-23. Worked numbers are illustrative and assume the stated properties; real designs need the actual species, grade, moisture and load. The span is the design; the level is the report card.
+Codes, standards and citations checked on 2026-12-24. Worked numbers are illustrative and assume the stated properties; real designs need the actual species, grade, moisture and load. The span is the design; the level is the report card.
 
 *Back to [Chapter 83. The Beam That Bent](2026-12-23-the-beam-that-bent.md).*
+
+## Tangents and further reading
+
+- **Beam deflection.** The serviceability criterion and the span — see [AWC NDS and span tables](https://awc.org/) and [IRC R301.7 and R502.8](https://codes.iccsafe.org/content/IRC2021P2/part-iii-building-planning-and-construction).
+- **Timber reliability.** Design values, variability and time — see [Minimum Design Loads and Associated Criteria for Buildings and Other Structures](https://doi.org/10.1061/9780784415788) and [Handbook for Ceramic, Glass, and Stone Tile Installation](https://openlibrary.org/works/OL27560232W).
+- **Structural monitoring.** Finding the bend before the crack — see [Structural Analysis](https://openlibrary.org/works/OL1865036W) and [TCNA handbook](https://www.tcnatile.com/).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

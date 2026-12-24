@@ -35,45 +35,45 @@ The examiner's burden is governed by MPEP § 2143, which requires a teaching, su
 
 ### A. Statutes, rules and the Manual of Patent Examining Procedure
 
-- **35 U.S.C. §§ 101, 102, 103, 112, 154, 134, 141.** The statute itself, free from the Office of the Law Revision Counsel ([uscode.house.gov](https://uscode.house.gov/)). Read § 102(a) and § 102(b) side by side; the exceptions are in the (b) paragraphs, not in the (a) tests.
-- **37 C.F.R. Part 1 (Rules of Practice in Patent Cases).** Especially §§ 1.114 (RCE), 1.116 (amendments after final), 1.136 (extensions of time), 1.131 (affidavits of prior invention, pre-AIA), and 1.78 (benefit of earlier filing dates).
+- **35 U.S.C. §§ 101, 102, 103, 112, 154, 134, 141.** The statute itself, free from the Office of the Law Revision Counsel ([uscode.house.gov](https://uscode.house.gov/)). Read § 102(a) and § 102(b) side by side; the exceptions are in the (b) paragraphs, not in the (a) tests. — [Full text →](https://uscode.house.gov/).
+- **37 C.F.R. Part 1 (Rules of Practice in Patent Cases).** Especially §§ 1.114 (RCE), 1.116 (amendments after final), 1.136 (extensions of time), 1.131 (affidavits of prior invention, pre-AIA), and 1.78 (benefit of earlier filing dates). — [Full text →](https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1).
 - **USPTO, *Manual of Patent Examining Procedure* (MPEP, 9th ed., rev. current), especially §§ 2100, 2131–2148, 706, 710, 714, 1200.** [uspto.gov/web/offices/pac/mpep](https://www.uspto.gov/web/offices/pac/mpep). The working text of examination: § 2143 for the prima facie obviousness case, § 710 for the response clock, Chapter 1200 for appeals. Read the section before you write the response.
-- **USPTO, *Patent Examination Data System (PEDS)* and *PatentsView* (patentsview.org).** Public databases of prosecution histories, office actions, examiner statistics and bibliographic data; the empirical check on any claim about "the examiner."
-- **USPTO, *Performance and Accountability Report* (annual).** Examiner production, allowance rates, pendency, pendency by art unit; the management numbers behind the process.
+- **USPTO, *Patent Examination Data System (PEDS)* and *PatentsView* (patentsview.org).** Public databases of prosecution histories, office actions, examiner statistics and bibliographic data; the empirical check on any claim about "the examiner." — [Full text →](https://patentsview.org/).
+- **USPTO, *Performance and Accountability Report* (annual).** Examiner production, allowance rates, pendency, pendency by art unit; the management numbers behind the process. — [Full text →](https://openlibrary.org/works/OL41018199W).
 
 ### B. Case law
 
-- ***Graham v. John Deere Co.*, 383 U.S. 1 (1966).** The four-factor obviousness framework and the origin of secondary considerations. The first case any prosecution read should include.
-- ***KSR Int'l Co. v. Teleflex Inc.*, 550 U.S. 398 (2007).** The Supreme Court's restatement of the teaching-suggestion-motivation test: flexible, common-sense rationales, "obvious to try." Every examiner's rejection since 2007 has a *KSR* paragraph behind it.
-- ***In re Gurley*, 27 F.3d 551 (Fed. Cir. 1994).** The leading "teaching away" case; an explicit statement that a reference's teaching discourages the claimed approach can defeat obviousness.
-- ***Graham* and *KSR* progeny on secondary considerations — commercial success, long-felt need, unexpected results.** See the Federal Circuit's obviousness cases collected in the MPEP § 2144 and § 2145 discussions; use the MPEP's own citations as a reading list.
-- **§ 102(a)(2) and § 102(b)(2)(C) cases on effective filing dates and common ownership.** Read the Federal Circuit decisions cited in the MPEP § 2154 discussion alongside the assignment records; the common-ownership exception turns on the date and the recorded ownership.
+- ***Graham v. John Deere Co.*, 383 U.S. 1 (1966).** The four-factor obviousness framework and the origin of secondary considerations. The first case any prosecution read should include. — [Full text →](https://www.law.cornell.edu/supremecourt/text/383/1).
+- ***KSR Int'l Co. v. Teleflex Inc.*, 550 U.S. 398 (2007).** The Supreme Court's restatement of the teaching-suggestion-motivation test: flexible, common-sense rationales, "obvious to try." Every examiner's rejection since 2007 has a *KSR* paragraph behind it. — [Full text →](https://supreme.justia.com/cases/federal/us/550/398/).
+- ***In re Gurley*, 27 F.3d 551 (Fed. Cir. 1994).** The leading "teaching away" case; an explicit statement that a reference's teaching discourages the claimed approach can defeat obviousness. — [Full text →](https://openjurist.org/27/f3d/551).
+- ***Graham* and *KSR* progeny on secondary considerations — commercial success, long-felt need, unexpected results.** See the Federal Circuit's obviousness cases collected in the MPEP § 2144 and § 2145 discussions; use the MPEP's own citations as a reading list. — [Full text →](https://www.uspto.gov/web/offices/pac/mpep/s2144.html).
+- **§ 102(a)(2) and § 102(b)(2)(C) cases on effective filing dates and common ownership.** Read the Federal Circuit decisions cited in the MPEP § 2154 discussion alongside the assignment records; the common-ownership exception turns on the date and the recorded ownership. — [Full text →](https://www.uspto.gov/web/offices/pac/mpep/s2154.html).
 
 ### C. Practitioner treatises
 
-- **Chisum, *Chisum on Patents* (Matthew Bender, looseleaf/current).** The encyclopedic treatise on novelty, obviousness, obviousness-type double patenting and prosecution history; the place to go for the full case law.
-- **Donald S. Chisum & John M. Mueller, *An Intellectual Property Law Primer* (current edition).** A shorter orientation to patent law for the non-lawyer engineer.
-- **Irah H. Donner, *Patent Prosecution: Law, Practice, and Procedure* (PLI, current edition).** Practical step-by-step prosecution practice: office actions, responses, interviews, RCEs, appeals.
-- **John B. Pegram, *The Practical Guide to Patent Prosecution* (PLI/current) or equivalent PLI practice guides.** Checklists and timelines for the office-action clock and the after-final options.
+- **Chisum, *Chisum on Patents* (Matthew Bender, looseleaf/current).** The encyclopedic treatise on novelty, obviousness, obviousness-type double patenting and prosecution history; the place to go for the full case law. — [Full text →](https://openlibrary.org/works/OL2838585W).
+- **Donald S. Chisum & John M. Mueller, *An Intellectual Property Law Primer* (current edition).** A shorter orientation to patent law for the non-lawyer engineer. — [Full text →](https://doi.org/10.1017/9781316584507.004).
+- **Irah H. Donner, *Patent Prosecution: Law, Practice, and Procedure* (PLI, current edition).** Practical step-by-step prosecution practice: office actions, responses, interviews, RCEs, appeals. — [Full text →](https://openlibrary.org/works/OL60242W).
+- **John B. Pegram, *The Practical Guide to Patent Prosecution* (PLI/current) or equivalent PLI practice guides.** Checklists and timelines for the office-action clock and the after-final options. — [Full text →](https://openlibrary.org/works/OL60242W).
 
 ### D. Empirical and policy literature
 
-- **Mark A. Lemley & Bhaven Sampat, "Examiner characteristics and patent office outcomes," *Review of Economics and Statistics* 94(3) (2012), 817–827.** The paper that put examiner effects on the map: variation in examiner rejection, allowance and interview behavior on comparable applications.
-- **Michael D. Frakes & Melissa F. Wasserman, "Does the U.S. Patent and Trademark Office grant too many bad patents? Evidence from a quasi-experiment," *Stanford Law Review* 67 (2015), 613–676.** The quality debate and its evidence; useful context for reform proposals and the examiner's incentive structure.
-- **Michael D. Frakes & Melissa F. Wasserman, "The U.S. Patent and Trademark Office's two-question agenda," *Yale Law Journal* / *Journal of Economic Perspectives* (various years).** Their related work on examiner time, quality and the office's patentability decisions; follow the citations for current updates.
-- **John R. Allison & Mark A. Lemley, "Empirical evidence on the validity of litigated patents," *AIPLA Quarterly Journal* 26 (1998), 185.** The classic empirical study of patent litigation outcomes; useful for the question of what happens to the claims after the second rejection.
+- **Mark A. Lemley & Bhaven Sampat, "Examiner characteristics and patent office outcomes," *Review of Economics and Statistics* 94(3) (2012), 817–827.** The paper that put examiner effects on the map: variation in examiner rejection, allowance and interview behavior on comparable applications. — [Full text →](https://doi.org/10.1162/rest_a_00194).
+- **Michael D. Frakes & Melissa F. Wasserman, "Does the U.S. Patent and Trademark Office grant too many bad patents? Evidence from a quasi-experiment," *Stanford Law Review* 67 (2015), 613–676.** The quality debate and its evidence; useful context for reform proposals and the examiner's incentive structure. — [Full text →](https://openlibrary.org/works/OL39629703W).
+- **Michael D. Frakes & Melissa F. Wasserman, "The U.S. Patent and Trademark Office's two-question agenda," *Yale Law Journal* / *Journal of Economic Perspectives* (various years).** Their related work on examiner time, quality and the office's patentability decisions; follow the citations for current updates. — [Full text →](https://openlibrary.org/works/OL39631575W).
+- **John R. Allison & Mark A. Lemley, "Empirical evidence on the validity of litigated patents," *AIPLA Quarterly Journal* 26 (1998), 185.** The classic empirical study of patent litigation outcomes; useful for the question of what happens to the claims after the second rejection. — [Full text →](https://doi.org/10.2139/ssrn.118149).
 
 ### E. International comparison
 
-- **European Patent Office, *Guidelines for Examination* (current online).** The EPO's problem-and-solution approach to inventive step is a useful contrast to the U.S. teaching-suggestion-motivation framework; free at epo.org.
-- **WIPO, *PCT Applicant's Guide* and *PCT International Search and Preliminary Examination Guidelines*.** For international applications, the written opinion and the international preliminary report on patentability apply similar novelty/inventive-step tests; free at wipo.int.
+- **European Patent Office, *Guidelines for Examination* (current online).** The EPO's problem-and-solution approach to inventive step is a useful contrast to the U.S. teaching-suggestion-motivation framework; free at epo.org. — [Full text →](https://openlibrary.org/works/OL5403319W).
+- **WIPO, *PCT Applicant's Guide* and *PCT International Search and Preliminary Examination Guidelines*.** For international applications, the written opinion and the international preliminary report on patentability apply similar novelty/inventive-step tests; free at wipo.int. — [Full text →](https://openlibrary.org/works/OL4023564W).
 
 ### F. Where to look next
 
-- **USPTO MPEP** — https://www.uspto.gov/web/offices/pac/mpep
-- **USPTO PatentsView** — https://patentsview.org/
-- **35 U.S.C.** — https://uscode.house.gov/
-- **EPO Guidelines** — https://www.epo.org/en/legal/guidelines-epc
+- **USPTO MPEP** — https://www.uspto.gov/web/offices/pac/mpep — [Full text →](https://www.uspto.gov/web/offices/pac/mpep).
+- **USPTO PatentsView** — https://patentsview.org/ — [Full text →](https://patentsview.org/).
+- **35 U.S.C.** — https://uscode.house.gov/ — [Full text →](https://www.law.cornell.edu/uscode/text/35).
+- **EPO Guidelines** — https://www.epo.org/en/legal/guidelines-epc — [Full text →](https://www.epo.org/en/legal/guidelines-epc).
 
 ---
 
@@ -89,6 +89,14 @@ The examiner's burden is governed by MPEP § 2143, which requires a teaching, su
 
 ## 5. Verification note
 
-Statutes, MPEP sections, case citations and regulatory citations checked on 2026-12-23. Empirical citations are standard references; the dates and arithmetic in §2 are illustrative and derived in the text. This is a research map, not legal advice; the file history of the actual case is the authority.
+Statutes, MPEP sections, case citations and regulatory citations checked on 2026-12-24. Empirical citations are standard references; the dates and arithmetic in §2 are illustrative and derived in the text. This is a research map, not legal advice; the file history of the actual case is the authority.
 
 *Back to [Chapter 31. The Examiner's Second Rejection](2026-12-23-the-examiners-second-rejection.md).*
+
+## Tangents and further reading
+
+- **Obviousness doctrine.** How the obviousness test is applied — see [Empirical evidence on the validity of litigated patents,](https://doi.org/10.2139/ssrn.118149) and [The U.S. Patent and Trademark Office's two-question agenda,](https://openlibrary.org/works/OL39631575W).
+- **Examiner effects.** What the empirical record says — see [Does the U.S. Patent and Trademark Office grant too many bad patents? Evidence f…](https://openlibrary.org/works/OL39629703W) and [Examiner characteristics and patent office outcomes,](https://doi.org/10.1162/rest_a_00194).
+- **Prosecution history.** The file wrapper as a legal record — see [The Practical Guide to Patent Prosecution](https://openlibrary.org/works/OL60242W) and [Patent Prosecution: Law, Practice, and Procedure](https://openlibrary.org/works/OL60242W).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

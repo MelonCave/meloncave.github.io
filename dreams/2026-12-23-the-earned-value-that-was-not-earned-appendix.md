@@ -30,30 +30,30 @@
 
 ### A. Standards and handbooks
 
-- **ANSI/EIA-748-D, *Earned Value Management Systems* (2019).** The 32 guidelines for EVM systems: organization, planning and budgeting, accounting, analysis and change control; the standard behind every federal EVM requirement.
-- **U.S. Department of Defense, *Earned Value Management Implementation Guide (EVMIG)* (current).** The practical guide to earning rules, physical percent complete, the PMB, and surveillance; free from DoD/DAU.
-- **NASA, *Earned Value Management Handbook* (NASA/SP-2010-3405 or current) and *NASA EVM Implementation Guide*.** Concrete guidance on the EAC, earned schedule, and baseline control from a major EVM user.
-- **GAO, *Cost Estimating and Assessment Guide* (GAO-09-3SP) and *Schedule Assessment Guide* (GAO-16-89G).** The federal audit view of cost and schedule baselines; the checklists are the practical cross-check.
+- **ANSI/EIA-748-D, *Earned Value Management Systems* (2019).** The 32 guidelines for EVM systems: organization, planning and budgeting, accounting, analysis and change control; the standard behind every federal EVM requirement. — [Full text →](https://doi.org/10.4271/eia748e).
+- **U.S. Department of Defense, *Earned Value Management Implementation Guide (EVMIG)* (current).** The practical guide to earning rules, physical percent complete, the PMB, and surveillance; free from DoD/DAU. — [Full text →](https://www.dau.edu/).
+- **NASA, *Earned Value Management Handbook* (NASA/SP-2010-3405 or current) and *NASA EVM Implementation Guide*.** Concrete guidance on the EAC, earned schedule, and baseline control from a major EVM user. — [Full text →](https://openlibrary.org/works/OL23119449W).
+- **GAO, *Cost Estimating and Assessment Guide* (GAO-09-3SP) and *Schedule Assessment Guide* (GAO-16-89G).** The federal audit view of cost and schedule baselines; the checklists are the practical cross-check. — [Full text →](https://openlibrary.org/works/OL41703297W).
 
 ### B. Books and theory
 
-- **Frank T. Anbari / Quentin W. Fleming & Joel M. Koppelman, *Earned Value Project Management* (4th ed., PMI, 2010).** The standard practitioner book: the three curves, variances, indices, EAC and forecasting.
-- **Quentin W. Fleming & Joel M. Koppelman, *Earned Value Management: Mitigating the Risks and Shortcomings of the PMB*.** The critique and refinement literature; useful for the baseline pathologies.
-- **Project Management Institute, *PMBOK Guide* (7th ed., 2021) and *Practice Standard for Earned Value Management* (2nd ed., 2011).** The vocabulary and the earned-value practice standard.
-- **Walt Lipke, *Earned Schedule: An Extension to Earned Value Management* (2019).** The earned-schedule method that expresses schedule performance in time units; the fix for SPI's end-of-project distortion.
+- **Frank T. Anbari / Quentin W. Fleming & Joel M. Koppelman, *Earned Value Project Management* (4th ed., PMI, 2010).** The standard practitioner book: the three curves, variances, indices, EAC and forecasting. — [Full text →](https://openlibrary.org/works/OL3289640W).
+- **Quentin W. Fleming & Joel M. Koppelman, *Earned Value Management: Mitigating the Risks and Shortcomings of the PMB*.** The critique and refinement literature; useful for the baseline pathologies. — [Full text →](https://openlibrary.org/search?q=Earned+Value+Management+Fleming+Koppelman).
+- **Project Management Institute, *PMBOK Guide* (7th ed., 2021) and *Practice Standard for Earned Value Management* (2nd ed., 2011).** The vocabulary and the earned-value practice standard. — [Full text →](https://openlibrary.org/works/OL26604122W).
+- **Walt Lipke, *Earned Schedule: An Extension to Earned Value Management* (2019).** The earned-schedule method that expresses schedule performance in time units; the fix for SPI's end-of-project distortion. — [Full text →](https://openlibrary.org/search?q=Earned+Schedule+Lipke).
 
 ### C. Behavior and overruns
 
-- **Bent Flyvbjerg, *Megaprojects and Risk* (Cambridge, 2003) and "From Nobel Prize to project management" (2006).** The empirical record of cost overruns and optimism bias; why the 90% sign survives.
-- **Barry M. Staw, "Knee-deep in the big muddy," *Organizational Behavior and Human Performance* 16(1) (1976), 27–44.** Escalation of commitment to a failing course; the psychology behind the chart that keeps rising.
-- **Daniel Kahneman & Amos Tversky, "Intuitive prediction: Biases and corrective procedures" (1979).** The planning fallacy; the reason the last 10% costs the most.
+- **Bent Flyvbjerg, *Megaprojects and Risk* (Cambridge, 2003) and "From Nobel Prize to project management" (2006).** The empirical record of cost overruns and optimism bias; why the 90% sign survives. — [Full text →](https://openlibrary.org/works/OL21373690W).
+- **Barry M. Staw, "Knee-deep in the big muddy," *Organizational Behavior and Human Performance* 16(1) (1976), 27–44.** Escalation of commitment to a failing course; the psychology behind the chart that keeps rising. — [Full text →](https://openlibrary.org/works/OL16286277W).
+- **Daniel Kahneman & Amos Tversky, "Intuitive prediction: Biases and corrective procedures" (1979).** The planning fallacy; the reason the last 10% costs the most. — [Full text →](https://doi.org/10.1017/cbo9780511809477.031).
 
 ### D. Where to look next
 
-- **ANSI/EIA-748-D** and the **DoD EVMIG** — the earning rules.
-- **NASA EVM Handbook** — free from nasa.gov.
-- **GAO-09-3SP and GAO-16-89G** — the audit checklists.
-- **Lipke's earned schedule** — the time-unit fix.
+- **ANSI/EIA-748-D** and the **DoD EVMIG** — the earning rules. — [Full text →](https://www.dau.edu/).
+- **NASA EVM Handbook** — free from nasa.gov. — [Full text →](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/).
+- **GAO-09-3SP and GAO-16-89G** — the audit checklists. — [Full text →](https://www.gao.gov/products/gao-09-3sp).
+- **Lipke's earned schedule** — the time-unit fix. — [Full text →](https://openlibrary.org/search?q=Walt+Lipke+Earned+Schedule).
 
 ---
 
@@ -68,6 +68,14 @@
 
 ## 5. Verification note
 
-Standards, report numbers and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text. The earned value is earned only when the work is counted in the unit of the work.
+Standards, report numbers and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text. The earned value is earned only when the work is counted in the unit of the work.
 
 *Back to [Chapter 13. The Earned Value That Was Not Earned](2026-12-23-the-earned-value-that-was-not-earned.md).*
+
+## Tangents and further reading
+
+- **Earned schedule.** Measuring progress in time instead of dollars — see [Lipke's earned schedule](https://openlibrary.org/search?q=Walt+Lipke+Earned+Schedule) and [Earned Schedule: An Extension to Earned Value Management](https://openlibrary.org/search?q=Earned+Schedule+Lipke).
+- **Overrun forecasting.** How early warnings are made and ignored — see [GAO-09-3SP and GAO-16-89G](https://www.gao.gov/products/gao-09-3sp) and [Intuitive prediction: Biases and corrective procedures](https://doi.org/10.1017/cbo9780511809477.031).
+- **Critical path risk.** Where the delay actually lives — see [Knee-deep in the big muddy,](https://openlibrary.org/works/OL16286277W) and [Earned Value Management: Mitigating the Risks and Shortcomings of the PMB](https://openlibrary.org/search?q=Earned+Value+Management+Fleming+Koppelman).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

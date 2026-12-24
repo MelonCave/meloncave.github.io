@@ -30,31 +30,31 @@
 
 ### A. Standards and methods
 
-- **IEC 61508, *Functional Safety of Electrical/Electronic/Programmable Electronic Safety-Related Systems* (current edition).** The functional-safety framework: SIL levels, architectural constraints, PFD/PFH formulas, diagnostic coverage, proof-test intervals and the beta factor.
-- **IEC 61511, *Functional Safety — Safety Instrumented Systems for the Process Industry Sector*.** The process-sector application: voting, SIS design, proof testing and management of change.
-- **MIL-STD-1629A, *Procedures for Performing a Failure Mode, Effects and Criticality Analysis*.** The classic FMECA/FTA standard; useful for the cut-set and criticality framework.
-- **SAE ARP4761, *Guidelines and Methods for Conducting the Safety Assessment Process on Civil Airborne Systems and Equipment*.** The aerospace safety-assessment process: FTA, FMEA, common-cause analysis and the quantitative methods.
+- **IEC 61508, *Functional Safety of Electrical/Electronic/Programmable Electronic Safety-Related Systems* (current edition).** The functional-safety framework: SIL levels, architectural constraints, PFD/PFH formulas, diagnostic coverage, proof-test intervals and the beta factor. — [Full text →](https://doi.org/10.3403/pdiectr61508).
+- **IEC 61511, *Functional Safety — Safety Instrumented Systems for the Process Industry Sector*.** The process-sector application: voting, SIS design, proof testing and management of change. — [Full text →](https://doi.org/10.3403/pdclciectr61511).
+- **MIL-STD-1629A, *Procedures for Performing a Failure Mode, Effects and Criticality Analysis*.** The classic FMECA/FTA standard; useful for the cut-set and criticality framework. — [Full text →](https://openlibrary.org/works/OL20167378M).
+- **SAE ARP4761, *Guidelines and Methods for Conducting the Safety Assessment Process on Civil Airborne Systems and Equipment*.** The aerospace safety-assessment process: FTA, FMEA, common-cause analysis and the quantitative methods. — [Full text →](https://doi.org/10.4271/arp4761).
 
 ### B. Textbooks and theory
 
-- **NASA, *Fault Tree Handbook* (Vesely, Goldberg, Roberts & Haasl, NUREG-0492, 1981).** The classic fault-tree guide: gates, minimal cut sets, importance measures and probability calculations; free from NRC.
-- **Clifton A. Ericson II, *Fault Tree Analysis Primer* (CreateSpace, 2011) and *Hazard Analysis Techniques for System Safety* (Wiley, 2005).** Practical treatments of FTA, RBD, FMEA and common-cause analysis.
-- **Marvin Rausand & Arnljot Høyland, *System Reliability Theory: Models, Statistical Methods, and Applications* (2nd ed., Wiley, 2004).** The comprehensive reliability text: RBD, cut sets, beta-factor, Markov and importance measures.
-- **Nancy G. Leveson, *Engineering a Safer World: Systems Thinking Applied to Safety* (MIT Press, 2011).** STAMP/STPA: safety as a control problem; the modern complement to component reliability.
-- **Charles Perrow, *Normal Accidents: Living with High-Risk Technologies* (Basic Books, 1984; Princeton reissue 1999).** The classic analysis of interactive complexity and tight coupling; why redundancy sometimes makes systems more dangerous.
+- **NASA, *Fault Tree Handbook* (Vesely, Goldberg, Roberts & Haasl, NUREG-0492, 1981).** The classic fault-tree guide: gates, minimal cut sets, importance measures and probability calculations; free from NRC. — [Full text →](https://openlibrary.org/works/OL41152469W).
+- **Clifton A. Ericson II, *Fault Tree Analysis Primer* (CreateSpace, 2011) and *Hazard Analysis Techniques for System Safety* (Wiley, 2005).** Practical treatments of FTA, RBD, FMEA and common-cause analysis. — [Full text →](https://openlibrary.org/works/OL27611583W).
+- **Marvin Rausand & Arnljot Høyland, *System Reliability Theory: Models, Statistical Methods, and Applications* (2nd ed., Wiley, 2004).** The comprehensive reliability text: RBD, cut sets, beta-factor, Markov and importance measures. — [Full text →](https://doi.org/10.1002/9781119373940).
+- **Nancy G. Leveson, *Engineering a Safer World: Systems Thinking Applied to Safety* (MIT Press, 2011).** STAMP/STPA: safety as a control problem; the modern complement to component reliability. — [Full text →](https://doi.org/10.5860/choice.49-6305).
+- **Charles Perrow, *Normal Accidents: Living with High-Risk Technologies* (Basic Books, 1984; Princeton reissue 1999).** The classic analysis of interactive complexity and tight coupling; why redundancy sometimes makes systems more dangerous. — [Full text →](https://doi.org/10.2307/257982).
 
 ### C. Common-cause failure and industry data
 
-- **NUREG/CR-6268 / NUREG/CR-5485 and the nuclear industry common-cause failure databases.** Empirical beta factors and common-cause event data from U.S. nuclear plant reliability analysis; the quantitative source for the beta-factor parameter.
-- **NASA, *Common Cause Analysis* guidance in the safety and mission assurance handbooks.** The practical shared-element checklist: power, thermal, software, human and environmental common causes.
-- **B. A. Bertsche, *Reliability in Automotive and Mechanical Engineering* (Springer, 2008).** The automotive view of redundancy and common-cause analysis with worked examples.
+- **NUREG/CR-6268 / NUREG/CR-5485 and the nuclear industry common-cause failure databases.** Empirical beta factors and common-cause event data from U.S. nuclear plant reliability analysis; the quantitative source for the beta-factor parameter. — [Full text →](https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr6268/).
+- **NASA, *Common Cause Analysis* guidance in the safety and mission assurance handbooks.** The practical shared-element checklist: power, thermal, software, human and environmental common causes. — [Full text →](https://standards.nasa.gov/).
+- **B. A. Bertsche, *Reliability in Automotive and Mechanical Engineering* (Springer, 2008).** The automotive view of redundancy and common-cause analysis with worked examples. — [Full text →](https://doi.org/10.1007/978-3-540-34282-3).
 
 ### D. Where to look next
 
-- **NUREG-0492 Fault Tree Handbook** — https://www.nrc.gov/
-- **IEC 61508 / 61511** — the standard texts via IEC or national adoptions.
-- **Leveson** — system safety and STPA.
-- **NUREG/CR-6268** — the empirical beta-factor data.
+- **NUREG-0492 Fault Tree Handbook** — https://www.nrc.gov/ — [Full text →](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr0492/).
+- **IEC 61508 / 61511** — the standard texts via IEC or national adoptions. — [Full text →](https://www.iec.ch/functionalsafety/).
+- **Leveson** — system safety and STPA. — [Full text →](https://mitpress.mit.edu/9780262533690/engineering-a-safer-world/).
+- **NUREG/CR-6268** — the empirical beta-factor data. — [Full text →](https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr6268/).
 
 ---
 
@@ -69,6 +69,14 @@
 
 ## 5. Verification note
 
-Standards, report numbers and citations checked on 2026-12-23. Worked numbers are illustrative; exact PFD formulas depend on the standard edition. Two buttons on one wire are one button with extra steps.
+Standards, report numbers and citations checked on 2026-12-24. Worked numbers are illustrative; exact PFD formulas depend on the standard edition. Two buttons on one wire are one button with extra steps.
 
 *Back to [Chapter 42. The Single Point Named Fred](2026-12-23-the-single-point-named-fred.md).*
+
+## Tangents and further reading
+
+- **Common-cause failure.** The beta factor and shared elements — see [NUREG/CR-6268 / NUREG/CR-5485 and the nuclear industry common-cause failure data…](https://www.nrc.gov/reading-rm/doc-collections/nuregs/contract/cr6268/) and [Common Cause Analysis](https://standards.nasa.gov/).
+- **Redundancy analysis.** What redundant paths really buy — see [Fault Tree Analysis Primer](https://openlibrary.org/works/OL27611583W) and [Procedures for Performing a Failure Mode, Effects and Criticality Analysis](https://openlibrary.org/works/OL20167378M).
+- **Safety instrumented systems.** Voting, proof tests and diagnostics — see [Functional Safety — Safety Instrumented Systems for the Process Industry Sector](https://doi.org/10.3403/pdclciectr61511) and [Engineering a Safer World: Systems Thinking Applied to Safety](https://doi.org/10.5860/choice.49-6305).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

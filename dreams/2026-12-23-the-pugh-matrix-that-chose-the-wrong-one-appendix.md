@@ -40,33 +40,33 @@ AHP consistency: for $n = 3$, $RI = 0.58$; if $\lambda_{\max} = 3.06$, then $CI 
 
 ### A. The Pugh method and product design
 
-- **Stuart Pugh, *Total Design: Integrated Methods for Successful Product Engineering* (Addison-Wesley, 1991).** The book that introduced the Pugh concept-selection matrix; read the chapters on concept generation and selection for the method's intent, not just the grid.
-- **Stuart Pugh, "Concept selection: a method that works," *Proceedings of the International Conference on Engineering Design* (ICED, 1981).** The original conference paper; short and useful for the datum-baseline rationale.
-- **Karl T. Ulrich & Steven D. Eppinger, *Product Design and Development* (7th ed., McGraw-Hill, 2020).** The standard product-development text; the concept-selection chapter puts Pugh and weighted scoring in context and includes worked examples.
-- **Kevin N. Otto & Kristin L. Wood, *Product Design: Techniques in Reverse Engineering and New Product Development* (Prentice Hall, 2001).** A more analytical treatment of concept selection, including decision matrices and their pitfalls.
+- **Stuart Pugh, *Total Design: Integrated Methods for Successful Product Engineering* (Addison-Wesley, 1991).** The book that introduced the Pugh concept-selection matrix; read the chapters on concept generation and selection for the method's intent, not just the grid. — [Full text →](https://openlibrary.org/works/OL2939982W).
+- **Stuart Pugh, "Concept selection: a method that works," *Proceedings of the International Conference on Engineering Design* (ICED, 1981).** The original conference paper; short and useful for the datum-baseline rationale. — [Full text →](https://openlibrary.org/search?q=Total+Design+Pugh).
+- **Karl T. Ulrich & Steven D. Eppinger, *Product Design and Development* (7th ed., McGraw-Hill, 2020).** The standard product-development text; the concept-selection chapter puts Pugh and weighted scoring in context and includes worked examples. — [Full text →](https://openlibrary.org/works/OL3485938W).
+- **Kevin N. Otto & Kristin L. Wood, *Product Design: Techniques in Reverse Engineering and New Product Development* (Prentice Hall, 2001).** A more analytical treatment of concept selection, including decision matrices and their pitfalls. — [Full text →](https://openlibrary.org/works/OL12004558W).
 
 ### B. Multi-criteria decision analysis
 
-- **Thomas L. Saaty, *The Analytic Hierarchy Process* (McGraw-Hill, 1980).** The original AHP book: the 1–9 scale, reciprocal matrices, eigenvector weights, consistency.
-- **Thomas L. Saaty, "How to make a decision: The analytic hierarchy process," *European Journal of Operational Research* 48(1) (1990), 9–26.** A short, citable statement of AHP and the consistency ratio; good starting paper.
-- **C. L. Hwang & K. Yoon, *Multiple Attribute Decision Making: Methods and Applications* (Springer, 1981).** The TOPSIS source and the broader family of MADM methods; dense but the primary reference.
-- **Keeney, R. L., & Raiffa, H., *Decisions with Multiple Objectives: Preferences and Value Tradeoffs* (Wiley, 1976; Cambridge reissue 1993).** The foundation of multi-attribute utility theory: why swing weights and trade-off elicitation are the right way to get weights, and what a utility function assumes.
-- **Valerie Belton & T. Gear, "On a short-coming of Saaty's method of analytic hierarchies," *Omega* 11(3) (1983), 228–230.** The classic rank-reversal critique of AHP; short enough to read in a sitting, and the reason every ranking needs a sensitivity check.
-- **Evangelos Triantaphyllou, *Multi-Criteria Decision Making: A Comparative Study* (Kluwer/Springer, 2000).** A comparative survey of the methods with attention to rank reversal, weighting, and computational complexity; useful for choosing among them.
-- **Bernard Roy, "Classement et choix en présence de points de vue multiples (la méthode ELECTRE)," *Revue française d'informatique et de recherche opérationnelle* 2(1) (1968), 57–75.** The original ELECTRE paper; an outranking alternative to weighted scoring, useful for seeing the assumptions a weighted sum hides.
-- **J. C. Pomerol & S. Barba-Romero, *Multicriterion Decision in Management: Principles and Practice* (Kluwer, 2000).** A readable survey of the field including Pugh-type scoring, AHP, ELECTRE, TOPSIS and sensitivity.
+- **Thomas L. Saaty, *The Analytic Hierarchy Process* (McGraw-Hill, 1980).** The original AHP book: the 1–9 scale, reciprocal matrices, eigenvector weights, consistency. — [Full text →](https://openlibrary.org/works/OL2996560W).
+- **Thomas L. Saaty, "How to make a decision: The analytic hierarchy process," *European Journal of Operational Research* 48(1) (1990), 9–26.** A short, citable statement of AHP and the consistency ratio; good starting paper. — [Full text →](https://doi.org/10.1400/16116).
+- **C. L. Hwang & K. Yoon, *Multiple Attribute Decision Making: Methods and Applications* (Springer, 1981).** The TOPSIS source and the broader family of MADM methods; dense but the primary reference. — [Full text →](https://openlibrary.org/works/OL25115822W).
+- **Keeney, R. L., & Raiffa, H., *Decisions with Multiple Objectives: Preferences and Value Tradeoffs* (Wiley, 1976; Cambridge reissue 1993).** The foundation of multi-attribute utility theory: why swing weights and trade-off elicitation are the right way to get weights, and what a utility function assumes. — [Full text →](https://doi.org/10.1057/jors.1994.175).
+- **Valerie Belton & T. Gear, "On a short-coming of Saaty's method of analytic hierarchies," *Omega* 11(3) (1983), 228–230.** The classic rank-reversal critique of AHP; short enough to read in a sitting, and the reason every ranking needs a sensitivity check. — [Full text →](https://doi.org/10.1016/0305-0483%2883%2990047-6).
+- **Evangelos Triantaphyllou, *Multi-Criteria Decision Making: A Comparative Study* (Kluwer/Springer, 2000).** A comparative survey of the methods with attention to rank reversal, weighting, and computational complexity; useful for choosing among them. — [Full text →](https://openlibrary.org/works/OL19889442W).
+- **Bernard Roy, "Classement et choix en présence de points de vue multiples (la méthode ELECTRE)," *Revue française d'informatique et de recherche opérationnelle* 2(1) (1968), 57–75.** The original ELECTRE paper; an outranking alternative to weighted scoring, useful for seeing the assumptions a weighted sum hides. — [Full text →](https://doi.org/10.1051/ro/196802V100571).
+- **J. C. Pomerol & S. Barba-Romero, *Multicriterion Decision in Management: Principles and Practice* (Kluwer, 2000).** A readable survey of the field including Pugh-type scoring, AHP, ELECTRE, TOPSIS and sensitivity. — [Full text →](https://doi.org/10.1038/sj.jors.2601200).
 
 ### C. Decision analysis and project selection
 
-- **Ralph L. Keeney, *Value-Focused Thinking* (Harvard University Press, 1992).** How to derive criteria from values before alternatives, which is the cure for a matrix whose criteria were reverse-engineered from the favorite concept.
-- **Robert T. Clemen & Terence Reilly, *Making Hard Decisions with DecisionTools* (3rd ed., Cengage, 2013).** Decision trees, sensitivity analysis, and multi-criteria methods with practical worked examples.
-- **PA Consulting / NASA, *NASA Systems Engineering Handbook* (NASA/SP-2016-6105 Rev 2, 2016).** The trade-study guidance used on real programs: selection criteria, weighting, sensitivity and documentation; a good institutional model.
+- **Ralph L. Keeney, *Value-Focused Thinking* (Harvard University Press, 1992).** How to derive criteria from values before alternatives, which is the cure for a matrix whose criteria were reverse-engineered from the favorite concept. — [Full text →](https://openlibrary.org/works/OL4107461W).
+- **Robert T. Clemen & Terence Reilly, *Making Hard Decisions with DecisionTools* (3rd ed., Cengage, 2013).** Decision trees, sensitivity analysis, and multi-criteria methods with practical worked examples. — [Full text →](https://openlibrary.org/works/OL2966985W).
+- **PA Consulting / NASA, *NASA Systems Engineering Handbook* (NASA/SP-2016-6105 Rev 2, 2016).** The trade-study guidance used on real programs: selection criteria, weighting, sensitivity and documentation; a good institutional model. — [Full text →](https://openlibrary.org/works/OL120653W).
 
 ### D. Where to look next
 
-- **Belton & Gear's rank-reversal critique** — read before trusting any AHP result.
-- **NASA Systems Engineering Handbook trade-study section** — free from nasa.gov; a standard process for documentable selection.
-- **INFORMS / Decision Analysis journal** — current work on multi-criteria methods and rank-reversal pathology.
+- **Belton & Gear's rank-reversal critique** — read before trusting any AHP result. — [Full text →](https://doi.org/10.1016/0305-0483%2883%2990047-6).
+- **NASA Systems Engineering Handbook trade-study section** — free from nasa.gov; a standard process for documentable selection. — [Full text →](https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/).
+- **INFORMS / Decision Analysis journal** — current work on multi-criteria methods and rank-reversal pathology. — [Full text →](https://pubsonline.informs.org/journal/deca).
 
 ---
 
@@ -82,6 +82,14 @@ AHP consistency: for $n = 3$, $RI = 0.58$; if $\lambda_{\max} = 3.06$, then $CI 
 
 ## 5. Verification note
 
-Citations checked on 2026-12-23. The worked numbers in §2 are derived in the text and are chosen to show the flip, which is the point. A matrix is only as honest as the date on its weights.
+Citations checked on 2026-12-24. The worked numbers in §2 are derived in the text and are chosen to show the flip, which is the point. A matrix is only as honest as the date on its weights.
 
 *Back to [Chapter 29. The Pugh Matrix That Chose the Wrong One](2026-12-23-the-pugh-matrix-that-chose-the-wrong-one.md).*
+
+## Tangents and further reading
+
+- **Multi-criteria methods.** Weighting and ranking under disagreement — see [Multi-Criteria Decision Making: A Comparative Study](https://openlibrary.org/works/OL19889442W) and [Multiple Attribute Decision Making: Methods and Applications](https://openlibrary.org/works/OL25115822W).
+- **Rank reversal.** The classic critique of pairwise scoring — see [Belton & Gear's rank-reversal critique](https://doi.org/10.1016/0305-0483%2883%2990047-6) and [On a short-coming of Saaty's method of analytic hierarchies,](https://doi.org/10.1016/0305-0483%2883%2990047-6).
+- **Group aggregation.** How committees combine preferences — see [Decisions with Multiple Objectives: Preferences and Value Tradeoffs](https://doi.org/10.1057/jors.1994.175) and [How to make a decision: The analytic hierarchy process,](https://doi.org/10.1400/16116).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

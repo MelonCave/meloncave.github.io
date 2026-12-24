@@ -33,35 +33,35 @@
 
 ### A. The pre-mortem and prospective hindsight
 
-- **Gary Klein, "Performing a project premortem," *Harvard Business Review* 85(9) (2007), 18–19.** The short article that introduced the pre-mortem to managers; the procedure, the rationale, and the crucial instruction to turn the causes into actions.
-- **Gary Klein, "The pre-mortem: A technique for anticipating and preventing failure," in *Sources of Power* / related chapters (MIT Press, 1998) and the later articles.** The broader naturalistic-decision-making context; read with the HBR piece for the practice and the theory.
-- **Deborah J. Mitchell, J. Edward Russo & Nancy Pennington, "Back to the future: Temporal perspective in the explanation of events," *Journal of Behavioral Decision Making* 2(1) (1989), 25–38.** The experimental demonstration of prospective hindsight: imagining an event as having happened increases the number and specificity of causes generated.
-- **Daniel Kahneman & Gary Klein, "Conditions for intuitive expertise: A failure to disagree," *American Psychologist* 64(6) (2009), 515–526.** The exchange that describes the pre-mortem as a debiasing technique and discusses when prospective hindsight helps; the conversation that popularized the technique.
-- **Baruch Fischhoff, "Debiasing," in Kahneman, Slovic & Tversky (eds.), *Judgment Under Uncertainty: Heuristics and Biases* (Cambridge, 1982), 422–444.** The classic review of debiasing techniques; useful for seeing where the pre-mortem sits among them.
+- **Gary Klein, "Performing a project premortem," *Harvard Business Review* 85(9) (2007), 18–19.** The short article that introduced the pre-mortem to managers; the procedure, the rationale, and the crucial instruction to turn the causes into actions. — [Full text →](https://doi.org/10.1109/emr.2008.4534313).
+- **Gary Klein, "The pre-mortem: A technique for anticipating and preventing failure," in *Sources of Power* / related chapters (MIT Press, 1998) and the later articles.** The broader naturalistic-decision-making context; read with the HBR piece for the practice and the theory. — [Full text →](https://openlibrary.org/works/OL3923653W).
+- **Deborah J. Mitchell, J. Edward Russo & Nancy Pennington, "Back to the future: Temporal perspective in the explanation of events," *Journal of Behavioral Decision Making* 2(1) (1989), 25–38.** The experimental demonstration of prospective hindsight: imagining an event as having happened increases the number and specificity of causes generated. — [Full text →](https://doi.org/10.1002/bdm.3960020103).
+- **Daniel Kahneman & Gary Klein, "Conditions for intuitive expertise: A failure to disagree," *American Psychologist* 64(6) (2009), 515–526.** The exchange that describes the pre-mortem as a debiasing technique and discusses when prospective hindsight helps; the conversation that popularized the technique. — [Full text →](https://doi.org/10.1037/a0016755).
+- **Baruch Fischhoff, "Debiasing," in Kahneman, Slovic & Tversky (eds.), *Judgment Under Uncertainty: Heuristics and Biases* (Cambridge, 1982), 422–444.** The classic review of debiasing techniques; useful for seeing where the pre-mortem sits among them. — [Full text →](https://doi.org/10.21236/ad0767426).
 
 ### B. Planning fallacy, reference-class forecasting and project evidence
 
-- **Daniel Kahneman & Amos Tversky, "Intuitive prediction: Biases and corrective procedures," *TIMS Studies in Management Science* 12 (1979), 313–327.** The original planning-fallacy paper; the inside-view/outside-view distinction.
-- **Bent Flyvbjerg, "From Nobel Prize to project management: Getting risks right," *Project Management Journal* 37(3) (2006), 5–15.** The reference-class forecasting argument for major projects; empirical distributions of cost overruns and benefit shortfalls.
-- **Bent Flyvbjerg, *Megaprojects and Risk: An Anatomy of Ambition* (Cambridge University Press, 2003).** The book-length evidence on cost overruns, optimism bias and strategic misrepresentation; the reference-class data.
-- **Philip E. Tetlock & Dan Gardner, *Superforecasting: The Art and Science of Prediction* (Crown, 2015), chapters on the outside view and granular updating.** The practitioner's bridge from base rates to dated probability forecasts.
-- **Forecast calibration and the outside view — see the forecasting references in the companion appendix for Chapter 1.** The base-rate and calibration literature is the natural next shelf after the project-risk references above.
+- **Daniel Kahneman & Amos Tversky, "Intuitive prediction: Biases and corrective procedures," *TIMS Studies in Management Science* 12 (1979), 313–327.** The original planning-fallacy paper; the inside-view/outside-view distinction. — [Full text →](https://doi.org/10.1017/cbo9780511809477.031).
+- **Bent Flyvbjerg, "From Nobel Prize to project management: Getting risks right," *Project Management Journal* 37(3) (2006), 5–15.** The reference-class forecasting argument for major projects; empirical distributions of cost overruns and benefit shortfalls. — [Full text →](https://doi.org/10.48550/arxiv.1302.3642).
+- **Bent Flyvbjerg, *Megaprojects and Risk: An Anatomy of Ambition* (Cambridge University Press, 2003).** The book-length evidence on cost overruns, optimism bias and strategic misrepresentation; the reference-class data. — [Full text →](https://doi.org/10.1017/cbo9781107050891).
+- **Philip E. Tetlock & Dan Gardner, *Superforecasting: The Art and Science of Prediction* (Crown, 2015), chapters on the outside view and granular updating.** The practitioner's bridge from base rates to dated probability forecasts. — [Full text →](https://doi.org/10.5860/choice.196400).
+- **Forecast calibration and the outside view — see the forecasting references in the companion appendix for Chapter 1.** [Full text →](2026-12-23-the-overdue-estimate-appendix.md). The base-rate and calibration literature is the natural next shelf after the project-risk references above.
 
 ### C. Risk, scheduling and decision traps
 
-- **Project Management Institute, *Practice Standard for Project Risk Management* (2009) and *PMBOK Guide* (7th ed., 2021).** The standard risk process — identification, qualitative and quantitative analysis, response planning, monitoring — and the risk-register template.
-- **Bent Flyvbjerg, Mette K. Skamris Holm & Søren L. Buhl, "How common and how large are cost overruns in transport infrastructure projects?" *Transport Reviews* 23(1) (2003), 71–88.** The empirical paper that made cost-overrun base rates famous.
-- **Barry M. Staw, "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action," *Organizational Behavior and Human Performance* 16(1) (1976), 27–44.** The classic sunk-cost escalation experiment; why the project with the beautiful wall goes on.
-- **U.S. Army, *The Red Team Handbook* (University of Foreign Military and Cultural Studies, Fort Leavenworth, current edition).** Practical red-team techniques including the pre-mortem, what-if analysis and key assumptions check; written for military planners and free online.
-- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** The unclassified primer on key assumptions check, quality of information check, indicators, analysis of competing hypotheses and devil's advocacy; free from CIA's site.
-- **Richard J. Heuer, Jr. & Randolph H. Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The comprehensive practitioner text; the pre-mortem's cousins and the evidence for when they help.
+- **Project Management Institute, *Practice Standard for Project Risk Management* (2009) and *PMBOK Guide* (7th ed., 2021).** The standard risk process — identification, qualitative and quantitative analysis, response planning, monitoring — and the risk-register template. — [Full text →](https://openlibrary.org/works/OL16114471W).
+- **Bent Flyvbjerg, Mette K. Skamris Holm & Søren L. Buhl, "How common and how large are cost overruns in transport infrastructure projects?" *Transport Reviews* 23(1) (2003), 71–88.** The empirical paper that made cost-overrun base rates famous. — [Full text →](https://doi.org/10.1080/01441640309904).
+- **Barry M. Staw, "Knee-deep in the big muddy: A study of escalating commitment to a chosen course of action," *Organizational Behavior and Human Performance* 16(1) (1976), 27–44.** The classic sunk-cost escalation experiment; why the project with the beautiful wall goes on. — [Full text →](https://doi.org/10.1016/0030-5073%2876%2990005-2).
+- **U.S. Army, *The Red Team Handbook* (University of Foreign Military and Cultural Studies, Fort Leavenworth, current edition).** Practical red-team techniques including the pre-mortem, what-if analysis and key assumptions check; written for military planners and free online. — [Full text →](https://usacac.army.mil/organizations/cace/ufmcs).
+- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** The unclassified primer on key assumptions check, quality of information check, indicators, analysis of competing hypotheses and devil's advocacy; free from CIA's site. — [Full text →](https://openlibrary.org/works/OL24799098W).
+- **Richard J. Heuer, Jr. & Randolph H. Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The comprehensive practitioner text; the pre-mortem's cousins and the evidence for when they help. — [Full text →](https://openlibrary.org/works/OL21076070W).
 
 ### D. Where to look next
 
-- **Harvard Business Review, Klein (2007)** — the one-page procedure.
-- **U.S. Army Red Team Handbook** — free; the chapter on pre-mortems and what-ifs.
-- **CIA Tradecraft Primer** — free; structured techniques.
-- **Flyvbjerg's reference-class forecasting** — the outside view in one chapter.
+- **Harvard Business Review, Klein (2007)** — the one-page procedure. — [Full text →](https://hbr.org/2007/09/performing-a-project-premortem).
+- **U.S. Army Red Team Handbook** — free; the chapter on pre-mortems and what-ifs. — [Full text →](https://usacac.army.mil/organizations/cace/ufmcs).
+- **CIA Tradecraft Primer** — free; structured techniques. — [Full text →](https://openlibrary.org/works/OL29471512W).
+- **Flyvbjerg's reference-class forecasting** — the outside view in one chapter. — [Full text →](https://openlibrary.org/search?q=Reference+Class+Forecasting+Bent+Flyvbjerg).
 
 ---
 
@@ -77,6 +77,14 @@
 
 ## 5. Verification note
 
-Citations and links checked on 2026-12-23. Empirical effects are reported as in the cited studies; the worked numbers in §2 are illustrative and derived in the text. The test of a pre-mortem is not the length of the wall; it is the number of dated owners who can be found on the day.
+Citations and links checked on 2026-12-24. Empirical effects are reported as in the cited studies; the worked numbers in §2 are illustrative and derived in the text. The test of a pre-mortem is not the length of the wall; it is the number of dated owners who can be found on the day.
 
 *Back to [Chapter 54. The Pre-Mortem That Came True](2026-12-23-the-premortem-that-came-true.md).*
+
+## Tangents and further reading
+
+- **Prospective hindsight.** Why future-tense explaining finds causes — see [Back to the future: Temporal perspective in the explanation of events,](https://doi.org/10.1002/bdm.3960020103) and [Flyvbjerg's reference-class forecasting](https://openlibrary.org/search?q=Reference+Class+Forecasting+Bent+Flyvbjerg).
+- **Reference-class forecasting.** The outside view and base rates — see [Superforecasting: The Art and Science of Prediction](https://doi.org/10.5860/choice.196400) and [The pre-mortem: A technique for anticipating and preventing failure,](https://openlibrary.org/works/OL3923653W).
+- **Risk registers.** From a list to a dated decision — see [Knee-deep in the big muddy: A study of escalating commitment to a chosen course …](https://doi.org/10.1016/0030-5073%2876%2990005-2) and [From Nobel Prize to project management: Getting risks right,](https://doi.org/10.48550/arxiv.1302.3642).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

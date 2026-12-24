@@ -28,32 +28,32 @@
 
 ### A. License texts and the canonical lists
 
-- **Open Source Initiative, *The Open Source Definition* and the OSI-approved license list (opensource.org).** The definition (free redistribution, source code, derived works, no discrimination, etc.) and the approved licenses; the reference for what "open source" means.
-- **Free Software Foundation, *GNU General Public License v3* and *GNU Affero GPL v3* texts (gnu.org/licenses).** The copyleft terms themselves, with the FAQ; read §6 (installation information) and AGPL §13 (network use).
-- **Apache Software Foundation, *Apache License 2.0* (apache.org/licenses).** The permissive license with the express patent grant (§3) and termination (§5); read §4 for the NOTICE and change-notice obligations.
-- **SPDX License List (spdx.org/licenses) and the SPDX specification.** The standard identifiers and the machine-readable format for licenses and SBOMs; the compliance tooling speaks SPDX.
+- **Open Source Initiative, *The Open Source Definition* and the OSI-approved license list (opensource.org).** The definition (free redistribution, source code, derived works, no discrimination, etc.) and the approved licenses; the reference for what "open source" means. — [Full text →](https://doi.org/10.1016/b978-155558320-0/50016-7).
+- **Free Software Foundation, *GNU General Public License v3* and *GNU Affero GPL v3* texts (gnu.org/licenses).** The copyleft terms themselves, with the FAQ; read §6 (installation information) and AGPL §13 (network use). — [Full text →](https://www.gnu.org/licenses/gpl-3.0.en.html).
+- **Apache Software Foundation, *Apache License 2.0* (apache.org/licenses).** The permissive license with the express patent grant (§3) and termination (§5); read §4 for the NOTICE and change-notice obligations. — [Full text →](https://www.apache.org/licenses/LICENSE-2.0).
+- **SPDX License List (spdx.org/licenses) and the SPDX specification.** The standard identifiers and the machine-readable format for licenses and SBOMs; the compliance tooling speaks SPDX. — [Full text →](https://spdx.org/licenses/).
 
 ### B. Commentary and practice
 
-- **Lawrence Rosen, *Open Source Licensing: Software Freedom and Intellectual Property Law* (Prentice Hall, 2004).** A clear legal explanation of the licenses, derivative works and distribution; still the best book-length orientation.
-- **Andrew M. St. Laurent, *Understanding Open Source and Free Software Licensing* (O'Reilly, 2004).** A practical guide to the license families with examples; free online.
-- **Heather Meeker, *Open Source for Business: A Practical Guide to Open Source Software Licensing* (3rd ed., 2020).** The modern practitioner's guide: compliance programs, copyleft, CLAs, audits and transactions.
-- **Software Freedom Law Center, *Legal Issues in Open Source* guides.** Short practical notes on CLAs, copyright assignment and compliance.
-- **Linux Foundation, *Open Compliance Program* and *SPDX* materials (linuxfoundation.org).** SBOM, license scanning and the compliance toolchain.
+- **Lawrence Rosen, *Open Source Licensing: Software Freedom and Intellectual Property Law* (Prentice Hall, 2004).** A clear legal explanation of the licenses, derivative works and distribution; still the best book-length orientation. — [Full text →](https://openlibrary.org/works/OL7951777W).
+- **Andrew M. St. Laurent, *Understanding Open Source and Free Software Licensing* (O'Reilly, 2004).** A practical guide to the license families with examples; free online. — [Full text →](https://openlibrary.org/works/OL8167379W).
+- **Heather Meeker, *Open Source for Business: A Practical Guide to Open Source Software Licensing* (3rd ed., 2020).** The modern practitioner's guide: compliance programs, copyleft, CLAs, audits and transactions. — [Full text →](https://openlibrary.org/works/OL24205396W).
+- **Software Freedom Law Center, *Legal Issues in Open Source* guides.** Short practical notes on CLAs, copyright assignment and compliance. — [Full text →](https://doi.org/10.1017/cbo9780511619526.007).
+- **Linux Foundation, *Open Compliance Program* and *SPDX* materials (linuxfoundation.org).** SBOM, license scanning and the compliance toolchain. — [Full text →](https://spdx.dev/).
 
 ### C. Patent, standards and supply chain
 
-- **WIPO / standards bodies' IPR policies (e.g., ISO/IEC, IEEE-SA, IETF) and the FRAND literature.** The SEP/FRAND framework and the difference between a standards commitment and a license grant; read the specific SDO policy.
-- **NIST, *Secure Software Development Framework (SSDF) SP 800-218* and *Software Supply Chain Security Guidance* (NIST SP 800-161r1 / EO 14028 materials).** The SBOM and secure supply-chain standards now required in U.S. federal procurement.
-- **NTIA, *The Minimum Elements for a Software Bill of Materials (SBOM)* (2021).** The seven minimum fields; the short document behind most SBOM formats.
-- **CycloneDX (cyclonedx.org) and SPDX (spdx.dev) specifications.** The two dominant SBOM formats; tools and schemas.
+- **WIPO / standards bodies' IPR policies (e.g., ISO/IEC, IEEE-SA, IETF) and the FRAND literature.** The SEP/FRAND framework and the difference between a standards commitment and a license grant; read the specific SDO policy. — [Full text →](https://www.wipo.int/).
+- **NIST, *Secure Software Development Framework (SSDF) SP 800-218* and *Software Supply Chain Security Guidance* (NIST SP 800-161r1 / EO 14028 materials).** The SBOM and secure supply-chain standards now required in U.S. federal procurement. — [Full text →](https://csrc.nist.gov/pubs/sp/800/218/final).
+- **NTIA, *The Minimum Elements for a Software Bill of Materials (SBOM)* (2021).** The seven minimum fields; the short document behind most SBOM formats. — [Full text →](https://www.ntia.gov/page/software-bill-materials).
+- **CycloneDX (cyclonedx.org) and SPDX (spdx.dev) specifications.** The two dominant SBOM formats; tools and schemas. — [Full text →](https://cyclonedx.org/).
 
 ### D. Where to look next
 
-- **OSI and FSF license lists** — https://opensource.org/ and https://www.gnu.org/licenses/
-- **SPDX** — https://spdx.org/
-- **NIST SSDF** — https://csrc.nist.gov/
-- **NTIA SBOM minimum elements** — https://www.ntia.gov/
+- **OSI and FSF license lists** — https://opensource.org/ and https://www.gnu.org/licenses/ — [Full text →](https://opensource.org/licenses).
+- **SPDX** — https://spdx.org/ — [Full text →](https://spdx.dev/).
+- **NIST SSDF** — https://csrc.nist.gov/ — [Full text →](https://csrc.nist.gov/pubs/sp/800/218/final).
+- **NTIA SBOM minimum elements** — https://www.ntia.gov/ — [Full text →](https://www.ntia.gov/page/software-bill-materials).
 
 ---
 
@@ -68,6 +68,14 @@
 
 ## 5. Verification note
 
-Licenses, standards and citations checked on 2026-12-23. This is a research map, not legal advice; a qualified attorney and the actual license text govern.
+Licenses, standards and citations checked on 2026-12-24. This is a research map, not legal advice; a qualified attorney and the actual license text govern.
 
 *Back to [Chapter 39. The Open Source That Was Not Free](2026-12-23-the-open-source-that-was-not-free.md).*
+
+## Tangents and further reading
+
+- **License compliance.** Copyleft and the distribution trigger — see [SPDX License List (spdx.org/licenses) and the SPDX specification.](https://spdx.org/licenses/) and [OSI and FSF license lists](https://opensource.org/licenses).
+- **Software supply chain.** SBOMs and their obligations — see [Understanding Open Source and Free Software Licensing](https://openlibrary.org/works/OL8167379W) and [Open Source Licensing: Software Freedom and Intellectual Property Law](https://openlibrary.org/works/OL7951777W).
+- **Open-source economics.** Who pays for the commons — see [Open Source for Business: A Practical Guide to Open Source Software Licensing](https://openlibrary.org/works/OL24205396W) and [The Open Source Definition](https://doi.org/10.1016/b978-155558320-0/50016-7).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

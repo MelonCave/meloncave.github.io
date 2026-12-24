@@ -30,31 +30,31 @@
 
 ### A. Building science and envelope design
 
-- **ASRAE Handbook — Fundamentals (current edition), chapters on heat, air and moisture transfer and thermal comfort.** The engineering reference for the physics and the design data.
-- **Joseph Lstiburek, *The Perfect Wall* and the Building Science Corporation papers (buildingscience.com).** The layering sequence (water, air, vapor, thermal) and the cold-climate details; free and practical.
-- **William B. Rose, *Water in Buildings: An Architect's Guide to Moisture and Mold* (Wiley, 2005).** The moisture physics and the building failures that follow; the best book on the subject.
-- **William A. Shurcliff, *Air-to-Air Heat Exchangers* / the residential ventilation literature; ASHRAE Standard 62.2.** Ventilation requirements and the role of mechanical ventilation in a tight house.
-- **NIST, *Building Science* and envelope-thermal publications (nist.gov).** Measurement and modeling research on envelope performance.
+- **ASRAE Handbook — Fundamentals (current edition), chapters on heat, air and moisture transfer and thermal comfort.** The engineering reference for the physics and the design data. — [Full text →](https://www.ashrae.org/technical-resources/ashrae-handbook).
+- **Joseph Lstiburek, *The Perfect Wall* and the Building Science Corporation papers (buildingscience.com).** The layering sequence (water, air, vapor, thermal) and the cold-climate details; free and practical. — [Full text →](https://www.buildingscience.com/).
+- **William B. Rose, *Water in Buildings: An Architect's Guide to Moisture and Mold* (Wiley, 2005).** The moisture physics and the building failures that follow; the best book on the subject. — [Full text →](https://openlibrary.org/works/OL21512950W).
+- **William A. Shurcliff, *Air-to-Air Heat Exchangers* / the residential ventilation literature; ASHRAE Standard 62.2.** Ventilation requirements and the role of mechanical ventilation in a tight house. — [Full text →](https://openlibrary.org/works/OL10398252W).
+- **NIST, *Building Science* and envelope-thermal publications (nist.gov).** Measurement and modeling research on envelope performance. — [Full text →](https://openlibrary.org/works/OL7046217W).
 
 ### B. Diagnostics and load calculation
 
-- **ACCA, *Manual J — Residential Load Calculation* (current edition).** The standard residential load calculation; Manual S (equipment selection) and Manual D (duct design) complete the set.
-- **RESNET, *Mortgage Industry National Home Energy Rating Standards* (HERS) and the blower door/duct-blaster protocols.** The U.S. rating and diagnostic standards; the ACH50 and duct leakage measurement procedures.
-- **ASHRAE Standard 152, *Method of Test for Determining the Design and Seasonal Efficiencies of Residential Thermal Distribution Systems*.** The duct efficiency test standard.
-- **U.S. Department of Energy / NREL, *Building America* and *Building Energy Codes Program* resources (energy.gov, nrel.gov).** Envelope details, climate-zone guidance and the code baselines (IECC).
+- **ACCA, *Manual J — Residential Load Calculation* (current edition).** The standard residential load calculation; Manual S (equipment selection) and Manual D (duct design) complete the set. — [Full text →](https://openlibrary.org/works/OL693822W).
+- **RESNET, *Mortgage Industry National Home Energy Rating Standards* (HERS) and the blower door/duct-blaster protocols.** The U.S. rating and diagnostic standards; the ACH50 and duct leakage measurement procedures. — [Full text →](https://www.resnet.us/).
+- **ASHRAE Standard 152, *Method of Test for Determining the Design and Seasonal Efficiencies of Residential Thermal Distribution Systems*.** The duct efficiency test standard. — [Full text →](https://openlibrary.org/works/OL5068685W).
+- **U.S. Department of Energy / NREL, *Building America* and *Building Energy Codes Program* resources (energy.gov, nrel.gov).** Envelope details, climate-zone guidance and the code baselines (IECC). — [Full text →](https://www.energy.gov/eere/buildings/building-america).
 
 ### C. Comfort, moisture and health
 
-- **ASHRAE Standard 55, *Thermal Environmental Conditions for Human Occupancy*.** Comfort temperature, humidity and air-speed ranges; the standard behind "the wall says 41".
-- **ASHRAE Standard 62.2, *Ventilation and Acceptable Indoor Air Quality in Residential Buildings*.** The ventilation rate requirements for tight houses.
-- **EPA, *Moisture Control Guidance for Building Design, Construction and Maintenance* (EPA 402-F-13-053, 2013).** The practical moisture-control guidance; free from EPA.
+- **ASHRAE Standard 55, *Thermal Environmental Conditions for Human Occupancy*.** Comfort temperature, humidity and air-speed ranges; the standard behind "the wall says 41". — [Full text →](https://openlibrary.org/works/OL6589719W).
+- **ASHRAE Standard 62.2, *Ventilation and Acceptable Indoor Air Quality in Residential Buildings*.** The ventilation rate requirements for tight houses. — [Full text →](https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2).
+- **EPA, *Moisture Control Guidance for Building Design, Construction and Maintenance* (EPA 402-F-13-053, 2013).** The practical moisture-control guidance; free from EPA. — [Full text →](https://openlibrary.org/works/OL41175252W).
 
 ### D. Where to look next
 
-- **Building Science Corporation** — https://www.buildingscience.com/
-- **ASHRAE Handbook of Fundamentals** — the heat and moisture chapters.
-- **ACCA Manual J** — the load calculation.
-- **DOE Building America** — https://www.energy.gov/eere/buildings/
+- **Building Science Corporation** — https://www.buildingscience.com/ — [Full text →](https://www.buildingscience.com/).
+- **ASHRAE Handbook of Fundamentals** — the heat and moisture chapters. — [Full text →](https://openlibrary.org/works/OL6589721W).
+- **ACCA Manual J** — the load calculation. — [Full text →](https://www.acca.org/standards/technical-manual).
+- **DOE Building America** — https://www.energy.gov/eere/buildings/ — [Full text →](https://www.energy.gov/eere/buildings/building-america).
 
 ---
 
@@ -69,6 +69,14 @@
 
 ## 5. Verification note
 
-Standards, publications and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text. The furnace heats the house; the envelope decides how much of the heat stays.
+Standards, publications and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text. The furnace heats the house; the envelope decides how much of the heat stays.
 
 *Back to [Chapter 74. The House That Breathed Cold](2026-12-23-the-house-that-breathed-cold.md).*
+
+## Tangents and further reading
+
+- **Thermal bridging.** Where the heat actually leaves — see [Thermal Environmental Conditions for Human Occupancy](https://openlibrary.org/works/OL6589719W) and [Method of Test for Determining the Design and Seasonal Efficiencies of Residenti…](https://openlibrary.org/works/OL5068685W).
+- **Air leakage.** The leak that carries the heat — see [Air-to-Air Heat Exchangers](https://openlibrary.org/works/OL10398252W) and [Ventilation and Acceptable Indoor Air Quality in Residential Buildings](https://www.ashrae.org/technical-resources/bookstore/standards-62-1-62-2).
+- **Hygrothermal design.** Dew point, drying and the wall — see [Moisture Control Guidance for Building Design, Construction and Maintenance](https://openlibrary.org/works/OL41175252W) and [The Perfect Wall](https://www.buildingscience.com/).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

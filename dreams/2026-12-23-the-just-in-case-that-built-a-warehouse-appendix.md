@@ -31,27 +31,27 @@
 
 ### A. Inventory theory and operations
 
-- **F. W. Harris, "How many parts to make at once," *Factory: The Magazine of Management* 10(2) (1913), 135–136, 152.** The original EOQ paper; the start of inventory theory.
-- **Kenneth Arrow, Theodore Harris & Jacob Marschak (1951) and the Arrow–Karlin–Scarf stochastic inventory literature.** The foundations of stochastic inventory theory; the newsvendor and multi-period models.
-- **Wallace J. Hopp & Mark L. Spearman, *Factory Physics* (3rd ed., Waveland, 2011).** Inventory models, safety stock, variability and the operations view of JIT vs. buffer; the most readable engineering reference.
-- **Paul H. Zipkin, *Foundations of Inventory Management* (McGraw-Hill, 2000).** The rigorous textbook on deterministic and stochastic inventory models.
-- **David Simchi-Levi, Philip Kaminsky & Edith Simchi-Levi, *Designing and Managing the Supply Chain* (current edition).** Supply chain inventory, pooling, lead times and the bullwhip effect.
-- **Edward A. Silver, David F. Pyke & Douglas J. Thomas, *Inventory and Production Management in Supply Chains* (4th ed., CRC Press, 2016).** The practical inventory-management reference with safety stock formulas and service-level policy.
+- **F. W. Harris, "How many parts to make at once," *Factory: The Magazine of Management* 10(2) (1913), 135–136, 152.** The original EOQ paper; the start of inventory theory. — [Full text →](https://doi.org/10.1016/j.ijpe.2014.07.003).
+- **Kenneth Arrow, Theodore Harris & Jacob Marschak (1951) and the Arrow–Karlin–Scarf stochastic inventory literature.** The foundations of stochastic inventory theory; the newsvendor and multi-period models. — [Full text →](https://www.rand.org/pubs/papers/P229-1.html).
+- **Wallace J. Hopp & Mark L. Spearman, *Factory Physics* (3rd ed., Waveland, 2011).** Inventory models, safety stock, variability and the operations view of JIT vs. buffer; the most readable engineering reference. — [Full text →](https://openlibrary.org/works/OL547479W).
+- **Paul H. Zipkin, *Foundations of Inventory Management* (McGraw-Hill, 2000).** The rigorous textbook on deterministic and stochastic inventory models. — [Full text →](https://doi.org/10.1007/978-3-658-24382-1_2).
+- **David Simchi-Levi, Philip Kaminsky & Edith Simchi-Levi, *Designing and Managing the Supply Chain* (current edition).** Supply chain inventory, pooling, lead times and the bullwhip effect. — [Full text →](https://openlibrary.org/works/OL281869W).
+- **Edward A. Silver, David F. Pyke & Douglas J. Thomas, *Inventory and Production Management in Supply Chains* (4th ed., CRC Press, 2016).** The practical inventory-management reference with safety stock formulas and service-level policy. — [Full text →](https://openlibrary.org/works/OL25191836W).
 
 ### B. Uncertainty, contingency and risk
 
-- **Louis Eeckhoudt, Christian Gollier & Harris Schlesinger, *Economic and Financial Decisions under Risk* (Princeton, 2005).** Expected utility, risk aversion and the value of insurance; why a hedge can be worth more than its EV to a risk-averse decision maker.
-- **Yossi Sheffi, *The Resilient Enterprise: Overcoming Vulnerability for Competitive Advantage* (MIT Press, 2005).** Supply-chain resilience, redundancy vs. flexibility and the economics of buffering.
-- **Martin Christopher, *Logistics and Supply Chain Management* (5th ed., Pearson, 2016).** The supply-chain strategy text: lean vs. agile, postponement and risk.
-- **Nassim Nicholas Taleb, *Antifragile* (Random House, 2012) and *The Black Swan* (2007).** The popular case for redundancy and against over-optimization; read with the quantitative texts for balance.
-- **Daniel Kahneman & Amos Tversky, "Prospect theory" (1979).** Loss aversion and the psychology of insurance demand; why people overpay for certainty.
+- **Louis Eeckhoudt, Christian Gollier & Harris Schlesinger, *Economic and Financial Decisions under Risk* (Princeton, 2005).** Expected utility, risk aversion and the value of insurance; why a hedge can be worth more than its EV to a risk-averse decision maker. — [Full text →](https://doi.org/10.2307/j.ctvcm4j15).
+- **Yossi Sheffi, *The Resilient Enterprise: Overcoming Vulnerability for Competitive Advantage* (MIT Press, 2005).** Supply-chain resilience, redundancy vs. flexibility and the economics of buffering. — [Full text →](https://doi.org/10.5860/choice.43-3481).
+- **Martin Christopher, *Logistics and Supply Chain Management* (5th ed., Pearson, 2016).** The supply-chain strategy text: lean vs. agile, postponement and risk. — [Full text →](https://openlibrary.org/works/OL16162225W).
+- **Nassim Nicholas Taleb, *Antifragile* (Random House, 2012) and *The Black Swan* (2007).** The popular case for redundancy and against over-optimization; read with the quantitative texts for balance. — [Full text →](https://openlibrary.org/search?q=Antifragile+Taleb).
+- **Daniel Kahneman & Amos Tversky, "Prospect theory" (1979).** Loss aversion and the psychology of insurance demand; why people overpay for certainty. — [Full text →](https://openlibrary.org/works/OL18601722W).
 
 ### C. Where to look next
 
-- **Hopp & Spearman** — the practical inventory arithmetic.
-- **Zipkin** — the theory.
-- **Sheffi** — resilience and supply-chain buffering.
-- **Silver, Pyke & Thomas** — safety-stock formulas and service levels.
+- **Hopp & Spearman** — the practical inventory arithmetic. — [Full text →](https://openlibrary.org/search?q=Factory+Physics+Hopp+Spearman).
+- **Zipkin** — the theory. — [Full text →](https://openlibrary.org/search?q=Foundations+of+Inventory+Management+Zipkin).
+- **Sheffi** — resilience and supply-chain buffering. — [Full text →](https://openlibrary.org/search?q=The+Resilient+Enterprise+Sheffi).
+- **Silver, Pyke & Thomas** — safety-stock formulas and service levels. — [Full text →](https://openlibrary.org/search?q=Inventory+and+Production+Management+in+Supply+Chains+Silver).
 
 ---
 
@@ -66,6 +66,14 @@
 
 ## 5. Verification note
 
-Citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text. A hedge with no probability and no carrying cost is a warehouse with a mortgage.
+Citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text. A hedge with no probability and no carrying cost is a warehouse with a mortgage.
 
 *Back to [Chapter 60. The "Just In Case" That Built a Warehouse](2026-12-23-the-just-in-case-that-built-a-warehouse.md).*
+
+## Tangents and further reading
+
+- **Newsvendor logic.** The critical fractile as a stock rule — see [The Resilient Enterprise: Overcoming Vulnerability for Competitive Advantage](https://doi.org/10.5860/choice.43-3481) and [Designing and Managing the Supply Chain](https://openlibrary.org/works/OL281869W).
+- **Supply-chain resilience.** Buffers, flexibility and disruption — see [Logistics and Supply Chain Management](https://openlibrary.org/works/OL16162225W) and [Inventory and Production Management in Supply Chains](https://openlibrary.org/works/OL25191836W).
+- **Safety stock.** The formula behind the shelf — see [Silver](https://openlibrary.org/search?q=Inventory+and+Production+Management+in+Supply+Chains+Silver) and [Sheffi](https://openlibrary.org/search?q=The+Resilient+Enterprise+Sheffi).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

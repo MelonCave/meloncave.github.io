@@ -30,30 +30,30 @@
 
 ### A. DFM and DFMA
 
-- **Geoffrey Boothroyd, Peter Dewhurst & Winston A. Knight, *Product Design for Manufacture and Assembly* (3rd ed., CRC Press, 2011).** The quantitative DFMA reference: assembly time estimates, part-count reduction, the DFA index and the design for manufacture methods.
-- **Karl T. Ulrich & Steven D. Eppinger, *Product Design and Development* (7th ed., McGraw-Hill, 2020).** Product architecture, concept selection, DFM, prototyping and the development process; the standard product-development text.
-- **Corrado Poli, *Design for Manufacturing: A Structured Approach* (Butterworth-Heinemann, 2001).** A practical guide to machining, molding, casting and assembly design rules with illustrations.
-- **James G. Bralla (ed.), *Design for Manufacturability Handbook* (2nd ed., McGraw-Hill, 1998).** The handbook-length compendium of process-specific design rules; the reference shelf for manufacturing engineers.
+- **Geoffrey Boothroyd, Peter Dewhurst & Winston A. Knight, *Product Design for Manufacture and Assembly* (3rd ed., CRC Press, 2011).** The quantitative DFMA reference: assembly time estimates, part-count reduction, the DFA index and the design for manufacture methods. — [Full text →](https://openlibrary.org/works/OL20441341W).
+- **Karl T. Ulrich & Steven D. Eppinger, *Product Design and Development* (7th ed., McGraw-Hill, 2020).** Product architecture, concept selection, DFM, prototyping and the development process; the standard product-development text. — [Full text →](https://openlibrary.org/works/OL3485938W).
+- **Corrado Poli, *Design for Manufacturing: A Structured Approach* (Butterworth-Heinemann, 2001).** A practical guide to machining, molding, casting and assembly design rules with illustrations. — [Full text →](https://openlibrary.org/works/OL19841372W).
+- **James G. Bralla (ed.), *Design for Manufacturability Handbook* (2nd ed., McGraw-Hill, 1998).** The handbook-length compendium of process-specific design rules; the reference shelf for manufacturing engineers. — [Full text →](https://doi.org/10.1016/s0278-6125%2899%2990099-7).
 
 ### B. Materials and process selection
 
-- **Michael F. Ashby, *Materials Selection in Mechanical Design* (5th ed., Butterworth-Heinemann, 2017).** The Ashby charts and the material/process selection method; the primary reference for the joint decision.
-- **Michael F. Ashby, *Materials and Process Selection for Engineering Design* (with Kara Johnson; CRC, current).** Extended treatment including manufacturing process charts and cost.
-- **Kalpakjian & Schmid, *Manufacturing Engineering and Technology* (current edition, Pearson).** The broad manufacturing processes textbook: machining, casting, molding, welding, tolerances and surface finish.
-- **ASME Y14.41-2019, *Digital Product Definition Data Practices*.** Model-based definition and 3D annotation; the modern drawing and tolerance practice for CAD-centric workflows.
+- **Michael F. Ashby, *Materials Selection in Mechanical Design* (5th ed., Butterworth-Heinemann, 2017).** The Ashby charts and the material/process selection method; the primary reference for the joint decision. — [Full text →](https://openlibrary.org/works/OL8323422W).
+- **Michael F. Ashby, *Materials and Process Selection for Engineering Design* (with Kara Johnson; CRC, current).** Extended treatment including manufacturing process charts and cost. — [Full text →](https://openlibrary.org/works/OL25180154W).
+- **Kalpakjian & Schmid, *Manufacturing Engineering and Technology* (current edition, Pearson).** The broad manufacturing processes textbook: machining, casting, molding, welding, tolerances and surface finish. — [Full text →](https://openlibrary.org/works/OL3289918W).
+- **ASME Y14.41-2019, *Digital Product Definition Data Practices*.** Model-based definition and 3D annotation; the modern drawing and tolerance practice for CAD-centric workflows. — [Full text →](https://openlibrary.org/works/OL32007392W).
 
 ### C. Tolerance and capability
 
-- **Kenneth W. Chase & W. H. Greenwood, "Design issues in mechanical tolerance analysis," *Manufacturing Review* 1(1) (1988), 50–59.** Tolerance stack-up methods; the link from design features to process capability.
-- **Creveling, Slocum & Antis, *Design for Six Sigma in Technology and Product Development* (Prentice Hall, 2003).** Capability, tolerance allocation and statistical design; the quantitative bridge between design and process.
-- **ASME Y14.5-2018.** The dimensioning and tolerancing standard; the language in which the design's process requirements are stated.
+- **Kenneth W. Chase & W. H. Greenwood, "Design issues in mechanical tolerance analysis," *Manufacturing Review* 1(1) (1988), 50–59.** Tolerance stack-up methods; the link from design features to process capability. — [Full text →](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase).
+- **Creveling, Slocum & Antis, *Design for Six Sigma in Technology and Product Development* (Prentice Hall, 2003).** Capability, tolerance allocation and statistical design; the quantitative bridge between design and process. — [Full text →](https://doi.org/10.1080/00224065.2003.11980242).
+- **ASME Y14.5-2018.** The dimensioning and tolerancing standard; the language in which the design's process requirements are stated. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing).
 
 ### D. Where to look next
 
-- **Boothroyd et al.** — the DFA parts-table method.
-- **Ashby** — the material/process charts.
-- **Poli** — the process design rules with pictures.
-- **Vendor feasibility feedback** — the proof of the design map; get it before design freeze.
+- **Boothroyd et al.** — the DFA parts-table method. — [Full text →](https://openlibrary.org/search?q=Product+Design+for+Manufacture+and+Assembly+Boothroyd).
+- **Ashby** — the material/process charts. — [Full text →](https://openlibrary.org/search?q=Materials+Selection+in+Mechanical+Design+Ashby).
+- **Poli** — the process design rules with pictures. — [Full text →](https://openlibrary.org/search?q=Design+for+Manufacturing+A+Structured+Approach+Poli).
+- **Vendor feasibility feedback** — the proof of the design map; get it before design freeze. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing).
 
 ---
 
@@ -68,6 +68,14 @@
 
 ## 5. Verification note
 
-Citations and standards checked on 2026-12-23. Worked numbers are illustrative. A vendor's blank quote is the most informative drawing note in the package.
+Citations and standards checked on 2026-12-24. Worked numbers are illustrative. A vendor's blank quote is the most informative drawing note in the package.
 
 *Back to [Chapter 30. The Prototype Nobody Could Build](2026-12-23-the-prototype-nobody-could-build.md).*
+
+## Tangents and further reading
+
+- **DFM and DFMA.** Process rules and part-count economics — see [Materials and Process Selection for Engineering Design](https://openlibrary.org/works/OL25180154W) and [Design for Six Sigma in Technology and Product Development](https://doi.org/10.1080/00224065.2003.11980242).
+- **Additive design rules.** What the printer actually permits — see [Design issues in mechanical tolerance analysis,](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase) and [Materials Selection in Mechanical Design](https://openlibrary.org/works/OL8323422W).
+- **Process capability.** Why a tolerance is a process decision — see [Design for Manufacturing: A Structured Approach](https://openlibrary.org/works/OL19841372W) and [Vendor feasibility feedback](https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

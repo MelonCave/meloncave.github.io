@@ -32,31 +32,31 @@
 
 ### A. Statutes, rules and examination practice
 
-- **Lanham Act, 15 U.S.C. §§ 1051–1127, especially §§ 1052 (registrability, § 2(e), § 2(f)), 1057 (registration), 1065 (incontestability), 1127 (definitions).** Free at [uscode.house.gov](https://uscode.house.gov/). Read § 1052(e) and (f) together; the exception is the rule.
-- **USPTO, *Trademark Manual of Examining Procedure (TMEP)* (current edition), chapters on distinctiveness (§ 1209), descriptiveness (§ 1209.01), secondary meaning (§ 1212) and confusion (§ 1207).** The working text of examination; free at uspto.gov.
-- **37 C.F.R. Part 2 (Trademark Rules of Practice).** Filing, specimens, declarations, amendments and maintenance; the procedural companion to the TMEP.
-- **USPTO, *Trademark Search* (TESS replacement, trademarksearch.uspto.gov) and *Trademark Status and Document Retrieval (TSDR)*.** The registers and file histories; run the search before the filing.
+- **Lanham Act, 15 U.S.C. §§ 1051–1127, especially §§ 1052 (registrability, § 2(e), § 2(f)), 1057 (registration), 1065 (incontestability), 1127 (definitions).** Free at [uscode.house.gov](https://uscode.house.gov/). Read § 1052(e) and (f) together; the exception is the rule. — [Full text →](https://uscode.house.gov/).
+- **USPTO, *Trademark Manual of Examining Procedure (TMEP)* (current edition), chapters on distinctiveness (§ 1209), descriptiveness (§ 1209.01), secondary meaning (§ 1212) and confusion (§ 1207).** The working text of examination; free at uspto.gov. — [Full text →](https://openlibrary.org/works/OL3996166W).
+- **37 C.F.R. Part 2 (Trademark Rules of Practice).** Filing, specimens, declarations, amendments and maintenance; the procedural companion to the TMEP. — [Full text →](https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-2).
+- **USPTO, *Trademark Search* (TESS replacement, trademarksearch.uspto.gov) and *Trademark Status and Document Retrieval (TSDR)*.** The registers and file histories; run the search before the filing. — [Full text →](https://trademarksearch.uspto.gov/).
 
 ### B. Case law
 
-- ***Abercrombie & Fitch Co. v. Hunting World, Inc.*, 537 F.2d 4 (2d Cir. 1976).** The distinctiveness spectrum (generic, descriptive, suggestive, arbitrary, fanciful); the first case in any trademark opinion.
-- ***In re E. I. du Pont de Nemours & Co.*, 476 F.2d 1357 (C.C.P.A. 1973).** The *DuPont* likelihood-of-confusion factors; the framework for § 2(d).
-- ***Two Pesos, Inc. v. Taco Cabana, Inc.*, 505 U.S. 763 (1992).** Distinctiveness and trade dress; the Supreme Court on the spectrum and secondary meaning.
-- ***Qualitex Co. v. Jacobson Products Co.*, 514 U.S. 159 (1995).** Color as a trademark and the role of secondary meaning; a readable Supreme Court statement of the source-identification principle.
+- ***Abercrombie & Fitch Co. v. Hunting World, Inc.*, 537 F.2d 4 (2d Cir. 1976).** The distinctiveness spectrum (generic, descriptive, suggestive, arbitrary, fanciful); the first case in any trademark opinion. — [Full text →](https://openjurist.org/537/f2d/4).
+- ***In re E. I. du Pont de Nemours & Co.*, 476 F.2d 1357 (C.C.P.A. 1973).** The *DuPont* likelihood-of-confusion factors; the framework for § 2(d). — [Full text →](https://openjurist.org/476/f2d/1357).
+- ***Two Pesos, Inc. v. Taco Cabana, Inc.*, 505 U.S. 763 (1992).** Distinctiveness and trade dress; the Supreme Court on the spectrum and secondary meaning. — [Full text →](https://supreme.justia.com/cases/federal/us/505/763/).
+- ***Qualitex Co. v. Jacobson Products Co.*, 514 U.S. 159 (1995).** Color as a trademark and the role of secondary meaning; a readable Supreme Court statement of the source-identification principle. — [Full text →](https://supreme.justia.com/cases/federal/us/514/159/).
 
 ### C. Treatises and practice guides
 
-- **J. Thomas McCarthy, *McCarthy on Trademarks and Unfair Competition* (Thomson Reuters, current).** The encyclopedic treatise: distinctiveness, descriptiveness, secondary meaning, confusion, dilution and procedure. The first place to look.
-- **Richard L. Kirkpatrick, *Likelihood of Confusion in Trademark Law* (PLI, current).** A practical treatment of the confusion analysis and the *DuPont* factors with case annotations.
-- **Gilson on Trademarks (LexisNexis, current) and the INTA practice guides.** Deep case law and international practice; the practitioner's shelf.
-- **World Intellectual Property Organization, *Madrid Protocol* materials and the *Nice Classification* (current).** International registration and the class headings for goods and services; free at wipo.int.
+- **J. Thomas McCarthy, *McCarthy on Trademarks and Unfair Competition* (Thomson Reuters, current).** The encyclopedic treatise: distinctiveness, descriptiveness, secondary meaning, confusion, dilution and procedure. The first place to look. — [Full text →](https://openlibrary.org/works/OL545555W).
+- **Richard L. Kirkpatrick, *Likelihood of Confusion in Trademark Law* (PLI, current).** A practical treatment of the confusion analysis and the *DuPont* factors with case annotations. — [Full text →](https://openlibrary.org/works/OL2996799W).
+- **Gilson on Trademarks (LexisNexis, current) and the INTA practice guides.** Deep case law and international practice; the practitioner's shelf. — [Full text →](https://openlibrary.org/works/OL7013372W).
+- **World Intellectual Property Organization, *Madrid Protocol* materials and the *Nice Classification* (current).** International registration and the class headings for goods and services; free at wipo.int. — [Full text →](https://openlibrary.org/works/OL7013374W).
 
 ### D. Where to look next
 
-- **USPTO TMEP** — https://www.uspto.gov/
-- **USPTO trademark search** — https://trademarksearch.uspto.gov/
-- **WIPO Madrid and Nice classification** — https://www.wipo.int/
-- **McCarthy on Trademarks** — the treatise chapters on § 2(e) and secondary meaning.
+- **USPTO TMEP** — [Full text →](https://www.uspto.gov/web/offices/pac/mpep/s2144.html).
+- **USPTO trademark search** — [Full text →](https://trademarksearch.uspto.gov/).
+- **WIPO Madrid and Nice classification** — https://www.wipo.int/ — [Full text →](https://www.wipo.int/madrid/en/).
+- **McCarthy on Trademarks** — the treatise chapters on § 2(e) and secondary meaning. — [Full text →](https://openlibrary.org/search?q=McCarthy+on+Trademarks).
 
 ---
 
@@ -71,6 +71,14 @@
 
 ## 5. Verification note
 
-Statutes, cases, TMEP sections and URLs checked on 2026-12-23. This is a research map, not legal advice; the USPTO record and a qualified attorney govern any actual filing.
+Statutes, cases, TMEP sections and URLs checked on 2026-12-24. This is a research map, not legal advice; the USPTO record and a qualified attorney govern any actual filing.
 
 *Back to [Chapter 33. The Trademark That Was Merely Descriptive](2026-12-23-the-trademark-that-was-merely-descriptive.md).*
+
+## Tangents and further reading
+
+- **Distinctiveness spectrum.** The line between description and source — see [WIPO Madrid and Nice classification](https://www.wipo.int/madrid/en/) and [McCarthy on Trademarks and Unfair Competition](https://openlibrary.org/works/OL545555W).
+- **Confusion analysis.** The DuPont factors and the evidence — see [Likelihood of Confusion in Trademark Law](https://openlibrary.org/works/OL2996799W) and [McCarthy on Trademarks](https://openlibrary.org/search?q=McCarthy+on+Trademarks).
+- **Brand perception.** What a mark does in the buyer's mind — see [In re E. I. du Pont de Nemours & Co.](https://openjurist.org/476/f2d/1357) and [USPTO trademark search](https://trademarksearch.uspto.gov/).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

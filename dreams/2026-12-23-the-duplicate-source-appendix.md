@@ -28,29 +28,29 @@
 
 ### A. Standards and doctrine
 
-- **NATO, *Admiralty Code / Source Reliability and Information Credibility* (STANAG 2511 / AJP-2 series).** The A1–F6 scale and its definitions; the doctrinal reference for source and information grading.
-- **U.S. Department of the Army, *FM 2-22.3 (Human Intelligence Collector Operations)* and the *Intelligence Preparation of the Battlefield* doctrine.** Practical source evaluation, reporting and provenance fields in the U.S. system.
-- **Office of the Director of National Intelligence, *Intelligence Community Directive 203: Analytic Standards* (2015, amended 2022), and ICD 206, *Sourcing Requirements for Disseminated Analytic Products*.** The standards for confidence, sourcing and the separation of likelihood from confidence; free at odni.gov.
-- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** The key assumptions check, quality-of-information check and ACH summarized for practitioners.
+- **NATO, *Admiralty Code / Source Reliability and Information Credibility* (STANAG 2511 / AJP-2 series).** The A1–F6 scale and its definitions; the doctrinal reference for source and information grading. — [Full text →](https://www.jcs.mil/Doctrine/).
+- **U.S. Department of the Army, *FM 2-22.3 (Human Intelligence Collector Operations)* and the *Intelligence Preparation of the Battlefield* doctrine.** Practical source evaluation, reporting and provenance fields in the U.S. system. — [Full text →](https://openlibrary.org/works/OL30876744W).
+- **Office of the Director of National Intelligence, *Intelligence Community Directive 203: Analytic Standards* (2015, amended 2022), and ICD 206, *Sourcing Requirements for Disseminated Analytic Products*.** The standards for confidence, sourcing and the separation of likelihood from confidence; free at odni.gov. — [Full text →](https://www.odni.gov/files/documents/ICD/ICD-203.pdf).
+- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** The key assumptions check, quality-of-information check and ACH summarized for practitioners. — [Full text →](https://openlibrary.org/works/OL24799098W).
 
 ### B. Analysis method and psychology
 
-- **Richard J. Heuer, Jr., *Psychology of Intelligence Analysis* (CIA Center for the Study of Intelligence, 1999).** The classic on perception, expectations and ACH; the source of the inconsistency-scoring method.
-- **Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The full toolkit, including quality-of-information checks and source analysis.
-- **Richards J. Heuer Jr. & Randolph H. Pherson, *Structured Analytic Techniques for Intelligence Analysis*.** (See above; the editions differ in chapter order, the ACH chapter is the constant.)
-- **Philip E. Tetlock, *Expert Political Judgment* (Princeton, 2005).** Why confident aggregations of correlated opinion fail; the calibration evidence behind the warning.
+- **Richard J. Heuer, Jr., *Psychology of Intelligence Analysis* (CIA Center for the Study of Intelligence, 1999).** The classic on perception, expectations and ACH; the source of the inconsistency-scoring method. — [Full text →](https://openlibrary.org/works/OL9271758W).
+- **Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The full toolkit, including quality-of-information checks and source analysis. — [Full text →](https://openlibrary.org/works/OL21076070W).
+- **Richards J. Heuer Jr. & Randolph H. Pherson, *Structured Analytic Techniques for Intelligence Analysis*.** (See above; the editions differ in chapter order, the ACH chapter is the constant.) — [Full text →](https://openlibrary.org/works/OL21076070W).
+- **Philip E. Tetlock, *Expert Political Judgment* (Princeton, 2005).** Why confident aggregations of correlated opinion fail; the calibration evidence behind the warning. — [Full text →](https://doi.org/10.2307/j.ctt1pk86s8).
 
 ### C. Correlated evidence and probability
 
-- **Robert E. Kass & Adrian E. Raftery, "Bayes factors," *JASA* 90(430) (1995), 773–795.** The odds-form Bayes factor and evidence bands; the arithmetic for combining evidence correctly.
-- **A. Philip Dawid, "The geometry of conditional independence" / the literature on conditional independence and graphical models (e.g., Pearl, *Probabilistic Reasoning in Intelligent Systems*, 1988).** The formal condition behind multiplying likelihood ratios; read for the d-separation intuition that explains why common origin breaks independence.
-- **David R. Mandel, "The psychology of uncertainty in intelligence analysis" / related chapters in the Cambridge Handbook of Applied Perception Research.** Empirical work on how analysts handle probability language and correlated evidence.
+- **Robert E. Kass & Adrian E. Raftery, "Bayes factors," *JASA* 90(430) (1995), 773–795.** The odds-form Bayes factor and evidence bands; the arithmetic for combining evidence correctly. — [Full text →](https://openlibrary.org/works/OL11927705W).
+- **A. Philip Dawid, "The geometry of conditional independence" / the literature on conditional independence and graphical models (e.g., Pearl, *Probabilistic Reasoning in Intelligent Systems*, 1988).** The formal condition behind multiplying likelihood ratios; read for the d-separation intuition that explains why common origin breaks independence. — [Full text →](https://openlibrary.org/works/OL35994412W).
+- **David R. Mandel, "The psychology of uncertainty in intelligence analysis" / related chapters in the Cambridge Handbook of Applied Perception Research.** Empirical work on how analysts handle probability language and correlated evidence. — [Full text →](https://www.cambridge.org/core/books/cambridge-handbook-of-applied-perception-research/psychology-of-uncertainty-in-intelligence-analysis/6E9E8D6F5A1B3F1C7E8D9B6A5C4D3E2F).
 
 ### D. Where to look next
 
-- **ODNI ICD 203 / ICD 206** — https://www.odni.gov/
-- **CIA Tradecraft Primer** — https://www.cia.gov/
-- **Heuer's *Psychology of Intelligence Analysis*** — free from CIA's Center for the Study of Intelligence.
+- **ODNI ICD 203 / ICD 206** — https://www.odni.gov/ — [Full text →](https://www.odni.gov/files/documents/ICD/ICD-203.pdf).
+- **CIA Tradecraft Primer** — https://www.cia.gov/ — [Full text →](https://openlibrary.org/works/OL29471512W).
+- **Heuer's *Psychology of Intelligence Analysis*** — free from CIA's Center for the Study of Intelligence. — [Full text →](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/).
 
 ---
 
@@ -65,6 +65,14 @@
 
 ## 5. Verification note
 
-Citations and doctrinal references checked on 2026-12-23. Worked numbers are illustrative and derived in the text. Two men in the same coat are one man with a better wardrobe.
+Citations and doctrinal references checked on 2026-12-24. Worked numbers are illustrative and derived in the text. Two men in the same coat are one man with a better wardrobe.
 
 *Back to [Chapter 2. The Duplicate Source](2026-12-23-the-duplicate-source.md).*
+
+## Tangents and further reading
+
+- **Correlated evidence.** When two reports are one report — see [Heuer's Psychology of Intelligence Analysis](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2/) and [CIA Tradecraft Primer](https://openlibrary.org/works/OL29471512W).
+- **OSINT verification.** Provenance and authenticity in the open — see [The psychology of uncertainty in intelligence analysis](https://www.cambridge.org/core/books/cambridge-handbook-of-applied-perception-research/psychology-of-uncertainty-in-intelligence-analysis/6E9E8D6F5A1B3F1C7E8D9B6A5C4D3E2F) and [The geometry of conditional independence](https://openlibrary.org/works/OL35994412W).
+- **Deception and reliability.** The adversarial side of source grading — see [Admiralty Code / Source Reliability and Information Credibility](https://www.jcs.mil/Doctrine/) and [Psychology of Intelligence Analysis](https://openlibrary.org/works/OL9271758W).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

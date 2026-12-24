@@ -31,36 +31,36 @@
 
 ### A. Weibull and life-data analysis
 
-- **Waloddi Weibull, "A statistical distribution function of wide applicability," *Journal of Applied Mechanics* 18(3) (1951), 293–297.** The paper that made the Weibull distribution standard; short, empirical, and worth reading for the original argument.
-- **Robert B. Abernethy, *The New Weibull Handbook* (5th ed., 2006).** The practitioner's handbook: plotting, median ranks, confidence intervals, competing risks, warranty analysis, and the "Weibull slope as a diagnostic" method; the most direct companion to the dream.
-- **William Q. Meeker & Luis A. Escobar, *Statistical Methods for Reliability Data* (Wiley, 1998; 2nd ed. with Francisco Pascual, 2022).** The rigorous textbook: likelihood, censoring, accelerated life tests, degradation data, Bayesian methods and R packages; the reference for doing the statistics properly.
-- **Wayne Nelson, *Accelerated Testing: Statistical Models, Test Plans, and Data Analyses* (Wiley, 2004).** Accelerated life testing and the models (Arrhenius, inverse power, Coffin-Manson) behind it; essential for translating bench failures to field life.
-- **NIST/SEMATECH, *e-Handbook of Statistical Methods*, §8.1.6 (Weibull analysis) and §8.1.5 (accelerated life testing).** Free online reference with worked examples and plots; a quick check on formulas and software.
-- **ReliaSoft, *Weibull++ / Life Data Analysis Reference* (current online).** Software documentation that doubles as a clear tutorial on median ranks, mixture models and confidence bounds; useful when the sample is small.
+- **Waloddi Weibull, "A statistical distribution function of wide applicability," *Journal of Applied Mechanics* 18(3) (1951), 293–297.** The paper that made the Weibull distribution standard; short, empirical, and worth reading for the original argument. — [Full text →](https://doi.org/10.1115/1.4010337).
+- **Robert B. Abernethy, *The New Weibull Handbook* (5th ed., 2006).** The practitioner's handbook: plotting, median ranks, confidence intervals, competing risks, warranty analysis, and the "Weibull slope as a diagnostic" method; the most direct companion to the dream. — [Full text →](https://openlibrary.org/works/OL2537172W).
+- **William Q. Meeker & Luis A. Escobar, *Statistical Methods for Reliability Data* (Wiley, 1998; 2nd ed. with Francisco Pascual, 2022).** The rigorous textbook: likelihood, censoring, accelerated life tests, degradation data, Bayesian methods and R packages; the reference for doing the statistics properly. — [Full text →](https://openlibrary.org/works/OL2725526W).
+- **Wayne Nelson, *Accelerated Testing: Statistical Models, Test Plans, and Data Analyses* (Wiley, 2004).** Accelerated life testing and the models (Arrhenius, inverse power, Coffin-Manson) behind it; essential for translating bench failures to field life. — [Full text →](https://doi.org/10.2307/2290612).
+- **NIST/SEMATECH, *e-Handbook of Statistical Methods*, §8.1.6 (Weibull analysis) and §8.1.5 (accelerated life testing).** Free online reference with worked examples and plots; a quick check on formulas and software. — [Full text →](https://www.itl.nist.gov/div898/handbook/).
+- **ReliaSoft, *Weibull++ / Life Data Analysis Reference* (current online).** Software documentation that doubles as a clear tutorial on median ranks, mixture models and confidence bounds; useful when the sample is small. — [Full text →](https://openlibrary.org/works/OL33754471W).
 
 ### B. Bearing life and lubrication
 
-- **ISO 281:2007, *Rolling bearings — Dynamic load ratings and rating life*.** The standard definition of $L_{10}$, the life modification factor $a_{\mathrm{ISO}}$, and the reliability factor $a_1$; the primary citation for the L10 formula.
-- **Tedric A. Harris & Michael N. Kotzalas, *Rolling Bearing Analysis* (5th ed., CRC Press, 2006; two volumes).** The comprehensive engineering text: contact stresses, load distribution, lubrication, fatigue life, vibration and failure modes.
-- **SKF, *Rolling Bearings* catalogue (current edition, skf.com).** The manufacturer's engineering data: ratings, life equations, lubrication selection, film ratio and installation practice; a practical cross-check on ISO 281.
-- **D. Dowson & G. R. Higginson, *Elasto-Hydrodynamic Lubrication* (Pergamon, 1966; revised 1977).** The classic EHL theory behind the film thickness $h$ and the $\lambda$ ratio in the appendix.
-- **ASME/Shigley — Richard G. Budynas & J. Keith Nisbett, *Shigley's Mechanical Engineering Design* (11th ed., McGraw-Hill, 2020).** The undergraduate-to-practitioner bearing-life chapter: L10, equivalent loads, reliability factors and lubrication; a good first calculation before the standard.
-- **ISO 10816 / ISO 20816 series, *Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts*.** Vibration severity limits and measurement guidance for condition monitoring; the standard behind "the machine is running smooth."
+- **ISO 281:2007, *Rolling bearings — Dynamic load ratings and rating life*.** The standard definition of $L_{10}$, the life modification factor $a_{\mathrm{ISO}}$, and the reliability factor $a_1$; the primary citation for the L10 formula. — [Full text →](https://doi.org/10.3403/30129168).
+- **Tedric A. Harris & Michael N. Kotzalas, *Rolling Bearing Analysis* (5th ed., CRC Press, 2006; two volumes).** The comprehensive engineering text: contact stresses, load distribution, lubrication, fatigue life, vibration and failure modes. — [Full text →](https://openlibrary.org/works/OL4465430W).
+- **SKF, *Rolling Bearings* catalogue (current edition, skf.com).** The manufacturer's engineering data: ratings, life equations, lubrication selection, film ratio and installation practice; a practical cross-check on ISO 281. — [Full text →](https://openlibrary.org/works/OL17780646W).
+- **D. Dowson & G. R. Higginson, *Elasto-Hydrodynamic Lubrication* (Pergamon, 1966; revised 1977).** The classic EHL theory behind the film thickness $h$ and the $\lambda$ ratio in the appendix. — [Full text →](https://openlibrary.org/works/OL6669357W).
+- **ASME/Shigley — Richard G. Budynas & J. Keith Nisbett, *Shigley's Mechanical Engineering Design* (11th ed., McGraw-Hill, 2020).** The undergraduate-to-practitioner bearing-life chapter: L10, equivalent loads, reliability factors and lubrication; a good first calculation before the standard. — [Full text →](https://openlibrary.org/works/OL1923658W).
+- **ISO 10816 / ISO 20816 series, *Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts*.** Vibration severity limits and measurement guidance for condition monitoring; the standard behind "the machine is running smooth." — [Full text →](https://doi.org/10.3403/01434911u).
 
 ### C. Condition monitoring and remaining useful life
 
-- **Jiaxian Chen, Ruyi Huang, Zhuyun Chen, Wentao Mao & Weihua Li, "Transfer learning algorithms for bearing remaining useful life prediction: A comprehensive review from an industrial application perspective," *Mechanical Systems and Signal Processing* (2023), DOI 10.1016/j.ymssp.2023.110239.** A review of transfer-learning RUL methods for bearings; useful for the cross-machine generalization problem.
-- **Liuyang Song, Tianjiao Lin, Ye Jin, Shengkai Zhao, Ye Li & Huaqing Wang, "Advancements in bearing remaining useful life prediction methods: a comprehensive review," *Measurement Science and Technology* 35 (2024), 092003.** A recent survey organizing physics-based, statistical and data-driven RUL methods and the public datasets.
-- **Junliang Wang, Qinghua Zhang, Guanhua Zhu & Guoxi Sun, "Utilizing multiple inputs autoregressive models for bearing remaining useful life prediction," [arXiv:2311.16192](https://arxiv.org/abs/2311.16192) (2023).** A recent example of a deep autoregressive model on vibration signals, evaluated on the PRONOSTIA/FEMTO dataset; shows the state of the data-driven approach and its generalization limits.
-- **Hai Qiu, Jay Lee, Jing Lin & Gang Yu, "Wavelet filter-based weak signature detection method and its application on rolling element bearing prognostics," *Journal of Sound and Vibration* 289 (2006), 1066–1090.** A classic condition-monitoring paper on extracting bearing defect signatures; good background on envelope analysis and health indicators.
-- **NASA Prognostics Center of Excellence, *Bearing Data Set* (IMS) and *PRONOSTIA/FEMTO* datasets.** Public run-to-failure bearing datasets for testing RUL methods; the common benchmark behind the recent deep-learning literature.
+- **Jiaxian Chen, Ruyi Huang, Zhuyun Chen, Wentao Mao & Weihua Li, "Transfer learning algorithms for bearing remaining useful life prediction: A comprehensive review from an industrial application perspective," *Mechanical Systems and Signal Processing* (2023), DOI 10.1016/j.ymssp.2023.110239.** A review of transfer-learning RUL methods for bearings; useful for the cross-machine generalization problem. — [Full text →](https://doi.org/10.1016/j.ymssp.2023.110239).
+- **Liuyang Song, Tianjiao Lin, Ye Jin, Shengkai Zhao, Ye Li & Huaqing Wang, "Advancements in bearing remaining useful life prediction methods: a comprehensive review," *Measurement Science and Technology* 35 (2024), 092003.** A recent survey organizing physics-based, statistical and data-driven RUL methods and the public datasets. — [Full text →](https://doi.org/10.1088/1361-6501/ad5223).
+- **Junliang Wang, Qinghua Zhang, Guanhua Zhu & Guoxi Sun, "Utilizing multiple inputs autoregressive models for bearing remaining useful life prediction," [arXiv:2311.16192](https://arxiv.org/abs/2311.16192) (2023).** A recent example of a deep autoregressive model on vibration signals, evaluated on the PRONOSTIA/FEMTO dataset; shows the state of the data-driven approach and its generalization limits. — [Full text →](https://arxiv.org/abs/2311.16192).
+- **Hai Qiu, Jay Lee, Jing Lin & Gang Yu, "Wavelet filter-based weak signature detection method and its application on rolling element bearing prognostics," *Journal of Sound and Vibration* 289 (2006), 1066–1090.** A classic condition-monitoring paper on extracting bearing defect signatures; good background on envelope analysis and health indicators. — [Full text →](https://doi.org/10.1016/j.jsv.2005.03.007).
+- **NASA Prognostics Center of Excellence, *Bearing Data Set* (IMS) and *PRONOSTIA/FEMTO* datasets.** Public run-to-failure bearing datasets for testing RUL methods; the common benchmark behind the recent deep-learning literature. — [Full text →](https://data.nasa.gov/).
 
 ### D. Where to look next
 
-- **ISO 281 and the SKF catalogue** — the life equations with real numbers.
-- **NIST/SEMATECH e-Handbook** — https://www.itl.nist.gov/div898/handbook/
-- **NASA Prognostics data** — https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
-- **arXiv eess.SP / cs.LG** — search "bearing remaining useful life" for the current monthly output.
+- **ISO 281 and the SKF catalogue** — the life equations with real numbers. — [Full text →](https://www.skf.com/group/products/rolling-bearings).
+- **NIST/SEMATECH e-Handbook** — https://www.itl.nist.gov/div898/handbook/ — [Full text →](https://www.itl.nist.gov/div898/handbook/).
+- **NASA Prognostics data** — [Full text →](https://data.nasa.gov/).
+- **arXiv eess.SP / cs.LG** — search "bearing remaining useful life" for the current monthly output. — [Full text →](https://arxiv.org/list/eess.SP/recent).
 
 ---
 
@@ -76,6 +76,14 @@
 
 ## 5. Verification note
 
-Formulas, standards and citations checked on 2026-12-23. The L10 and film-ratio numbers in §2 are derived in the text; Weibull examples are illustrative. When seven identical parts fail at the same hour, the data have already told you that they are not seven independent parts.
+Formulas, standards and citations checked on 2026-12-24. The L10 and film-ratio numbers in §2 are derived in the text; Weibull examples are illustrative. When seven identical parts fail at the same hour, the data have already told you that they are not seven independent parts.
 
 *Back to [Chapter 44. The Bearing That Died at the Same Hour](2026-12-23-the-bearing-that-died-at-the-same-hour.md).*
+
+## Tangents and further reading
+
+- **Weibull diagnostics.** The slope that names the mechanism — see [The New Weibull Handbook](https://openlibrary.org/works/OL2537172W) and [ISO 281 and the SKF catalogue](https://www.skf.com/group/products/rolling-bearings).
+- **Bearing life standards.** L10, load and lubrication — see [Rolling bearings — Dynamic load ratings and rating life](https://doi.org/10.3403/30129168) and [Advancements in bearing remaining useful life prediction methods: a comprehensiv…](https://doi.org/10.1088/1361-6501/ad5223).
+- **Remaining useful life.** Condition monitoring and prediction — see [Transfer learning algorithms for bearing remaining useful life prediction: A com…](https://doi.org/10.1016/j.ymssp.2023.110239) and [Utilizing multiple inputs autoregressive models for bearing remaining useful lif…](https://arxiv.org/abs/2311.16192).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

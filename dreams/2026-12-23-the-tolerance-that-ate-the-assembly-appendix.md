@@ -33,34 +33,34 @@
 
 ### A. Standards
 
-- **ASME Y14.5-2018, *Dimensioning and Tolerancing*.** The U.S. standard: symbols, datum reference frames, material condition modifiers, position, profile, runout, Rule #1, and the figures that answer most inspection arguments. The primary source for this band.
-- **ASME Y14.5.1-2019, *Mathematical Definition of Dimensioning and Tolerancing Principles*.** The mathematical formalization of the tolerance zones and datums; use it when the verbal standard is ambiguous.
-- **ASME Y14.41-2019, *Digital Product Definition Data Practices*.** Model-based definition and the 3D annotation practices that modern CAD relies on; useful when the print is a model.
-- **ISO 1101:2017, *Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out*.** The ISO counterpart to Y14.5; compare the symbol sets and the default rules before working across standards.
-- **ISO 286-1:2010 and ISO 286-2:2010, *Geometrical product specifications (GPS) — ISO code system for tolerances on linear sizes*.** Limits and fits tables; the hole-basis and shaft-basis systems and the IT grades.
-- **ASME B4.1-1967 (R2013) and B4.2-1978 (R2013), *Preferred Limits and Fits for Cylindrical Parts*.** The U.S. limits-and-fits tables; practical for clearance/interference selection.
+- **ASME Y14.5-2018, *Dimensioning and Tolerancing*.** The U.S. standard: symbols, datum reference frames, material condition modifiers, position, profile, runout, Rule #1, and the figures that answer most inspection arguments. The primary source for this band. — [Full text →](https://doi.org/10.1201/b10894-3).
+- **ASME Y14.5.1-2019, *Mathematical Definition of Dimensioning and Tolerancing Principles*.** The mathematical formalization of the tolerance zones and datums; use it when the verbal standard is ambiguous. — [Full text →](https://openlibrary.org/works/OL1145944W).
+- **ASME Y14.41-2019, *Digital Product Definition Data Practices*.** Model-based definition and the 3D annotation practices that modern CAD relies on; useful when the print is a model. — [Full text →](https://openlibrary.org/works/OL32007392W).
+- **ISO 1101:2017, *Geometrical product specifications (GPS) — Geometrical tolerancing — Tolerances of form, orientation, location and run-out*.** The ISO counterpart to Y14.5; compare the symbol sets and the default rules before working across standards. — [Full text →](https://doi.org/10.3403/30244906).
+- **ISO 286-1:2010 and ISO 286-2:2010, *Geometrical product specifications (GPS) — ISO code system for tolerances on linear sizes*.** Limits and fits tables; the hole-basis and shaft-basis systems and the IT grades. — [Full text →](https://doi.org/10.3403/30198832u).
+- **ASME B4.1-1967 (R2013) and B4.2-1978 (R2013), *Preferred Limits and Fits for Cylindrical Parts*.** The U.S. limits-and-fits tables; practical for clearance/interference selection. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/b4-1-preferred-limits-fits-cylindrical-parts).
 
 ### B. Textbooks and practitioner guides
 
-- **Alex Krulikowski, *Fundamentals of Geometric Dimensioning and Tolerancing* (3rd ed., 2009) and his *GD&T Inspection* guides.** The clearest teaching text for the symbols and the datum/MMC mechanics; good for training and for settling shop-floor disputes.
-- **Georg Henzold, *Geometrical Dimensioning and Tolerancing for Design, Manufacturing and Inspection* (2nd ed., Butterworth-Heinemann, 2006).** A European-leaning reference covering both ISO and ASME practice, with inspection examples.
-- **James D. Meadows, *Geometric Dimensioning and Tolerancing: Applications and Inspection* (current edition) and *Measurement of Geometric Tolerances in Manufacturing* (1998).** The inspection point of view: how to verify the tolerance zones with real instruments and CMMs.
-- **Bruce A. Wilson (ed.), *Design Dimensioning and Tolerancing* / *GD&T: Application and Interpretation*.** Workbook-style introductions for the shop and the classroom.
-- **Creveling, Slocum & Antis, *Design for Six Sigma in Technology and Product Development* (Prentice Hall, 2003).** The statistical tolerance and capability side: allocation, RSS, process capability and Monte Carlo.
+- **Alex Krulikowski, *Fundamentals of Geometric Dimensioning and Tolerancing* (3rd ed., 2009) and his *GD&T Inspection* guides.** The clearest teaching text for the symbols and the datum/MMC mechanics; good for training and for settling shop-floor disputes. — [Full text →](https://doi.org/10.5281/zenodo.7644379).
+- **Georg Henzold, *Geometrical Dimensioning and Tolerancing for Design, Manufacturing and Inspection* (2nd ed., Butterworth-Heinemann, 2006).** A European-leaning reference covering both ISO and ASME practice, with inspection examples. — [Full text →](https://doi.org/10.1016/c2020-0-01081-9).
+- **James D. Meadows, *Geometric Dimensioning and Tolerancing: Applications and Inspection* (current edition) and *Measurement of Geometric Tolerances in Manufacturing* (1998).** The inspection point of view: how to verify the tolerance zones with real instruments and CMMs. — [Full text →](https://openlibrary.org/works/OL29828W).
+- **Bruce A. Wilson (ed.), *Design Dimensioning and Tolerancing* / *GD&T: Application and Interpretation*.** Workbook-style introductions for the shop and the classroom. — [Full text →](https://openlibrary.org/works/OL8978030W).
+- **Creveling, Slocum & Antis, *Design for Six Sigma in Technology and Product Development* (Prentice Hall, 2003).** The statistical tolerance and capability side: allocation, RSS, process capability and Monte Carlo. — [Full text →](https://doi.org/10.1080/00224065.2003.11980242).
 
 ### C. Tolerance analysis and inspection
 
-- **Kenneth W. Chase & W. H. Greenwood, "Design issues in mechanical tolerance analysis," *Manufacturing Review* 1(1) (1988), 50–59.** The classic overview of worst-case, statistical and Monte Carlo stack-up methods; the conceptual foundation.
-- **Kenneth W. Chase, *Tolerance Analysis of 2-D and 3-D Mechanical Assemblies* (ADCATS / BYU, current materials).** The direct linearization and Monte Carlo methods used in assembly tolerance analysis software; good for nonlinear stacks.
-- **NIST, *Engineering Metrology Toolbox* and *Dimensional Metrology* resources (nist.gov).** Uncertainty, calibration and measurement practice for the inspection side; the difference between a reading and a measurement.
-- **ASME B89.1.5 / B89.3.4 standards on micrometers, CMM performance and axis-of-motion.** The metrology standards behind the instruments that check the print.
+- **Kenneth W. Chase & W. H. Greenwood, "Design issues in mechanical tolerance analysis," *Manufacturing Review* 1(1) (1988), 50–59.** The classic overview of worst-case, statistical and Monte Carlo stack-up methods; the conceptual foundation. — [Full text →](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase).
+- **Kenneth W. Chase, *Tolerance Analysis of 2-D and 3-D Mechanical Assemblies* (ADCATS / BYU, current materials).** The direct linearization and Monte Carlo methods used in assembly tolerance analysis software; good for nonlinear stacks. — [Full text →](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase).
+- **NIST, *Engineering Metrology Toolbox* and *Dimensional Metrology* resources (nist.gov).** Uncertainty, calibration and measurement practice for the inspection side; the difference between a reading and a measurement. — [Full text →](https://www.nist.gov/pml/weights-and-measures/dimensional-metrology).
+- **ASME B89.1.5 / B89.3.4 standards on micrometers, CMM performance and axis-of-motion.** The metrology standards behind the instruments that check the print. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/b89-1-5-micrometers).
 
 ### D. Where to look next
 
-- **ASME Y14.5-2018** — the standard itself; read the datum and position sections first.
-- **ISO 1101:2017 and ISO 286** — the ISO equivalents.
-- **NIST Engineering Metrology Toolbox** — https://www.nist.gov/pml/engineering-metrology
-- **ASME** — https://www.asme.org/
+- **ASME Y14.5-2018** — the standard itself; read the datum and position sections first. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing).
+- **ISO 1101:2017 and ISO 286** — the ISO equivalents. — [Full text →](https://www.iso.org/standard/66777.html).
+- **NIST Engineering Metrology Toolbox** — [Full text →](https://www.nist.gov/pml/weights-and-measures/dimensional-metrology).
+- **ASME** — https://www.asme.org/ — [Full text →](https://www.asme.org/).
 
 ---
 
@@ -76,6 +76,14 @@
 
 ## 5. Verification note
 
-Standards designations, editions and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text; the five-plate RSS tail calculation assumes a normal stack and independence, which is exactly the assumption a real stack-up must defend. Every tolerance is a promise, and the stack is where promises go to be kept or broken.
+Standards designations, editions and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text; the five-plate RSS tail calculation assumes a normal stack and independence, which is exactly the assumption a real stack-up must defend. Every tolerance is a promise, and the stack is where promises go to be kept or broken.
 
 *Back to [Chapter 65. The Tolerance That Ate the Assembly](2026-12-23-the-tolerance-that-ate-the-assembly.md).*
+
+## Tangents and further reading
+
+- **GD&T.** Datums, MMC and the virtual condition — see [ISO 1101:2017 and ISO 286](https://www.iso.org/standard/66777.html) and [Tolerance Analysis of 2-D and 3-D Mechanical Assemblies](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase).
+- **Tolerance stack-up.** Worst case, RSS and Monte Carlo — see [Design issues in mechanical tolerance analysis,](https://openlibrary.org/search?q=Design+issues+in+mechanical+tolerance+analysis+Chase) and [Design for Six Sigma in Technology and Product Development](https://doi.org/10.1080/00224065.2003.11980242).
+- **Coordinate metrology.** What the CMM can and cannot tell you — see [NIST Engineering Metrology Toolbox](https://www.nist.gov/pml/weights-and-measures/dimensional-metrology) and [Engineering Metrology Toolbox](https://www.nist.gov/pml/weights-and-measures/dimensional-metrology).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

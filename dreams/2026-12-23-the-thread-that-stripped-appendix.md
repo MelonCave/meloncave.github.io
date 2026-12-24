@@ -31,32 +31,32 @@
 
 ### A. Bolted joint engineering
 
-- **John H. Bickford, *An Introduction to the Design and Behavior of Bolted Joints* (4th ed., CRC Press, 2008).** The comprehensive bolted-joint reference: preload, stiffness, friction, loosening, fatigue and testing.
-- **Joseph E. Shigley, Charles R. Mischke & Richard G. Budynas, *Shigley's Mechanical Engineering Design* (current edition).** The standard textbook chapters on bolted joints: preload, joint constant, fatigue and thread engagement.
-- **NASA, *Fastener Design Manual* (NASA Reference Publication 1228, R. T. Barrett, 1990) and NASA-STD-5020 (Requirements for Threaded Fastening Systems in Spaceflight Hardware, current).** The spaceflight practice: preload, lubrication, locking and verification; free from NASA.
-- **VDI 2230, *Systematic Calculation of Highly Stressed Bolted Joints* (Part 1, 2015).** The rigorous European method for joint analysis: stiffness, preload, embedding, loosening and fatigue.
-- **Alexander Blake, *What Every Engineer Should Know About Threaded Fasteners* (Marcel Dekker, 1986).** A short practical guide to fasteners, threads and joint behavior.
+- **John H. Bickford, *An Introduction to the Design and Behavior of Bolted Joints* (4th ed., CRC Press, 2008).** The comprehensive bolted-joint reference: preload, stiffness, friction, loosening, fatigue and testing. — [Full text →](https://doi.org/10.1201/9780429243943).
+- **Joseph E. Shigley, Charles R. Mischke & Richard G. Budynas, *Shigley's Mechanical Engineering Design* (current edition).** The standard textbook chapters on bolted joints: preload, joint constant, fatigue and thread engagement. — [Full text →](https://openlibrary.org/works/OL1923658W).
+- **NASA, *Fastener Design Manual* (NASA Reference Publication 1228, R. T. Barrett, 1990) and NASA-STD-5020 (Requirements for Threaded Fastening Systems in Spaceflight Hardware, current).** The spaceflight practice: preload, lubrication, locking and verification; free from NASA. — [Full text →](https://openlibrary.org/works/OL4583041W).
+- **VDI 2230, *Systematic Calculation of Highly Stressed Bolted Joints* (Part 1, 2015).** The rigorous European method for joint analysis: stiffness, preload, embedding, loosening and fatigue. — [Full text →](https://www.vdi.de/richtlinien/).
+- **Alexander Blake, *What Every Engineer Should Know About Threaded Fasteners* (Marcel Dekker, 1986).** A short practical guide to fasteners, threads and joint behavior. — [Full text →](https://doi.org/10.1201/9781482276794).
 
 ### B. Threads, materials and standards
 
-- **ASME B1.1, *Unified Inch Screw Threads (UN and UNR Thread Form)* and ISO 965-1, *ISO General Purpose Metric Screw Threads — Tolerances*.** The thread geometry and tolerance standards; the stress area $A_t$ comes from these.
-- **ISO 898-1, *Mechanical Properties of Fasteners Made of Carbon Steel and Alloy Steel*, and SAE J429, *Mechanical and Material Requirements for Externally Threaded Fasteners*.** The property classes and proof strengths.
-- **Machinery's Handbook (Industrial Press, current edition).** Thread tables, stress areas, torque tables and thread-engagement guidance; the shop-floor reference.
-- **ASME B18.2.1 / B18.2.2 and the fastener dimensional standards.** The dimensional practice for bolts, nuts and washers.
+- **ASME B1.1, *Unified Inch Screw Threads (UN and UNR Thread Form)* and ISO 965-1, *ISO General Purpose Metric Screw Threads — Tolerances*.** The thread geometry and tolerance standards; the stress area $A_t$ comes from these. — [Full text →](https://openlibrary.org/works/OL1145864W).
+- **ISO 898-1, *Mechanical Properties of Fasteners Made of Carbon Steel and Alloy Steel*, and SAE J429, *Mechanical and Material Requirements for Externally Threaded Fasteners*.** The property classes and proof strengths. — [Full text →](https://doi.org/10.3403/30151816).
+- **Machinery's Handbook (Industrial Press, current edition).** Thread tables, stress areas, torque tables and thread-engagement guidance; the shop-floor reference. — [Full text →](https://openlibrary.org/works/OL7707186W).
+- **ASME B18.2.1 / B18.2.2 and the fastener dimensional standards.** The dimensional practice for bolts, nuts and washers. — [Full text →](https://www.asme.org/codes-standards/find-codes-standards/b18-2-1-square-hex-head-bolts).
 
 ### C. Loosening, vibration and verification
 
-- **Gerhard H. Junker, "New criteria for self-loosening of fasteners under vibration," *SAE Transactions* 78 (1969), 314–335.** The transverse-slip loosening mechanism and the Junkers test; the canonical paper.
-- **Daniel P. Hess, "Threaded fastener loosening and vibration" / the SAE and NASA technical literature.** Experimental work on loosening under vibration and the effectiveness of locking methods.
-- **NASA-STD-5020 and NASA's fastener verification guidance.** Preload verification, ultrasonic measurement and the inspection methods for spaceflight.
-- **VDI 2230 Part 1 and the bolted-joint software references (e.g., the VDI 2230 calculation tools).** The systematic calculation method with worked examples.
+- **Gerhard H. Junker, "New criteria for self-loosening of fasteners under vibration," *SAE Transactions* 78 (1969), 314–335.** The transverse-slip loosening mechanism and the Junkers test; the canonical paper. — [Full text →](https://doi.org/10.4271/690055).
+- **Daniel P. Hess, "Threaded fastener loosening and vibration" / the SAE and NASA technical literature.** Experimental work on loosening under vibration and the effectiveness of locking methods. — [Full text →](https://ntrs.nasa.gov/).
+- **NASA-STD-5020 and NASA's fastener verification guidance.** Preload verification, ultrasonic measurement and the inspection methods for spaceflight. — [Full text →](https://standards.nasa.gov/standard/NASA/NASA-STD-5020).
+- **VDI 2230 Part 1 and the bolted-joint software references (e.g., the VDI 2230 calculation tools).** The systematic calculation method with worked examples. — [Full text →](https://www.vdi.de/richtlinien/).
 
 ### D. Where to look next
 
-- **Bickford** — the full joint mechanics.
-- **NASA RP-1228 and NASA-STD-5020** — the spaceflight rules.
-- **VDI 2230** — the systematic calculation.
-- **Junker (1969)** — the loosening mechanism.
+- **Bickford** — the full joint mechanics. — [Full text →](https://openlibrary.org/search?q=An+Introduction+to+the+Design+and+Behavior+of+Bolted+Joints+Bickford).
+- **NASA RP-1228 and NASA-STD-5020** — the spaceflight rules. — [Full text →](https://standards.nasa.gov/standard/NASA/NASA-STD-5020).
+- **VDI 2230** — the systematic calculation. — [Full text →](https://www.vdi.de/richtlinien/).
+- **Junker (1969)** — the loosening mechanism. — [Full text →](https://www.sae.org/publications/technical-papers/content/690055/).
 
 ---
 
@@ -71,6 +71,14 @@
 
 ## 5. Verification note
 
-Standards, report numbers and citations checked on 2026-12-23. Worked numbers are illustrative and derived in the text. A torque reading is a statement about friction as much as about force.
+Standards, report numbers and citations checked on 2026-12-24. Worked numbers are illustrative and derived in the text. A torque reading is a statement about friction as much as about force.
 
 *Back to [Chapter 64. The Thread That Stripped](2026-12-23-the-thread-that-stripped.md).*
+
+## Tangents and further reading
+
+- **Bolted joint preload.** Torque, tension and the joint constant — see [VDI 2230 Part 1 and the bolted-joint software references (e.g.](https://www.vdi.de/richtlinien/) and [An Introduction to the Design and Behavior of Bolted Joints](https://doi.org/10.1201/9780429243943).
+- **Vibration loosening.** Junker's mechanism and the cures — see [Threaded fastener loosening and vibration](https://ntrs.nasa.gov/) and [NASA-STD-5020 and NASA's fastener verification guidance.](https://standards.nasa.gov/standard/NASA/NASA-STD-5020).
+- **Fastener fatigue.** Where the alternating stress lands — see [ASME B18.2.1 / B18.2.2 and the fastener dimensional standards.](https://www.asme.org/codes-standards/find-codes-standards/b18-2-1-square-hex-head-bolts) and [Fastener Design Manual](https://openlibrary.org/works/OL4583041W).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

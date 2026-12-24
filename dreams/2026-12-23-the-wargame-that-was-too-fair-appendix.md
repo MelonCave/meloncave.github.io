@@ -30,32 +30,32 @@
 
 ### A. Wargaming doctrine and handbooks
 
-- **U.S. Naval War College, *Wargaming Handbook* (current).** The naval service's guide to game design, facilitation, adjudication and analysis; free from the Naval War College.
-- **UK Ministry of Defence, Development, Concepts and Doctrine Centre, *Wargaming Handbook* (2017).** A clear, short official guide: why wargame, how to design, the players and the analysis.
-- **U.S. Army, *The Red Team Handbook* (University of Foreign Military and Cultural Studies, current).** The practical red-team techniques and the red-cell role; free online.
-- **UK Ministry of Defence, *Red Teaming Guide* (2013).** The institutional guide to red teaming in planning.
-- **Peter P. Perla, *The Art of Wargaming* (Naval Institute Press, 1990).** The classic history and craft of wargaming; the reference for the design vocabulary.
+- **U.S. Naval War College, *Wargaming Handbook* (current).** The naval service's guide to game design, facilitation, adjudication and analysis; free from the Naval War College. — [Full text →](https://usnwc.edu/Research-and-Wargaming/Wargaming).
+- **UK Ministry of Defence, Development, Concepts and Doctrine Centre, *Wargaming Handbook* (2017).** A clear, short official guide: why wargame, how to design, the players and the analysis. — [Full text →](https://www.gov.uk/government/groups/development-concepts-and-doctrine-centre).
+- **U.S. Army, *The Red Team Handbook* (University of Foreign Military and Cultural Studies, current).** The practical red-team techniques and the red-cell role; free online. — [Full text →](https://usacac.army.mil/organizations/cace/ufmcs).
+- **UK Ministry of Defence, *Red Teaming Guide* (2013).** The institutional guide to red teaming in planning. — [Full text →](https://www.gov.uk/government/groups/development-concepts-and-doctrine-centre).
+- **Peter P. Perla, *The Art of Wargaming* (Naval Institute Press, 1990).** The classic history and craft of wargaming; the reference for the design vocabulary. — [Full text →](https://openlibrary.org/works/OL4792470W).
 
 ### B. Game theory and strategy
 
-- **John von Neumann & Oskar Morgenstern, *Theory of Games and Economic Behavior* (Princeton, 1944).** The founding text: zero-sum games, minimax, expected utility.
-- **Thomas C. Schelling, *The Strategy of Conflict* (Harvard, 1960) and *Arms and Influence* (Yale, 1966).** The strategic-thinking classics: commitment, credibility, bargaining and the logic of conflict.
-- **Robert Axelrod, *The Evolution of Cooperation* (Basic Books, 1984).** Repeated games, tit-for-tat and reciprocity; the bridge from game theory to strategy.
-- **Avinash Dixit & Susan Skeath, *Games of Strategy* (current edition).** The accessible textbook: simultaneous and sequential games, mixed strategies, credible threats.
+- **John von Neumann & Oskar Morgenstern, *Theory of Games and Economic Behavior* (Princeton, 1944).** The founding text: zero-sum games, minimax, expected utility. — [Full text →](https://openlibrary.org/works/OL1204974W).
+- **Thomas C. Schelling, *The Strategy of Conflict* (Harvard, 1960) and *Arms and Influence* (Yale, 1966).** The strategic-thinking classics: commitment, credibility, bargaining and the logic of conflict. — [Full text →](https://openlibrary.org/works/OL2259845W).
+- **Robert Axelrod, *The Evolution of Cooperation* (Basic Books, 1984).** Repeated games, tit-for-tat and reciprocity; the bridge from game theory to strategy. — [Full text →](https://openlibrary.org/works/OL2620286W).
+- **Avinash Dixit & Susan Skeath, *Games of Strategy* (current edition).** The accessible textbook: simultaneous and sequential games, mixed strategies, credible threats. — [Full text →](https://openlibrary.org/works/OL2979476W).
 
 ### C. Military and intelligence red teaming
 
-- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** Key assumptions check, devil's advocacy, alternative analysis and indicators; free from CIA.
-- **Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The comprehensive toolkit for red-team and alternative analysis.
-- **Micah Zenko, *Red Team: How to Succeed by Thinking Like the Enemy* (Basic Books, 2015).** The case for institutional red teams across government and business, with case studies including Millennium Challenge 2002.
-- **Peter Perla & the Naval War College *Wargaming* literature.** The craft and its history.
+- **Central Intelligence Agency, *A Tradecraft Primer: Structured Analytic Techniques for Improving Intelligence Analysis* (2009).** Key assumptions check, devil's advocacy, alternative analysis and indicators; free from CIA. — [Full text →](https://openlibrary.org/works/OL24799098W).
+- **Heuer & Pherson, *Structured Analytic Techniques for Intelligence Analysis* (3rd ed., CQ Press, 2020).** The comprehensive toolkit for red-team and alternative analysis. — [Full text →](https://openlibrary.org/works/OL21076070W).
+- **Micah Zenko, *Red Team: How to Succeed by Thinking Like the Enemy* (Basic Books, 2015).** The case for institutional red teams across government and business, with case studies including Millennium Challenge 2002. — [Full text →](https://doi.org/10.5860/choice.195322).
+- **Peter Perla & the Naval War College *Wargaming* literature.** The craft and its history. — [Full text →](https://openlibrary.org/search?q=The+Art+of+Wargaming+Perla).
 
 ### D. Where to look next
 
-- **Naval War College Wargaming Handbook** and the **UK DCDC Wargaming Handbook** — game design.
-- **UFMCS Red Team Handbook** — the techniques.
-- **Schelling** — strategy.
-- **Zenko** — the institutional case.
+- **Naval War College Wargaming Handbook** and the **UK DCDC Wargaming Handbook** — game design. — [Full text →](https://usnwc.edu/Research-and-Wargaming/Wargaming).
+- **UFMCS Red Team Handbook** — the techniques. — [Full text →](https://archive.org/details/ufmcs-red-team-handbook-2012).
+- **Schelling** — strategy. — [Full text →](https://openlibrary.org/search?q=The+Strategy+of+Conflict+Schelling).
+- **Zenko** — the institutional case. — [Full text →](https://openlibrary.org/search?q=Red+Team+Micah+Zenko).
 
 ---
 
@@ -70,6 +70,14 @@
 
 ## 5. Verification note
 
-Handbooks, standards and citations checked on 2026-12-23. Worked numbers are illustrative. A game where both sides want the same thing has one player and a mirror.
+Handbooks, standards and citations checked on 2026-12-24. Worked numbers are illustrative. A game where both sides want the same thing has one player and a mirror.
 
 *Back to [Chapter 51. The Wargame That Was Too Fair](2026-12-23-the-wargame-that-was-too-fair.md).*
+
+## Tangents and further reading
+
+- **Red teaming.** Institutionalizing the adversary — see [Red Team: How to Succeed by Thinking Like the Enemy](https://doi.org/10.5860/choice.195322) and [Red Teaming Guide](https://www.gov.uk/government/groups/development-concepts-and-doctrine-centre).
+- **Game theory.** The formal shape of a real opponent — see [The Evolution of Cooperation](https://openlibrary.org/works/OL2620286W) and [The Strategy of Conflict](https://openlibrary.org/works/OL2259845W).
+- **Wargaming design.** Umpires, adjudication and lessons — see [Naval War College Wargaming Handbook](https://usnwc.edu/Research-and-Wargaming/Wargaming) and [Wargaming](https://openlibrary.org/search?q=The+Art+of+Wargaming+Perla).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

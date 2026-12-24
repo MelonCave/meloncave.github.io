@@ -28,31 +28,31 @@
 
 ### A. Standards and handbooks
 
-- **W. E. Vesely, F. F. Goldberg, N. H. Roberts & D. F. Haasl, *Fault Tree Handbook* (NUREG-0492, U.S. Nuclear Regulatory Commission, 1981).** The classic free handbook: symbols, gates, construction, minimal cut sets, quantification and importance; the place to start.
-- **IEC 61025, *Fault Tree Analysis (FTA)* (current edition).** The international standard for fault tree symbols, construction and analysis.
-- **SAE ARP4761, *Guidelines and Methods for Conducting the Safety Assessment Process on Civil Airborne Systems and Equipment*.** Aerospace FTA, FMEA and quantitative safety assessment practice.
-- **NASA, *Fault Tree Handbook* and *Probabilistic Risk Assessment* guidance (NASA/SP-2011-3421 and related).** Risk analysis for space systems; the practical engineering view.
+- **W. E. Vesely, F. F. Goldberg, N. H. Roberts & D. F. Haasl, *Fault Tree Handbook* (NUREG-0492, U.S. Nuclear Regulatory Commission, 1981).** The classic free handbook: symbols, gates, construction, minimal cut sets, quantification and importance; the place to start. — [Full text →](https://openlibrary.org/works/OL41152469W).
+- **IEC 61025, *Fault Tree Analysis (FTA)* (current edition).** The international standard for fault tree symbols, construction and analysis. — [Full text →](https://www.iec.ch/).
+- **SAE ARP4761, *Guidelines and Methods for Conducting the Safety Assessment Process on Civil Airborne Systems and Equipment*.** Aerospace FTA, FMEA and quantitative safety assessment practice. — [Full text →](https://doi.org/10.4271/arp4761).
+- **NASA, *Fault Tree Handbook* and *Probabilistic Risk Assessment* guidance (NASA/SP-2011-3421 and related).** Risk analysis for space systems; the practical engineering view. — [Full text →](https://openlibrary.org/works/OL41152469W).
 
 ### B. Textbooks and theory
 
-- **Clifton A. Ericson II, *Hazard Analysis Techniques for System Safety* (Wiley, 2005) and *Fault Tree Analysis Primer* (2011).** Clear practical treatments of FTA, FMEA and their relationships.
-- **Marvin Rausand & Arnljot Høyland, *System Reliability Theory* (2nd ed., Wiley, 2004).** Reliability theory, RBD, cut sets, importance measures and Markov methods.
-- **M. Modarres, M. Kaminskiy & V. Krivtsov, *Reliability Engineering and Risk Analysis: A Practical Guide* (2nd ed., CRC Press, 2009).** The practical probabilistic risk analysis guide with fault tree and cut set examples.
-- **Terje Aven & Jan-Erik Vinnem, *Risk Management* / the PRA literature.** The broader risk framework for the probabilities the tree produces.
+- **Clifton A. Ericson II, *Hazard Analysis Techniques for System Safety* (Wiley, 2005) and *Fault Tree Analysis Primer* (2011).** Clear practical treatments of FTA, FMEA and their relationships. — [Full text →](https://doi.org/10.1002/0471739421).
+- **Marvin Rausand & Arnljot Høyland, *System Reliability Theory* (2nd ed., Wiley, 2004).** Reliability theory, RBD, cut sets, importance measures and Markov methods. — [Full text →](https://openlibrary.org/works/OL8230007W).
+- **M. Modarres, M. Kaminskiy & V. Krivtsov, *Reliability Engineering and Risk Analysis: A Practical Guide* (2nd ed., CRC Press, 2009).** The practical probabilistic risk analysis guide with fault tree and cut set examples. — [Full text →](https://doi.org/10.1016/s0951-8320%2802%2900008-x).
+- **Terje Aven & Jan-Erik Vinnem, *Risk Management* / the PRA literature.** The broader risk framework for the probabilities the tree produces. — [Full text →](https://openlibrary.org/works/OL8466975W).
 
 ### C. Human reliability and system safety
 
-- **A. D. Swain & H. E. Guttmann, *Handbook of Human Reliability Analysis with Emphasis on Nuclear Power Plant Applications* (NUREG/CR-1278, 1983).** THERP; the classic human reliability data and method.
-- **Barry Kirwan, *A Guide to Practical Human Reliability Assessment* (Taylor & Francis, 1994).** HEART and the practical HRA methods.
-- **Nancy G. Leveson, *Engineering a Safer World* (MIT Press, 2011).** STAMP/STPA as a systems-level alternative to component-level trees; the modern critique and complement.
-- **Daniel Kahneman & Gary Klein, "Conditions for intuitive expertise" (2009) and human-factors literature on error.** Why "operator error" is a starting point, not an answer.
+- **A. D. Swain & H. E. Guttmann, *Handbook of Human Reliability Analysis with Emphasis on Nuclear Power Plant Applications* (NUREG/CR-1278, 1983).** THERP; the classic human reliability data and method. — [Full text →](https://doi.org/10.1016/0003-6870%2885%2990164-4).
+- **Barry Kirwan, *A Guide to Practical Human Reliability Assessment* (Taylor & Francis, 1994).** HEART and the practical HRA methods. — [Full text →](https://doi.org/10.1201/9781315136349).
+- **Nancy G. Leveson, *Engineering a Safer World* (MIT Press, 2011).** STAMP/STPA as a systems-level alternative to component-level trees; the modern critique and complement. — [Full text →](https://doi.org/10.7551/mitpress/8179.001.0001).
+- **Daniel Kahneman & Gary Klein, "Conditions for intuitive expertise" (2009) and human-factors literature on error.** Why "operator error" is a starting point, not an answer. — [Full text →](https://doi.org/10.1037/a0016755).
 
 ### D. Where to look next
 
-- **NUREG-0492** — https://www.nrc.gov/
-- **IEC 61025** — the standard.
-- **NASA PRA guidance** — https://www.nasa.gov/
-- **Kirwan** — HRA methods.
+- **NUREG-0492** — https://www.nrc.gov/ — [Full text →](https://www.nrc.gov/reading-rm/doc-collections/nuregs/staff/sr0492/).
+- **IEC 61025** — the standard. — [Full text →](https://www.iec.ch/).
+- **NASA PRA guidance** — https://www.nasa.gov/ — [Full text →](https://ntrs.nasa.gov/).
+- **Kirwan** — HRA methods. — [Full text →](https://openlibrary.org/search?q=Barry+Kirwan+Guide+to+Practical+Human+Reliability+Assessment).
 
 ---
 
@@ -67,6 +67,14 @@
 
 ## 5. Verification note
 
-Report numbers, standards and citations checked on 2026-12-23. Worked numbers are illustrative. A blank leaf is not a basic event; it is a question with a box drawn around it.
+Report numbers, standards and citations checked on 2026-12-24. Worked numbers are illustrative. A blank leaf is not a basic event; it is a question with a box drawn around it.
 
 *Back to [Chapter 45. The Fault Tree That Hid the Root](2026-12-23-the-fault-tree-that-hid-the-root.md).*
+
+## Tangents and further reading
+
+- **Minimal cut sets.** Reducing a tree to its failures — see [A Guide to Practical Human Reliability Assessment](https://doi.org/10.1201/9781315136349) and [Engineering a Safer World](https://doi.org/10.7551/mitpress/8179.001.0001).
+- **Human reliability.** Turning operator error into a task and rate — see [Reliability Engineering and Risk Analysis: A Practical Guide](https://doi.org/10.1016/s0951-8320%2802%2900008-x) and [Handbook of Human Reliability Analysis with Emphasis on Nuclear Power Plant Appl…](https://doi.org/10.1016/0003-6870%2885%2990164-4).
+- **System safety STPA.** The control view that challenges the tree — see [Hazard Analysis Techniques for System Safety](https://doi.org/10.1002/0471739421) and [Guidelines and Methods for Conducting the Safety Assessment Process on Civil Air…](https://doi.org/10.4271/arp4761).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

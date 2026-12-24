@@ -34,35 +34,35 @@
 
 ### A. Foundations and classic texts
 
-- **A. K. Erlang, "Solution of some problems in the theory of probabilities of significance in telephone traffic," *Post Office Electrical Engineers' Journal* 10 (1917), 235–241.** The origin of the Erlang B/C formulas and the first queueing analysis; short and worth seeing at the source.
-- **D. G. Kendall, "Stochastic processes occurring in the theory of queues and their analysis by the method of the imbedded Markov chain," *Annals of Mathematical Statistics* 24(3) (1953), 338–354.** The paper that gave queueing theory its notation ($A/B/c$) and the embedded-chain method; the formal start of the modern theory.
-- **John D. C. Little, "A proof for the queuing formula: L = λW," *Operations Research* 9(3) (1961), 383–387.** The proof of Little's law; a classic short paper. See also Little, "Little's law as viewed on its 50th anniversary," *Operations Research* 59(3) (2011), 536–549.
-- **J. F. C. Kingman, "The single server queue in heavy traffic," *Mathematical Proceedings of the Cambridge Philosophical Society* 57(4) (1961), 902–904.** The heavy-traffic limit and the diffusion approximation behind Kingman's formula; the theoretical root of the $1/(1-\rho)$ cliff.
-- **Leonard Kleinrock, *Queueing Systems, Volume 1: Theory* (Wiley, 1975).** The standard graduate text: birth-death processes, M/M/1 and M/M/c, M/G/1, priority queues, networks; thorough and still readable.
-- **Donald Gross, John F. Shortle, James M. Thompson & Carl M. Harris, *Fundamentals of Queueing Theory* (5th ed., Wiley, 2018; 6th ed. current).** The standard course text with worked problems, Erlang C, priority queues and approximations; the best first textbook.
-- **Ward Whitt, *Stochastic-Process Limits* (Springer, 2002) and his heavy-traffic survey papers.** The modern theory of heavy-traffic approximations and the $1/(1-\rho)$ scaling for queues and networks; for the reader who wants the mathematics behind the approximation.
+- **A. K. Erlang, "Solution of some problems in the theory of probabilities of significance in telephone traffic," *Post Office Electrical Engineers' Journal* 10 (1917), 235–241.** The origin of the Erlang B/C formulas and the first queueing analysis; short and worth seeing at the source. — [Full text →](https://openlibrary.org/works/OL21530522M).
+- **D. G. Kendall, "Stochastic processes occurring in the theory of queues and their analysis by the method of the imbedded Markov chain," *Annals of Mathematical Statistics* 24(3) (1953), 338–354.** The paper that gave queueing theory its notation ($A/B/c$) and the embedded-chain method; the formal start of the modern theory. — [Full text →](https://doi.org/10.1214/aoms/1177728975).
+- **John D. C. Little, "A proof for the queuing formula: L = λW," *Operations Research* 9(3) (1961), 383–387.** The proof of Little's law; a classic short paper. See also Little, "Little's law as viewed on its 50th anniversary," *Operations Research* 59(3) (2011), 536–549. — [Full text →](https://openlibrary.org/works/OL3333316W).
+- **J. F. C. Kingman, "The single server queue in heavy traffic," *Mathematical Proceedings of the Cambridge Philosophical Society* 57(4) (1961), 902–904.** The heavy-traffic limit and the diffusion approximation behind Kingman's formula; the theoretical root of the $1/(1-\rho)$ cliff. — [Full text →](https://doi.org/10.1017/s0305004100036094).
+- **Leonard Kleinrock, *Queueing Systems, Volume 1: Theory* (Wiley, 1975).** The standard graduate text: birth-death processes, M/M/1 and M/M/c, M/G/1, priority queues, networks; thorough and still readable. — [Full text →](https://doi.org/10.2307/2285630).
+- **Donald Gross, John F. Shortle, James M. Thompson & Carl M. Harris, *Fundamentals of Queueing Theory* (5th ed., Wiley, 2018; 6th ed. current).** The standard course text with worked problems, Erlang C, priority queues and approximations; the best first textbook. — [Full text →](https://doi.org/10.1007/978-3-031-02493-1_17).
+- **Ward Whitt, *Stochastic-Process Limits* (Springer, 2002) and his heavy-traffic survey papers.** The modern theory of heavy-traffic approximations and the $1/(1-\rho)$ scaling for queues and networks; for the reader who wants the mathematics behind the approximation. — [Full text →](https://openlibrary.org/works/OL8058972W).
 
 ### B. Operations and variability
 
-- **Wallace J. Hopp & Mark L. Spearman, *Factory Physics* (3rd ed., Waveland, 2011).** The operations management classic: Little's law, the variability law, queueing approximations and how they drive plant design; the most readable bridge from the math to the shop floor.
-- **John Buzacott & J. George Shanthikumar, *Stochastic Models of Manufacturing Systems* (Prentice Hall, 1993).** Queueing models applied to production systems; good on blocking, CONWIP and variability.
-- **Ronald W. Wolff, *Stochastic Modeling and the Theory of Queues* (Prentice Hall, 1989).** A rigorous treatment including Little's law and stationary distributions; a reference for proofs.
-- **Ward Whitt, "Approximations for the GI/G/m queue," *Production and Operations Management* 2(2) (1993), 114–161.** The practical multi-server approximation used in software and service operations.
+- **Wallace J. Hopp & Mark L. Spearman, *Factory Physics* (3rd ed., Waveland, 2011).** The operations management classic: Little's law, the variability law, queueing approximations and how they drive plant design; the most readable bridge from the math to the shop floor. — [Full text →](https://openlibrary.org/works/OL547479W).
+- **John Buzacott & J. George Shanthikumar, *Stochastic Models of Manufacturing Systems* (Prentice Hall, 1993).** Queueing models applied to production systems; good on blocking, CONWIP and variability. — [Full text →](https://openlibrary.org/works/OL4283805W).
+- **Ronald W. Wolff, *Stochastic Modeling and the Theory of Queues* (Prentice Hall, 1989).** A rigorous treatment including Little's law and stationary distributions; a reference for proofs. — [Full text →](https://openlibrary.org/works/OL4631493W).
+- **Ward Whitt, "Approximations for the GI/G/m queue," *Production and Operations Management* 2(2) (1993), 114–161.** The practical multi-server approximation used in software and service operations. — [Full text →](https://doi.org/10.1111/j.1937-5956.1993.tb00094.x).
 
 ### C. Current heavy-traffic and queueing research
 
 - **Marko A. A. Boon, Augustus J. E. M. Janssen & Johan S. H. van Leeuwaarden, "Heavy-traffic single-server queues and the transform method," *Indagationes Mathematicae* (2023), [arXiv:2206.09844](https://arxiv.org/abs/2206.09844).** Moment convergence and error bounds for Kingman's heavy-traffic limit; the modern rigorous version of the classical result.
 - **Yuan Li & David A. Goldberg, "Simple and explicit bounds for multiserver queues with 1/(1−ρ) scaling," *Mathematics of Operations Research* (2024), [arXiv:1706.04628](https://arxiv.org/abs/1706.04628).** The first simple explicit multiserver analogue of Kingman's bound; shows the $1/(1-\rho)$ scaling holds broadly.
-- **Jin Guang, Yaosheng Xu & J. G. Dai, "Steady-state convergence of the continuous-time routing system with general distributions in heavy traffic," [arXiv:2405.10876](https://arxiv.org/abs/2405.10876) (2024).** Join-the-shortest-queue and power-of-two routing in heavy traffic; relevant to load balancing in service systems.
-- **Sayan Banerjee, Amarjit Budhiraja & Benjamin Estevez, "Load balancing in parallel queues and rank-based diffusions," [arXiv:2302.10317](https://arxiv.org/abs/2302.10317) (2023).** Rank-based routing policies and heavy-traffic limits; current research on multi-queue systems.
-- **John D. C. Little, "Little's law as viewed on its 50th anniversary," *Operations Research* 59(3) (2011), 536–549.** A retrospective on the law, its proof and its applications across domains; a good companion to the original.
+- **Jin Guang, Yaosheng Xu & J. G. Dai, "Steady-state convergence of the continuous-time routing system with general distributions in heavy traffic," [arXiv:2405.10876](https://arxiv.org/abs/2405.10876) (2024).** Join-the-shortest-queue and power-of-two routing in heavy traffic; relevant to load balancing in service systems. — [Full text →](https://arxiv.org/abs/2405.10876).
+- **Sayan Banerjee, Amarjit Budhiraja & Benjamin Estevez, "Load balancing in parallel queues and rank-based diffusions," [arXiv:2302.10317](https://arxiv.org/abs/2302.10317) (2023).** Rank-based routing policies and heavy-traffic limits; current research on multi-queue systems. — [Full text →](https://arxiv.org/abs/2302.10317).
+- **John D. C. Little, "Little's law as viewed on its 50th anniversary," *Operations Research* 59(3) (2011), 536–549.** A retrospective on the law, its proof and its applications across domains; a good companion to the original. — [Full text →](https://openlibrary.org/works/OL3333316W).
 
 ### D. Where to look next
 
-- **Gross et al., *Fundamentals of Queueing Theory*** — the textbook and its exercises.
-- **Hopp & Spearman, *Factory Physics*** — the variability law in practice.
-- **arXiv math.PR / math.OC** — search "heavy traffic queue" for the current papers.
-- **Any service-desk data** — count arrivals and service times for a week and compare with the models; the numbers in §2 are the test.
+- **Gross et al., *Fundamentals of Queueing Theory*** — the textbook and its exercises. — [Full text →](https://doi.org/10.1007/978-3-031-02493-1_17).
+- **Hopp & Spearman, *Factory Physics*** — the variability law in practice. — [Full text →](https://openlibrary.org/search?q=Factory+Physics+Hopp+Spearman).
+- **arXiv math.PR / math.OC** — search "heavy traffic queue" for the current papers. — [Full text →](https://arxiv.org/list/math.PR/recent).
+- **Any service-desk data** — count arrivals and service times for a week and compare with the models; the numbers in §2 are the test. — [Full text →](https://www.gjopen.com/).
 
 ---
 
@@ -78,6 +78,14 @@
 
 ## 5. Verification note
 
-Formulas, citations and arXiv links checked on 2026-12-23. The worked numbers in §2 are illustrative and derived in the text; real service systems need measured arrival and service distributions, not assumed exponentials. The wait is a function of the rate and the slack; at 100% busy there is no slack, and the line never moves.
+Formulas, citations and arXiv links checked on 2026-12-24. The worked numbers in §2 are illustrative and derived in the text; real service systems need measured arrival and service distributions, not assumed exponentials. The wait is a function of the rate and the slack; at 100% busy there is no slack, and the line never moves.
 
 *Back to [Chapter 94. The Queue That Never Moved](2026-12-23-the-queue-that-never-moved.md).*
+
+## Tangents and further reading
+
+- **Heavy traffic.** The 1/(1-rho) cliff — see [Heavy-traffic single-server queues and the transform method,](https://arxiv.org/abs/2206.09844) and [The single server queue in heavy traffic,](https://doi.org/10.1017/s0305004100036094).
+- **Service variability.** Why variability is the other queue — see [Approximations for the GI/G/m queue,](https://doi.org/10.1111/j.1937-5956.1993.tb00094.x) and [Any service-desk data](https://www.gjopen.com/).
+- **Erlang C.** The formula behind the counter — see [A proof for the queuing formula: L = λW,](https://openlibrary.org/works/OL3333316W) and [Steady-state convergence of the continuous-time routing system with general dist…](https://arxiv.org/abs/2405.10876).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

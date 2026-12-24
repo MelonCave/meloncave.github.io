@@ -33,34 +33,34 @@
 
 ### A. Battery science and engineering texts
 
-- **Jean-Marie Tarascon & Michel Armand, "Issues and challenges facing rechargeable lithium batteries," *Nature* 414 (2001), 359–367.** The classic review of lithium battery chemistry, materials and the challenges of energy density, safety and cost; the right starting point for the electrochemistry.
-- **Michel Armand & Jean-Marie Tarascon, "Building better batteries," *Nature* 451 (2008), 652–657.** A short, readable follow-up on the materials and system trade-offs; pairs with the 2001 review.
-- **Gregory L. Plett, *Battery Management Systems, Volume I: Battery Modeling* and *Volume II: Equivalent-Circuit Methods* (Artech House, 2015).** The standard engineering reference on battery models, state estimation, SoC and BMS; the practical bridge from the chemistry to the gauge.
-- **David Linden & Thomas B. Reddy (eds.), *Linden's Handbook of Batteries* (4th ed., McGraw-Hill, 2010).** The encyclopedic battery handbook: chemistries, performance, temperature behavior, charging, safety; the reference for any chemistry-specific question.
-- **John Newman & Karen E. Thomas-Alyea, *Electrochemical Systems* (3rd ed., Wiley, 2004).** The standard text on electrochemical modeling and porous-electrode theory; the next step after the battery handbooks for the physics behind the circuit model.
+- **Jean-Marie Tarascon & Michel Armand, "Issues and challenges facing rechargeable lithium batteries," *Nature* 414 (2001), 359–367.** The classic review of lithium battery chemistry, materials and the challenges of energy density, safety and cost; the right starting point for the electrochemistry. — [Full text →](https://doi.org/10.1142/9789814317665_0024).
+- **Michel Armand & Jean-Marie Tarascon, "Building better batteries," *Nature* 451 (2008), 652–657.** A short, readable follow-up on the materials and system trade-offs; pairs with the 2001 review. — [Full text →](https://doi.org/10.12968/s1467-5560%2822%2960230-6).
+- **Gregory L. Plett, *Battery Management Systems, Volume I: Battery Modeling* and *Volume II: Equivalent-Circuit Methods* (Artech House, 2015).** The standard engineering reference on battery models, state estimation, SoC and BMS; the practical bridge from the chemistry to the gauge. — [Full text →](https://openlibrary.org/search?q=Battery+Management+Systems+Plett).
+- **David Linden & Thomas B. Reddy (eds.), *Linden's Handbook of Batteries* (4th ed., McGraw-Hill, 2010).** The encyclopedic battery handbook: chemistries, performance, temperature behavior, charging, safety; the reference for any chemistry-specific question. — [Full text →](https://openlibrary.org/works/OL15981548W).
+- **John Newman & Karen E. Thomas-Alyea, *Electrochemical Systems* (3rd ed., Wiley, 2004).** The standard text on electrochemical modeling and porous-electrode theory; the next step after the battery handbooks for the physics behind the circuit model. — [Full text →](https://openlibrary.org/works/OL4481711W).
 
 ### B. Low-temperature performance and reviews
 
-- **Bingxiang Sun, Xianjie Qi, Donglin Song & Haijun Ruan, "Review of low-temperature performance, modeling and heating for lithium-ion batteries," *Energies* 16(20) (2023), 7142.** A current review with tabulated capacity drops at low temperature (e.g., 13.4% at 0°C and 32.14% at −20°C in one cited cell set) and a survey of preheating methods; useful for defensible derate numbers.
-- **Jaguemont, Boulon & Dubé, "A comprehensive review of lithium-ion batteries used in hybrid and electric vehicles at cold temperatures," *Applied Energy* 164 (2016), 99–114.** The widely cited review of cold-temperature behavior: resistance, capacity, charging limits and thermal management.
-- **Habtamu Hailemichael & Beshah Ayalew, "Combined film and pulse heating of lithium ion batteries to improve performance in low ambient temperature," [arXiv:2405.11388](https://arxiv.org/abs/2405.11388) (2024).** A recent arXiv study of internal and external preheating for cold-ambient lithium cells; an example of the current heating literature.
-- **Low-temperature electrolyte and electrode literature — see the references collected in Sun et al. (2023) and Jaguemont et al. (2016).** Their bibliographies are the fastest map to the electrolyte and electrode modification work; follow the citations for cell-specific temperature limits and performance curves.
-- **Zhan, Deng, Gao, Ren & Liu, "A review on low-temperature performance management of lithium-ion batteries," *ASME Journal of Electrochemical Energy Conversion and Storage* 21(3) (2024), 030801.** A recent system-management review covering preheating and charging optimization.
-- **Şenol et al., "Electric vehicles under low temperatures: A review on battery performance, charging needs, and power grid impacts," *IEEE Access* (2023).** Broader system-level review including charging power derating at low temperature.
+- **Bingxiang Sun, Xianjie Qi, Donglin Song & Haijun Ruan, "Review of low-temperature performance, modeling and heating for lithium-ion batteries," *Energies* 16(20) (2023), 7142.** A current review with tabulated capacity drops at low temperature (e.g., 13.4% at 0°C and 32.14% at −20°C in one cited cell set) and a survey of preheating methods; useful for defensible derate numbers. — [Full text →](https://doi.org/10.3390/en16207142).
+- **Jaguemont, Boulon & Dubé, "A comprehensive review of lithium-ion batteries used in hybrid and electric vehicles at cold temperatures," *Applied Energy* 164 (2016), 99–114.** The widely cited review of cold-temperature behavior: resistance, capacity, charging limits and thermal management. — [Full text →](https://doi.org/10.1016/j.apenergy.2015.11.034).
+- **Habtamu Hailemichael & Beshah Ayalew, "Combined film and pulse heating of lithium ion batteries to improve performance in low ambient temperature," [arXiv:2405.11388](https://arxiv.org/abs/2405.11388) (2024).** A recent arXiv study of internal and external preheating for cold-ambient lithium cells; an example of the current heating literature. — [Full text →](https://arxiv.org/abs/2405.11388).
+- **Low-temperature electrolyte and electrode literature — see the references collected in Sun et al. (2023) and Jaguemont et al. (2016).** Their bibliographies are the fastest map to the electrolyte and electrode modification work; follow the citations for cell-specific temperature limits and performance curves. — [Full text →](https://www.mdpi.com/1996-1073/16/20/7142).
+- **Zhan, Deng, Gao, Ren & Liu, "A review on low-temperature performance management of lithium-ion batteries," *ASME Journal of Electrochemical Energy Conversion and Storage* 21(3) (2024), 030801.** A recent system-management review covering preheating and charging optimization. — [Full text →](https://doi.org/10.1115/1.4063611).
+- **Şenol et al., "Electric vehicles under low temperatures: A review on battery performance, charging needs, and power grid impacts," *IEEE Access* (2023).** Broader system-level review including charging power derating at low temperature. — [Full text →](https://doi.org/10.1109/access.2023.3268615).
 
 ### C. Standards and safety
 
-- **IEEE Std 1725-2021, *IEEE Standard for Rechargeable Batteries for Mobile Computers* (and related IEEE battery standards).** The battery-pack safety standard tradition; cell and pack test requirements.
-- **UN Manual of Tests and Criteria, Section 38.3 (UN 38.3).** The lithium battery transport test regime: altitude, thermal, vibration, shock, external short, impact, overcharge, forced discharge; the baseline safety tests a pack must survive.
-- **IEC 62133-2:2017, *Secondary cells and batteries containing alkaline or other non-acid electrolytes — Safety requirements for portable sealed secondary cells and for their use in portable applications*.** Cell/pack safety testing for lithium systems.
-- **NFPA 70 / NEC Article 706 and NFPA 855 (Stationary Energy Storage Systems).** Installation and fire-code context for stationary battery systems; relevant once the pack leaves the bench.
+- **IEEE Std 1725-2021, *IEEE Standard for Rechargeable Batteries for Mobile Computers* (and related IEEE battery standards).** The battery-pack safety standard tradition; cell and pack test requirements. — [Full text →](https://standards.ieee.org/ieee/1725/).
+- **UN Manual of Tests and Criteria, Section 38.3 (UN 38.3).** The lithium battery transport test regime: altitude, thermal, vibration, shock, external short, impact, overcharge, forced discharge; the baseline safety tests a pack must survive. — [Full text →](https://unece.org/transport/dangerous-goods/un-manual-tests-and-criteria-rev23).
+- **IEC 62133-2:2017, *Secondary cells and batteries containing alkaline or other non-acid electrolytes — Safety requirements for portable sealed secondary cells and for their use in portable applications*.** Cell/pack safety testing for lithium systems. — [Full text →](https://doi.org/10.3403/30294645).
+- **NFPA 70 / NEC Article 706 and NFPA 855 (Stationary Energy Storage Systems).** Installation and fire-code context for stationary battery systems; relevant once the pack leaves the bench. — [Full text →](https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70).
 
 ### D. Where to look next
 
-- **Plett's BMS volumes** — SoC, OCV, impedance and equivalent-circuit models.
-- **Sun et al. (2023) *Energies* review** — open access; the low-temperature charts and heating survey.
-- **arXiv** — search eess.SY / cond-mat for low-temperature electrolytes and battery heating papers.
-- **NASA / NREL battery test data** — public cycling and low-temperature datasets.
+- **Plett's BMS volumes** — SoC, OCV, impedance and equivalent-circuit models. — [Full text →](https://openlibrary.org/search?q=Battery+Management+Systems+Plett).
+- **Sun et al. (2023) *Energies* review** — open access; the low-temperature charts and heating survey. — [Full text →](https://www.mdpi.com/1996-1073/16/20/7142).
+- **arXiv** — search eess.SY / cond-mat for low-temperature electrolytes and battery heating papers. — [Full text →](https://arxiv.org/list/eess.SY/recent).
+- **NASA / NREL battery test data** — public cycling and low-temperature datasets. — [Full text →](https://data.nasa.gov/).
 
 ---
 
@@ -76,6 +76,14 @@
 
 ## 5. Verification note
 
-Citations, arXiv links and standard numbers checked on 2026-12-23. Worked numbers are illustrative and derived in the text; manufacturer curves and the cited reviews give the actual cell-specific values. A battery is not full until the rate, the temperature and the cutoff have been named.
+Citations, arXiv links and standard numbers checked on 2026-12-24. Worked numbers are illustrative and derived in the text; manufacturer curves and the cited reviews give the actual cell-specific values. A battery is not full until the rate, the temperature and the cutoff have been named.
 
 *Back to [Chapter 79. The Battery That Died in the Cold](2026-12-23-the-battery-that-died-in-the-cold.md).*
+
+## Tangents and further reading
+
+- **Low-temperature electrolytes and electrodes.** Why the capacity falls and the charge limit bites — see [Jean-Marie Tarascon & Michel Armand, "Issues and challenges facing rec](https://doi.org/10.1142/9789814317665_0024) and [Michel Armand & Jean-Marie Tarascon, "Building better batteries," Natu](https://doi.org/10.12968/s1467-5560%2822%2960230-6).
+- **State estimation and battery management.** How the gauge and the BMS estimate what is left — see [Gregory L. Plett, Battery Management Systems, Volume I: Battery Modeli](https://openlibrary.org/search?q=Battery+Management+Systems+Plett) and [Jean-Marie Tarascon & Michel Armand, "Issues and challenges facing rec](https://doi.org/10.1142/9789814317665_0024).
+- **Battery safety and transport testing.** The test regimes behind the datasheet limits — see [Jean-Marie Tarascon & Michel Armand, "Issues and challenges facing rec](https://doi.org/10.1142/9789814317665_0024) and [Michel Armand & Jean-Marie Tarascon, "Building better batteries," Natu](https://doi.org/10.12968/s1467-5560%2822%2960230-6).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*

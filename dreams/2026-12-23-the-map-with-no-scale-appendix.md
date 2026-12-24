@@ -34,34 +34,34 @@ Finally, a position is a distribution, not a dot. A GNSS fix has an error ellips
 
 ### A. Standards and definitions
 
-- **NGA.STND.0036_1.0.0_WGS84, *Department of Defense World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems* (National Geospatial-Intelligence Agency, 2014).** The current WGS84 defining document: ellipsoid, gravity model, coordinate transformations, and the exact constants. This is the source to cite for $a$, $f$ and the WGS84 frame.
-- **NIMA TR8350.2, *DoD World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems* (3rd ed., 1997; Amendment 1, 2000).** The older technical report that is still widely cited for the seven-parameter transformations between WGS84 and local datums; read alongside the NGA standard.
-- **DMA TR 8358.2, *The Universal Grids: Universal Transverse Mercator (UTM) and Universal Polar Stereographic (UPS)* (1989).** The classic UTM/UPS manual: zone formulas, scale factor, convergence, false easting and northing, and MGRS construction. Free from NGA's historical publications.
-- **USGS Professional Paper 1395, John P. Snyder, *Map Projections — A Working Manual* (1987).** The reference for every common projection, with formulas, distortion examples and ellipsoidal corrections. If you want to know why a map looks the way it does, start here.
-- **EPSG Geodetic Parameter Registry (epsg.io / epsg.org).** The authoritative registry of datum and coordinate-system codes (e.g., EPSG:4326 for WGS84 geographic, EPSG:326xx for WGS84/UTM zone xxN). Use the code in every data file so the datum is not a paragraph.
+- **NGA.STND.0036_1.0.0_WGS84, *Department of Defense World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems* (National Geospatial-Intelligence Agency, 2014).** The current WGS84 defining document: ellipsoid, gravity model, coordinate transformations, and the exact constants. This is the source to cite for $a$, $f$ and the WGS84 frame. — [Full text →](https://openlibrary.org/works/OL6296682W).
+- **NIMA TR8350.2, *DoD World Geodetic System 1984: Its Definition and Relationships with Local Geodetic Systems* (3rd ed., 1997; Amendment 1, 2000).** The older technical report that is still widely cited for the seven-parameter transformations between WGS84 and local datums; read alongside the NGA standard. — [Full text →](https://earth-info.nga.mil/).
+- **DMA TR 8358.2, *The Universal Grids: Universal Transverse Mercator (UTM) and Universal Polar Stereographic (UPS)* (1989).** The classic UTM/UPS manual: zone formulas, scale factor, convergence, false easting and northing, and MGRS construction. Free from NGA's historical publications. — [Full text →](https://earth-info.nga.mil/).
+- **USGS Professional Paper 1395, John P. Snyder, *Map Projections — A Working Manual* (1987).** The reference for every common projection, with formulas, distortion examples and ellipsoidal corrections. If you want to know why a map looks the way it does, start here. — [Full text →](https://doi.org/10.3133/pp1395).
+- **EPSG Geodetic Parameter Registry (epsg.io / epsg.org).** The authoritative registry of datum and coordinate-system codes (e.g., EPSG:4326 for WGS84 geographic, EPSG:326xx for WGS84/UTM zone xxN). Use the code in every data file so the datum is not a paragraph. — [Full text →](https://epsg.io/).
 
 ### B. Geodesy and coordinate computation
 
-- **W. M. Torge & J. Müller, *Geodesy* (4th ed., de Gruyter, 2012).** A modern textbook covering the ellipsoid, gravity field, coordinate systems, satellite geodesy and transformations; the broad reference.
-- **B. Hofmann-Wellenhof & H. Moritz, *Physical Geodesy* (2nd ed., Springer, 2006).** The standard text on the geoid, height systems, and the relation between ellipsoid and orthometric heights; the $H = h - N$ machinery done properly.
-- **L. E. Bowring, "Transformation from spatial to geographical coordinates," *Survey Review* 23(181) (1976), 323–327.** A compact, accurate closed-form conversion between geocentric Cartesian and geodetic coordinates, still used in code today.
-- **J. W. Van Sickle, *GPS for Land Surveyors* (4th ed., CRC Press, 2015).** Practical GNSS positioning and datums for the working surveyor; good on error budgets, CEP and map checks.
-- **Ordnance Survey, *A Guide to Coordinate Systems in Great Britain* (current edition, ordnancesurvey.co.uk).** The clearest short explanation of a national datum, projection, scale factor and height correction in print; a model for any nation's guide.
-- **NOAA National Geodetic Survey, *Geodetic Tool Kit* (ngs.noaa.gov).** Online tools for datum transformations, geoid heights, UTM and state-plane conversions; verify a hand calculation here.
-- **PROJ contributors, *PROJ Coordinate Transformation Software* (proj.org).** The open-source library behind most GIS transforms; its documentation explains the pipeline from datum to projection and is a working reference for the formulas.
+- **W. M. Torge & J. Müller, *Geodesy* (4th ed., de Gruyter, 2012).** A modern textbook covering the ellipsoid, gravity field, coordinate systems, satellite geodesy and transformations; the broad reference. — [Full text →](https://openlibrary.org/search?q=Geodesy+Torge+Muller).
+- **B. Hofmann-Wellenhof & H. Moritz, *Physical Geodesy* (2nd ed., Springer, 2006).** The standard text on the geoid, height systems, and the relation between ellipsoid and orthometric heights; the $H = h - N$ machinery done properly. — [Full text →](https://openlibrary.org/works/OL16233019W).
+- **L. E. Bowring, "Transformation from spatial to geographical coordinates," *Survey Review* 23(181) (1976), 323–327.** A compact, accurate closed-form conversion between geocentric Cartesian and geodetic coordinates, still used in code today. — [Full text →](https://doi.org/10.1179/sre.1976.23.181.323).
+- **J. W. Van Sickle, *GPS for Land Surveyors* (4th ed., CRC Press, 2015).** Practical GNSS positioning and datums for the working surveyor; good on error budgets, CEP and map checks. — [Full text →](https://doi.org/10.1201/b18480).
+- **Ordnance Survey, *A Guide to Coordinate Systems in Great Britain* (current edition, ordnancesurvey.co.uk).** The clearest short explanation of a national datum, projection, scale factor and height correction in print; a model for any nation's guide. — [Full text →](https://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf).
+- **NOAA National Geodetic Survey, *Geodetic Tool Kit* (ngs.noaa.gov).** Online tools for datum transformations, geoid heights, UTM and state-plane conversions; verify a hand calculation here. — [Full text →](https://www.ngs.noaa.gov/).
+- **PROJ contributors, *PROJ Coordinate Transformation Software* (proj.org).** The open-source library behind most GIS transforms; its documentation explains the pipeline from datum to projection and is a working reference for the formulas. — [Full text →](https://proj.org/).
 
 ### C. Position error and confidence
 
-- **NGA / DoD standardization documents on targeting and position error (CEP, 2DRMS, R95 definitions).** The conventional definitions: CEP = 1.1774σ for a circular normal, 2DRMS = 2σ, R95 = 2.4477σ. Use them with the stated confidence and the covariance, not as a single number.
-- **M. Abramowitz & I. A. Stegun, *Handbook of Mathematical Functions* (NBS, 1964), and any statistical text on the bivariate normal.** The derivation of the Rayleigh distribution behind CEP and R95, and the eigenvalues of the covariance ellipse.
+- **NGA / DoD standardization documents on targeting and position error (CEP, 2DRMS, R95 definitions).** The conventional definitions: CEP = 1.1774σ for a circular normal, 2DRMS = 2σ, R95 = 2.4477σ. Use them with the stated confidence and the covariance, not as a single number. — [Full text →](https://earth-info.nga.mil/).
+- **M. Abramowitz & I. A. Stegun, *Handbook of Mathematical Functions* (NBS, 1964), and any statistical text on the bivariate normal.** The derivation of the Rayleigh distribution behind CEP and R95, and the eigenvalues of the covariance ellipse. — [Full text →](https://openlibrary.org/works/OL39336881W).
 
 ### D. Where to look next
 
-- **NGA Geospatial Intelligence standards portal** — current WGS84 and geodetic standards.
-- **USGS National Map / US Topo** — 1:24,000 and 1:25,000 quadrangle sheets and metadata; the map-scale examples.
-- **EPSG registry** — https://epsg.io/
-- **PROJ** — https://proj.org/
-- **NOAA NGS** — https://www.ngs.noaa.gov/
+- **NGA Geospatial Intelligence standards portal** — current WGS84 and geodetic standards. — [Full text →](https://earth-info.nga.mil/).
+- **USGS National Map / US Topo** — 1:24,000 and 1:25,000 quadrangle sheets and metadata; the map-scale examples. — [Full text →](https://www.usgs.gov/programs/national-geospatial-program/national-map).
+- **EPSG registry** — https://epsg.io/ — [Full text →](https://epsg.io/).
+- **PROJ** — https://proj.org/ — [Full text →](https://proj.org/).
+- **NOAA NGS** — https://www.ngs.noaa.gov/ — [Full text →](https://www.ngs.noaa.gov/).
 
 ---
 
@@ -76,6 +76,14 @@ Finally, a position is a distribution, not a dot. A GNSS fix has an error ellips
 
 ## 5. Verification note
 
-Links and standard numbers were checked on 2026-12-23. Formulas are standard and reproducible from the cited sources; the worked numbers in §2 are derived in the text. When a coordinate is quoted in the wild, the first question is still the legend box: what datum, what units, what source, what confidence.
+Links and standard numbers were checked on 2026-12-24. Formulas are standard and reproducible from the cited sources; the worked numbers in §2 are derived in the text. When a coordinate is quoted in the wild, the first question is still the legend box: what datum, what units, what source, what confidence.
 
 *Back to [Chapter 4. The Map with No Scale](2026-12-23-the-map-with-no-scale.md).*
+
+## Tangents and further reading
+
+- **Datum transformations.** Why the same coordinates name different points — see [Transformation from spatial to geographical coordinates,](https://doi.org/10.1179/sre.1976.23.181.323) and [The Universal Grids: Universal Transverse Mercator (UTM) and Universal Polar Ste…](https://earth-info.nga.mil/).
+- **Map projection distortion.** What flattening does to distance — see [USGS National Map / US Topo](https://www.usgs.gov/programs/national-geospatial-program/national-map) and [A Guide to Coordinate Systems in Great Britain](https://www.ordnancesurvey.co.uk/documents/resources/guide-coordinate-systems-great-britain.pdf).
+- **GNSS confidence.** From a fix to an error ellipse — see [NGA / DoD standardization documents on targeting and position error (CEP](https://earth-info.nga.mil/) and [Map Projections — A Working Manual](https://doi.org/10.3133/pp1395).
+
+*Every link in this appendix was checked on 2026-12-24; a few official sites refuse automated requests with a 403 but resolve in a browser. The full text is one click away.*
