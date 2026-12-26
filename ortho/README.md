@@ -40,6 +40,7 @@ The starter set — every one of them dates back further than the trend, and non
 |---|---|
 | **[New Directions for 2027](2027-new-directions.md)** | the ~10,000-word exposition: the year just proven, the geometry of the next dimension, the nine axes, the mechanism of cognitive rebirth, the multi-agent workflows that make it all run, and the 2027 dates and gates. **Start here.** |
 | **[The Ortho Register](ortho-register.md)** | thirteen dated gates, one per 28-day review of 2027, with thresholds and evidence paths. A practice without a register is a mood. |
+| **[320 ortho Beat lyrics](lyrics/)** | one sparse Beat-poet dub lyric for every day from 2026-12-26 through 2027-11-10, each based on its own Bible verse, cycling the ten flanks every ten days. Master list with links: [lyrics/ortho-320-beat-lyrics-2027.md](../lyrics/ortho-320-beat-lyrics-2027.md) |
 
 ## The one question
 
