@@ -1,8 +1,8 @@
 # The Ortho Register — 2027
 
-**Thirteen gates, one per 28-day cycle, each with a threshold, an evidence path, and a verdict date. A practice without a register is a mood with a folder.**
+**Thirteen gates, one per 28-day cycle, each with a threshold, an evidence path, and a verdict date. A practice without a register is a mood with a folder — and a verdict in hand is one of the best feelings there is.**
 
-*Companion to [New Directions for 2027](2027-new-directions.md) and to the falsifier register in the plans repository. Review dates are the last Friday of each 28-day cycle, anchored to 15 January 2027; nothing moves.*
+*Companion to [New Directions for 2027](2027-new-directions.md) and to the falsifier register in the plans repository. Review dates are the last Friday of each 28-day cycle, anchored to 15 January 2027; nothing moves. Every review is a small party: the evidence is on the table, the verdict is in, and the next cycle gets aimed.*
 
 ---
 
@@ -15,7 +15,7 @@
 | **A verdict date** | the date the evidence exists, not the date the opinion forms. |
 | **An evidence path** | where the number lives: a file, a card, a gate table, a log. No path, no verdict. |
 | **Five statuses only** | `open` · `at risk` · `falsified` · `supported` · `retired` |
-| **Falsified is a result** | it is recorded, dated, and carried into the next cycle. It is not quietly edited. |
+| **Falsified is a result** | it is recorded, dated, and carried into the next cycle. It is not quietly edited — and finding out you were wrong is a win for the man who wants the truth more than the story. |
 | **Unresolved twice = retired** | if the evidence does not exist by the second cycle after the verdict date, the claim is retired. |
 | **O-1 is the seal** | a year of beautiful ortho with no axis card used in another folder is falsified at 2027-12-17. |
 
@@ -47,8 +47,8 @@
 |---|---|---|---|---|
 | **O-1** | Ortho is a life, not a folder | an axis card never reaches another folder | **zero** cards used in soil, training, ministry, or machine work through 2027 | 2027-12-17 |
 | **O-2** | Transfer is real | six transfer probes flat for twelve weeks | **all** probes move less than 5% | 2027-12-17 |
-| **O-3** | It did not cost the first priority | the soil laboratory loses a cycle to ortho | a missed soil gate at any of the thirteen reviews | every review |
+| **O-3** | The first priority stayed first | the soil laboratory loses a cycle to ortho | a missed soil gate at any of the thirteen reviews | every review |
 
-**If O-3 trips at any review, ortho is cut that day and the soil is finished first.** If O-1 is falsified at the seal, ortho is retired in writing. **The register is the only artefact in this folder that can make the paper mean anything.**
+**If O-3 trips at any review, ortho is cut that day and the soil is finished first — gladly, because the first-ranked work comes first and that is not a burden, it is the point.** If O-1 is falsified at the seal, ortho is retired in writing, with a laugh, and the next angle gets tried. **The register is the only artefact in this folder that can make the paper mean anything.**
 
-**Soli Deo gloria.**
+**Repeat with a glad heart. Soli Deo gloria.**
